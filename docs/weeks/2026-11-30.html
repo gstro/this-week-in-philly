@@ -1,0 +1,1632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>This Week in Philadelphia — November 30 – December 6, 2026</title>
+  <!-- ── Link preview ──
+       This report is delivered as a shared link, so the unfurl IS the
+       product's first impression; without these it previewed as a bare URL.
+       No og:image on purpose: there is no artwork to point at and a
+       generated one would be a second thing to keep true. -->
+  <meta name="description" content="20 handpicked things to do in Philadelphia, November 30 – December 6, 2026 — chosen from 73 events across 11 sources.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="This Week in Philadelphia">
+  <meta property="og:title" content="This Week in Philadelphia — November 30 – December 6, 2026">
+  <meta property="og:description" content="20 handpicked things to do in Philadelphia, November 30 – December 6, 2026 — chosen from 73 events across 11 sources.">
+  <meta property="og:url" content="https://gstro.github.io/this-week-in-philly/weeks/2026-11-30.html">
+  <link rel="canonical" href="https://gstro.github.io/this-week-in-philly/weeks/2026-11-30.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#111111">
+  <!-- Inline data URI, not a file: Pages serves this site from a project
+       subpath, so an absolute /favicon.svg 404s, and a relative one would
+       need a different depth from docs/index.html than from docs/weeks/. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111'/%3E%3Cpath d='M16 6.5 18.47 12.6 25.03 13.06 19.99 17.3 21.59 23.68 16 20.2 10.41 23.68 12.01 17.3 7.44 13.06 13.53 12.6Z' fill='%23c9a84c'/%3E%3C/svg%3E">
+  <style>
+    /* ── Palette ──
+       Every colour in this stylesheet is a token so the dark block below can
+       restate the palette and nothing else. The light values are the report's
+       original ones, unchanged -- with one exception noted at --feature-meta.
+
+       Dark is not a mechanical inversion. In light the Top 3 card is the
+       darkest thing on a pale page; inverting that would sink it into the
+       background, so in dark it becomes the most *elevated* surface instead
+       (page < card < feature), keeping "raised means important" true in both
+       themes. Every dark pair clears WCAG AA (4.5:1) -- measured, not
+       eyeballed; the light theme does not, and fixing that is its own slice. */
+    :root {
+      --page-bg: #f0ede8;
+      --page-fg: #1c1c1c;
+      --rule: #d8d4ce;
+      --rule-soft: #eee;
+      --muted: #999;
+      --muted-strong: #888;
+      --muted-faint: #bbb;
+      --gold: #c9a84c;
+      --header-bg: #111;
+      --header-fg: #fff;
+      --card-bg: #fff;
+      --card-fg: #1c1c1c;
+      --card-venue: #444;
+      --card-shadow: rgba(0,0,0,0.06);
+      --feature-bg: #1c1c1c;
+      --feature-fg: #fff;
+      --feature-why: #999;
+      --feature-venue: #bbb;
+      /* Was #666, the one light value this change moves: 2.97:1 on the Top 3
+         card, the only outright unreadable pair in the light theme. #848484
+         clears AA at 4.56:1 and stays dimmer than --feature-why, so the
+         card's hierarchy is unchanged. */
+      --feature-meta: #848484;
+      --free: #2d7a3a;
+      --sold-out: #c0392b;
+      /* The card red, lightened for the dark Top 3 card where #c0392b muddies. */
+      --sold-out-feature: #e06a5c;
+      --table-fg: #555;
+      --source-silent: #c3bfb8;
+      /* The de-emphasis neutral for chart fills: everything that isn't a
+         Top 3 pick. Re-stepped from a paler grey, which sat 14.0 ΔE from
+         --gold -- under the 15 normal-vision floor, i.e. hard to tell apart
+         even with full colour vision. */
+      --stat-bar: #7d7568;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page-bg: #1a1815;
+        --page-fg: #ece8e1;
+        --rule: #3a352e;
+        --rule-soft: #2e2a25;
+        --muted: #a8a29a;
+        --muted-strong: #b5afa6;
+        --muted-faint: #918a80;
+        --gold: #d7b75f;
+        --header-bg: #100f0d;
+        --header-fg: #f3efe8;
+        --card-bg: #26231f;
+        --card-fg: #ece8e1;
+        --card-venue: #cfc8bd;
+        --card-shadow: rgba(0,0,0,0.45);
+        --feature-bg: #2e2a25;
+        --feature-fg: #f5f1ea;
+        --feature-why: #b9b2a8;
+        --feature-venue: #d0c9be;
+        --feature-meta: #a59e94;
+        --free: #7ec98b;
+        --sold-out: #ff8a7a;
+        --sold-out-feature: #ff9d8f;
+        --table-fg: #cfc8bd;
+        --source-silent: #8a8279;
+        --stat-bar: #8a8279;
+      }
+      /* The subtitle sits on --header-bg, which stays near-black in both
+         themes, so it needs its own value rather than --muted-strong. */
+      .subtitle { color: #9b948b; }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    /* overflow-wrap inherits, so this one declaration keeps every long string
+       (venues carry full street addresses -- 130 chars is real) inside its
+       column instead of forcing the page to scroll sideways. */
+    body { background: var(--page-bg); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: var(--page-fg); overflow-wrap: break-word; }
+
+    /* ── Keyboard affordances ──
+       The page is ~80 links deep before the first day, and the day index is
+       itself the shortcut past it, so the skip link targets that nav rather
+       than the content wrapper. It is off-canvas until focused, never
+       display:none, which would take it out of the tab order entirely.
+       :focus-visible (not :focus) so a mouse click on a card link doesn't
+       leave a ring behind it. */
+    .skip-link { position: absolute; left: -9999px; top: 0; background: var(--header-bg); color: var(--header-fg); padding: 0.6rem 1rem; font-size: 0.8rem; z-index: 1; }
+    .skip-link:focus { left: 0; }
+    a:focus-visible, .skip-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 2px; }
+
+    /* ── Heading resets ──
+       The day/category/section labels became real h2/h3 elements for the
+       document outline (they were <div>s, so the page had one heading in
+       total and no structure for reader mode or a screen reader's heading
+       list). Their appearance is unchanged, which means undoing the UA
+       stylesheet's bold and its em-relative sizing everywhere the class
+       below doesn't already state both. */
+    h2, h3 { font-size: inherit; font-weight: 400; }
+
+    /* ── Header ── */
+    .site-header { background: var(--header-bg); width: 100%; }
+    .site-header-inner { max-width: 800px; margin: 0 auto; padding: 1.4rem 1.5rem 1.5rem; }
+    .eyebrow { font-size: 0.62rem; text-transform: uppercase; color: var(--gold); letter-spacing: 0.12em; margin-bottom: 0.45rem; }
+    h1 { color: var(--header-fg); font-size: 1.9rem; font-weight: 700; margin-bottom: 0.35rem; }
+    h1 span { color: var(--gold); }
+    .subtitle { color: var(--muted-strong); font-size: 0.82rem; }
+    .header-playlist { margin-top: 0.6rem; font-size: 0.75rem; }
+    .header-playlist a { color: var(--gold); text-decoration: none; }
+    .header-playlist a:hover { text-decoration: underline; }
+
+    /* ── Content wrapper ── */
+    .content { max-width: 800px; margin: 0 auto; padding: 1.75rem 1.5rem 3rem; }
+    hr.day-sep { border: none; border-top: 1px solid var(--rule); margin: 2.25rem 0; }
+
+    /* ── Day index ──
+       Seven links, no JS. The page runs ~11 cards a day across 7 days, which
+       is short enough that a sticky bar or a back-to-top button would cost
+       more than they return (REPORT_IMPROVEMENTS_BRAINSTORM.md #16, #24, both
+       dropped on those grounds) but long enough to want one jump per day. */
+    .day-index { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; margin-bottom: 1.75rem; font-size: 0.72rem; }
+    .day-index a { color: var(--page-fg); text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 0.1rem; }
+    .day-index a:hover { border-bottom-color: var(--gold); }
+    .day-index .day-index-count { color: var(--muted); margin-left: 0.25rem; }
+
+    /* ── Day header ── */
+    .day-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; scroll-margin-top: 0.75rem; }
+    .day-name { font-size: 0.62rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.1em; flex-shrink: 0; }
+    .day-date { font-size: 1.25rem; font-weight: 700; color: var(--page-fg); flex-shrink: 0; }
+    .day-rule { flex: 1; height: 1px; background: var(--rule); }
+
+    /* ── Top 3 card ── */
+    .top3-card { background: var(--feature-bg); border-radius: 7px; padding: 1rem 1.25rem; margin-bottom: 0.65rem; }
+    .top3-label { font-size: 0.62rem; text-transform: uppercase; color: var(--gold); letter-spacing: 0.1em; margin-bottom: 0.8rem; }
+    .top3-pick { display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 0.9rem; }
+    .top3-pick:last-child { margin-bottom: 0; }
+    .pick-num { color: var(--gold); font-weight: 700; font-size: 0.9rem; min-width: 1.1rem; padding-top: 0.1rem; flex-shrink: 0; }
+    .pick-main { flex: 1; min-width: 0; }
+    .pick-name { color: var(--feature-fg); font-weight: 700; font-size: 0.88rem; line-height: 1.3; }
+    .pick-name a { color: var(--gold); text-decoration: none; }
+    .pick-name a:hover { text-decoration: underline; }
+    .pick-name a.event-link { color: var(--feature-fg); }
+    .pick-why { color: var(--feature-why); font-size: 0.76rem; margin-top: 0.25rem; line-height: 1.5; }
+    /* max-width caps the flex-shrink: 0 column: a venue carrying a full street
+       address (130 chars is real) otherwise sizes to its own content and starves
+       .pick-main down to one letter per line. */
+    .pick-meta { text-align: right; flex-shrink: 0; min-width: 130px; max-width: 50%; }
+    .pick-venue { color: var(--feature-venue); font-size: 0.76rem; }
+    .pick-venue a { color: inherit; text-decoration: none; }
+    .pick-venue a:hover { text-decoration: underline; }
+    .pick-time-cost { color: var(--feature-meta); font-size: 0.68rem; margin-top: 0.15rem; }
+    .pick-time-cost .sold-out { color: var(--sold-out-feature); font-size: inherit; }
+
+    /* ── Honorable mentions ── */
+    p.hm { font-size: 0.77rem; color: var(--muted); font-style: italic; margin-bottom: 1.3rem; line-height: 1.5; }
+
+    /* ── Category header ── */
+    .cat-label { font-size: 0.62rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.08em; display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.55rem; margin-top: 1.1rem; }
+    .cat-label::after { content: ''; flex: 1; border-top: 1px solid var(--rule); }
+
+    /* ── Event cards ── */
+    .event-card { background: var(--card-bg); border-radius: 5px; padding: 0.5rem 0.75rem; box-shadow: 0 1px 2px var(--card-shadow); display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.35rem; }
+    .event-left { flex: 1; min-width: 0; }
+    .event-name { font-size: 0.85rem; font-weight: 700; color: var(--card-fg); line-height: 1.3; }
+    .event-name a { color: inherit; text-decoration: none; }
+    .event-name a:hover { text-decoration: underline; }
+    .event-note { font-size: 0.73rem; color: var(--muted); margin-top: 0.15rem; line-height: 1.4; }
+    .event-right { text-align: right; flex-shrink: 0; min-width: 120px; max-width: 50%; }
+    .event-venue { font-size: 0.78rem; font-weight: 700; color: var(--card-venue); }
+    .event-time { font-size: 0.7rem; color: var(--muted); margin-top: 0.1rem; }
+    .price-free { font-size: 0.7rem; color: var(--free); }
+    .price-paid { font-size: 0.7rem; color: var(--muted); }
+    .sold-out { font-size: 0.7rem; color: var(--sold-out); font-weight: 600; }
+
+    /* ── All Week table ── */
+    .allweek-label { font-size: 0.62rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.08em; display: flex; align-items: center; gap: 0.6rem; margin-top: 2.5rem; margin-bottom: 0.75rem; }
+    .allweek-label::after { content: ''; flex: 1; border-top: 1px solid var(--rule); }
+    .allweek-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+    .allweek-table th { text-align: left; padding: 0.3rem 0.5rem; color: var(--muted-strong); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.05em; border-bottom: 1px solid var(--rule); }
+    .allweek-table td { padding: 0.5rem 0.5rem; border-bottom: 1px solid var(--rule-soft); color: var(--table-fg); vertical-align: top; }
+    .allweek-table tr:last-child td { border-bottom: none; }
+    .allweek-table td strong { color: var(--page-fg); }
+
+    .cat-omitted { font-size: 0.7rem; color: var(--muted-faint); font-style: italic; margin: 0.15rem 0 0 0.75rem; }
+
+    /* ── Week in Numbers ──
+       Two marks only: --gold for what won a Top 3 slot, --stat-bar for
+       everything else. That's an emphasis pair (one accent + a de-emphasis
+       neutral), not a categorical palette, which is why the pair clears the
+       two checks that decide whether adjacent segments can be told apart --
+       CVD separation 19.0 light / 19.3 dark, normal-vision 20.2 / 20.4 -- while
+       "failing" the chroma floor, whose complaint is that --stat-bar reads
+       gray. It is supposed to read gray. Gold sits just outside the dark
+       lightness band for the same reason it always has: it's the report's
+       existing brand accent, not a slot chosen for this chart. Gold's low
+       contrast against the light paper (1.96:1) is what makes the per-row
+       count labels mandatory rather than decorative. */
+    .stats-label { font-size: 0.62rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.08em; display: flex; align-items: center; gap: 0.6rem; margin-top: 2.5rem; margin-bottom: 0.9rem; }
+    .stats-label::after { content: ''; flex: 1; border-top: 1px solid var(--rule); }
+
+    /* Funnel: a KPI row, not a chart -- four headline numbers. Proportional
+       figures, not tabular: these don't align in a column. */
+    .funnel { display: flex; flex-wrap: wrap; gap: 0.5rem 1.6rem; margin-bottom: 1.6rem; }
+    .funnel-value { font-size: 1.15rem; font-weight: 700; color: var(--page-fg); line-height: 1.2; }
+    .funnel-label { font-size: 0.62rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.08em; margin-top: 0.1rem; }
+    .funnel-drop { font-size: 0.62rem; color: var(--muted-faint); margin-top: 0.1rem; }
+
+    .stats-block { margin-bottom: 1.5rem; }
+    .stats-block-title { font-size: 0.7rem; font-weight: 700; color: var(--card-venue); margin-bottom: 0.1rem; }
+    .stats-legend { font-size: 0.65rem; color: var(--muted); margin-bottom: 0.5rem; }
+    .stats-legend .swatch { display: inline-block; width: 0.55rem; height: 0.55rem; border-radius: 2px; margin-right: 0.25rem; vertical-align: baseline; }
+    .swatch-top3 { background: var(--gold); }
+    .swatch-listed { background: var(--stat-bar); }
+
+    .statbar-row { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.3rem; font-size: 0.72rem; }
+    .statbar-name { flex: 0 0 8.5rem; color: var(--page-fg); min-width: 0; }
+    .statbar-track { flex: 1; min-width: 0; display: flex; align-items: center; }
+    /* <= 24px thick, square at the baseline, 4px rounded at the data end. The
+       gold segment leads so Top 3 counts align across rows; the 2px right
+       margin is the surface gap that separates the two fills -- a gap, never a
+       border drawn around the mark. */
+    /* min-width so the smallest real value still reads as a mark: a single
+       event is 1.3% of Do215's 76 and would otherwise render as a 1px sliver
+       indistinguishable from nothing at all. */
+    .statbar-fill { height: 9px; min-width: 6px; }
+    .statbar-top3 { background: var(--gold); border-radius: 2px 0 0 2px; margin-right: 2px; }
+    .statbar-rest { background: var(--stat-bar); border-radius: 0 4px 4px 0; }
+    .statbar-top3:only-child { border-radius: 2px 4px 4px 0; margin-right: 0; }
+    .statbar-rest:only-child { border-radius: 2px 4px 4px 2px; }
+    /* Outside the bar end, never inside it: a count inside a 1-event bar would
+       be clipped. tabular-nums here because these DO align in a column. */
+    .statbar-value { flex: 0 0 auto; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .statbar-value strong { color: var(--page-fg); font-weight: 700; }
+
+    .stats-health { font-size: 0.7rem; color: var(--muted); line-height: 1.5; }
+    .stats-health .below-floor { color: var(--sold-out); font-weight: 600; }
+
+    /* ── Sources footer ── */
+    .sources { text-align: center; font-size: 0.7rem; color: var(--muted); margin-top: 3rem; line-height: 2.2; }
+    .sources a { color: var(--muted); text-decoration: none; }
+    .sources a:hover { color: var(--page-fg); }
+    /* Watched but silent this week -- dimmer than a contributor, still legible. */
+    .sources a.source-silent { color: var(--source-silent); }
+    .source-count { color: var(--source-silent); font-size: 0.62rem; margin-left: 0.2rem; }
+    .sources-failure { text-align: center; font-size: 0.7rem; color: var(--muted-faint); margin-top: 0.4rem; }
+
+    /* ── Narrow screens ──
+       Every card above is a desktop flex row with a fixed-width, right-aligned
+       meta column (130px / 120px). Below ~600px those columns eat a third of a
+       phone screen and squeeze the title into a ribbon, so each card wraps its
+       meta column onto its own full-width line and left-aligns it. The All Week
+       table -- four columns, unfittable at 375px -- becomes stacked cards that
+       label themselves from the td data-label attributes. */
+    @media (max-width: 600px) {
+      .site-header-inner { padding: 1.1rem 1rem 1.2rem; }
+      h1 { font-size: 1.5rem; }
+      .content { padding: 1.35rem 1rem 2.5rem; }
+
+      .day-header { gap: 0.5rem; }
+      .day-date { font-size: 1.1rem; }
+
+      .top3-card { padding: 0.9rem 1rem; }
+      .top3-pick { flex-wrap: wrap; }
+      /* 1.85rem = .pick-num's 1.1rem min-width + .top3-pick's 0.75rem gap, so
+         the meta line hangs under the title rather than under the number. It has
+         to be padding, not margin: flex-basis 100% + a left margin would put the
+         venue 1.85rem past the card's right edge. */
+      .pick-meta { flex-basis: 100%; min-width: 0; max-width: none; text-align: left; margin: 0.3rem 0 0; padding-left: 1.85rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.05rem 0.4rem; }
+      .pick-venue { flex-basis: 100%; }
+      .pick-time-cost { margin-top: 0; }
+
+      .event-card { flex-wrap: wrap; gap: 0.15rem; }
+      .event-right { flex-basis: 100%; min-width: 0; max-width: none; text-align: left; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.05rem 0.4rem; }
+      /* Venue on its own line so the time and price below it don't read as a
+         continuation of the address. */
+      .event-venue { flex-basis: 100%; }
+      .event-time { margin-top: 0; }
+      /* :not(:empty) -- clean_cost() legitimately yields "" (53 of them in the
+         week of 2026-08-10 alone), and the separator must not dangle after the
+         time with no price behind it. */
+      .event-time + div:not(:empty)::before { content: "·"; color: var(--rule); margin-right: 0.4rem; }
+
+      .allweek-table, .allweek-table tbody, .allweek-table tr, .allweek-table td { display: block; width: 100%; }
+      .allweek-table thead { display: none; }
+      .allweek-table tr { background: var(--card-bg); border-radius: 5px; box-shadow: 0 1px 2px var(--card-shadow); padding: 0.5rem 0.75rem; margin-bottom: 0.35rem; }
+      .allweek-table td { border-bottom: none; padding: 0.1rem 0; }
+      .allweek-table td::before { content: attr(data-label) ": "; color: var(--muted); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.05em; }
+      .allweek-table td:first-child::before { content: none; }
+    }
+  </style>
+</head>
+<body>
+
+<a class="skip-link" href="#day-index">Skip to the day index</a>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <div class="eyebrow">Weekly Guide</div>
+    <h1>This Week in <span>Philadelphia</span></h1>
+    <div class="subtitle">November 30 – December 6, 2026 &nbsp;·&nbsp; Compiled <time datetime="2026-11-29">Sunday, November 29</time></div>
+    <div class="header-playlist"><a href="https://open.spotify.com/playlist/4iGPhWje8gbSM0uKU3hZGO">♫ This week's music on Spotify</a></div>
+  </div>
+</header>
+
+<div class="content">
+
+  <!-- DAY INDEX -->
+  <nav class="day-index" id="day-index" aria-label="Jump to a day">
+    <a href="#monday">Monday<span class="day-index-count">9</span></a>
+    <a href="#tuesday">Tuesday<span class="day-index-count">8</span></a>
+    <a href="#wednesday">Wednesday<span class="day-index-count">10</span></a>
+    <a href="#thursday">Thursday<span class="day-index-count">10</span></a>
+    <a href="#friday">Friday<span class="day-index-count">9</span></a>
+    <a href="#saturday">Saturday<span class="day-index-count">10</span></a>
+    <a href="#sunday">Sunday<span class="day-index-count">8</span></a>
+  </nav>
+  <h2 class="day-header" id="monday">
+    <span class="day-name">Monday</span>
+    <time class="day-date" datetime="2026-11-30">November 30</time>
+    <span class="day-rule"></span>
+  </h2>
+
+  <div class="top3-card">
+    <h3 class="top3-label">⭐ Top 3 Picks</h3>
+    <div class="top3-pick">
+      <div class="pick-num">1</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://www.etix.com/ticket/p/66834411/">BIRDEMIC: SHOCK AND TERROR (2010)</a></div>
+        <div class="pick-why">PhilaMOCA&#39;s midnight-movie staple returns for the so-bad-it&#39;s-legendary killer-eagle disaster flick, the kind of gloriously inept cult horror the venue built its whole identity on screening to a rowdy, talk-back crowd. There are actually two showings crammed into one listing (7:00 and 7:30), so double check which you&#39;re booked for. $10, at 531 N 12th St near the Convention Center — closest is the Market-Frankford Line&#39;s 11th Street stop or the Broad Street Line at Race-Vine, a few blocks either way.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=531+N+12th+St%2C+Philadelphia%2C+PA+19123">PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123</a></div>
+        <div class="pick-time-cost">7:00 PM · $10</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">2</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://do215.com/events/2026/11/30/cinema-with-comrades-happy-hour-movie-meetup-tickets">Cinema with Comrades Happy Hour + Movie Meetup</a></div>
+        <div class="pick-why">A standing happy-hour-and-movie meetup for lefty film fans at the Bourse&#39;s PFS theater — drinks and conversation built around a screening, organized explicitly as a space for &quot;comrades&quot; rather than a studio marketing push. Do215 files it under Charity &amp; Activism, not a plain screening, which tracks with the politically-minded crowd it&#39;s aimed at. Old City, inside The Bourse — a short walk from the Market-Frankford Line&#39;s 2nd Street stop.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue">PFS Bourse Movie Theater</div>
+        <div class="pick-time-cost">6:00 PM · Not listed</div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">🎵 Music &amp; Concerts</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/11/30/lena-l-presents-gift-a-curse-tickets">Lena L. Presents: Gift &amp; A Curse</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">City Winery</div>
+      <div class="event-time">7:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/11/30/toomanystrikers-tickets">toomanystrikers</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Underground Arts</div>
+      <div class="event-time">8:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://xpn.org/event/jaeychino/">Jaeychino</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Underground Arts</div>
+      <div class="event-time">Various</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">🎬 Film &amp; Cinema</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.etix.com/ticket/p/66834411/">⭐ BIRDEMIC: SHOCK AND TERROR (2010)</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123</div>
+      <div class="event-time">7:00, 7:30</div>
+      <div class="price-paid">$10</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">📚 Literary</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/11/30/the-dispossessed-book-club-session-tickets">&quot;The Dispossessed&quot; Book Club: Session #</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Philadelphia</div>
+      <div class="event-time">7:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">🤝 Community &amp; Politics</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/11/30/cinema-with-comrades-happy-hour-movie-meetup-tickets">⭐ Cinema with Comrades Happy Hour + Movie Meetup</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">PFS Bourse Movie Theater</div>
+      <div class="event-time">6:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/11/30/mondays-mccormick-s-2000-market-st-every-monday-noon-demand-dave-mccormick-meet-with-us-tickets">Mondays @ McCormick&#39;s - - 2000 Market St. Every Monday @ noon - Demand Dave McCormick meet with us!</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Senator McCormicks Philly Ofc.</div>
+      <div class="event-time">12:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">🎨 Arts &amp; Workshops</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/11/30/exhibition-tour-rodin-s-hands-tickets">Exhibition Tour: Rodin’s Hands</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Philadelphia Art Museum</div>
+      <div class="event-time">1:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">👻 Horror &amp; Occult</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/11/30/edward-scissorhands-bingo-hosted-by-mary-leigh-tickets">Edward Scissorhands Bingo Hosted by Mary-Leigh</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">City Winery</div>
+      <div class="event-time">7:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <hr class="day-sep">
+  <h2 class="day-header" id="tuesday">
+    <span class="day-name">Tuesday</span>
+    <time class="day-date" datetime="2026-12-01">December 1</time>
+    <span class="day-rule"></span>
+  </h2>
+
+  <div class="top3-card">
+    <h3 class="top3-label">⭐ Top 3 Picks</h3>
+    <div class="top3-pick">
+      <div class="pick-num">1</div>
+      <div class="pick-main">
+        <div class="pick-name"><a href="https://open.spotify.com/artist/3GzWhE2xadJiW8MqRKIVSK">Underoath</a> - Define the Great Line 20th Anniversary Tour</div>
+        <div class="pick-why">Underoath hit post-hardcore/metalcore&#39;s screamo-adjacent sweet spot two decades ago with Define the Great Line, and they&#39;re playing it start to finish for the anniversary — a one-night-only heavy show that won&#39;t repeat. WXPN corroborates a stacked bill with August Burns Red, Atreyu, and Emery, a lineup heavier than a typical Fillmore Tuesday. Fishtown, a few blocks from the Market-Frankford Line&#39;s Girard stop.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=29+E+Allen+St%2C+Philadelphia%2C+PA+19123">The Fillmore</a></div>
+        <div class="pick-time-cost">6:30 PM · Not listed</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">2</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://do215.com/events/2026/12/1/the-boulet-brothers-dragula-season-7-viewing-party-tickets">The Boulet Brothers Dragula Season 7 Viewing Party</a></div>
+        <div class="pick-why">The Boulet Brothers&#39; campy horror-drag competition gets a season-7 watch party at a Gayborhood queer bar — a direct hit on the overlap between horror, camp, and the city&#39;s underground queer nightlife. It&#39;s a viewing party, not a live set, so expect a crowd there to heckle and cheer along more than sit quietly. Midtown Village, Center City.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue">Strangelove&#39;s</div>
+        <div class="pick-time-cost">7:00 PM · Not listed</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">3</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjBzMzhiOWg2c3NqY2M5azcwbzMwYzFkNjRyamlkaGg2a3BqOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&amp;ctz=America/New_York">🎶 Intro to DJing with Mixxx at PhillyCAM</a></div>
+        <div class="pick-why">Mixxx is free, open-source DJ software, and this hands-on class at PhillyCAM — the city&#39;s public-access media and tech nonprofit — teaches it on real community-studio gear rather than a laptop demo, landing right at the overlap of DIY electronics and open-source software this report keeps tracking. Old City, inside PhillyCAM at 699 Ranstead St, a short walk from the Market-Frankford Line&#39;s 2nd Street stop; sign-up required via phillycam.org/workshops.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=699+Ranstead+St%2C+Philadelphia%2C+PA+19106">PhillyCAM, 699 Ranstead St, Philadelphia, 19106, United States</a></div>
+        <div class="pick-time-cost">6:00 PM · Not listed</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="hm">Honorable mentions: We Are Scientists: 20 Years of With Love And Squalor at The Foundry · Tracey Nelson, with Oldstar, Circle Of Fire at PhilaMOCA</p>
+
+  <h3 class="cat-label">🎵 Music &amp; Concerts</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/1/underoath-define-the-great-line-20th-anniversary-tour-tickets">⭐ Underoath - Define the Great Line 20th Anniversary Tour</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">The Fillmore</div>
+      <div class="event-time">6:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/1/we-are-scientists-20-years-of-with-love-and-squalor-tickets">We Are Scientists: 20 Years of With Love And Squalor</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">The Foundry</div>
+      <div class="event-time">8:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/1/tracey-nelson-with-oldstar-tickets">Tracey Nelson, with Oldstar, Circle Of Fire</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">PhilaMOCA</div>
+      <div class="event-time">8:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">📚 Literary</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.google.com/calendar/event?eid=XzY0bzMwYzFqNm9zajBiOWg2c3NqY2M5azZncTMwYzFkNjRyamlkaGg2a3BqOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&amp;ctz=America/New_York">✏️ The Writing Room</a></div>
+      <div class="event-note">Three 40-minute silent-writing sprints with 10-minute breaks in between; BYO coffee and laptop.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States</div>
+      <div class="event-time">5:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/1/the-moth-storyslam-anything-goes-tickets">The Moth Storyslam: Anything Goes</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Punch Line</div>
+      <div class="event-time">7:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">💻 Tech &amp; Maker</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjBzMzhiOWg2c3NqY2M5azcwbzMwYzFkNjRyamlkaGg2a3BqOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&amp;ctz=America/New_York">⭐ 🎶 Intro to DJing with Mixxx at PhillyCAM</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">PhillyCAM, 699 Ranstead St, Philadelphia, 19106, United States</div>
+      <div class="event-time">6:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">👻 Horror &amp; Occult</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/1/the-boulet-brothers-dragula-season-7-viewing-party-tickets">⭐ The Boulet Brothers Dragula Season 7 Viewing Party</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Strangelove&#39;s</div>
+      <div class="event-time">7:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.meetup.com/philadelphia-horror-meetup-group/events/317575992/">A CHRISTMAS HORROR STORY (2015)</a></div>
+      <div class="event-note">Anthology of four interwoven Christmas Eve horror tales, framed by an ominous radio host.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">(online)</div>
+      <div class="event-time">8:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <hr class="day-sep">
+  <h2 class="day-header" id="wednesday">
+    <span class="day-name">Wednesday</span>
+    <time class="day-date" datetime="2026-12-02">December 2</time>
+    <span class="day-rule"></span>
+  </h2>
+
+  <div class="top3-card">
+    <h3 class="top3-label">⭐ Top 3 Picks</h3>
+    <div class="top3-pick">
+      <div class="pick-num">1</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://www.lightboxfilmcenter.org/events/zoe-beloff-presents-life-forgotten-screening-and-book-launch">Zoe Beloff presents Life Forgotten (screening and book launch)</a></div>
+        <div class="pick-why">Lightbox Film Center is Philadelphia&#39;s premier venue for exactly this kind of thing and almost never turns up in these listings — artist and filmmaker Zoe Beloff presents Life Forgotten with a companion book launch, pairing an experimental screening with the literary object it grew out of. It&#39;s held at Bok, the old vocational school turned maker/arts hub, rather than a standard cinema seat. South Philly, Bok Building at 800 Mifflin St.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=800+Mifflin+St%2C+Philadelphia%2C+PA+19148">Bok Auditorium, 800 Mifflin St, Philadelphia, PA 19148, USA</a></div>
+        <div class="pick-time-cost">7:00 PM · Not listed</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">2</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://www.google.com/calendar/event?eid=YzhzNmFjcGtjbGgzMmI5bzY4cWo0YjlrNzFnajBiYjFjb282MmJiMWM5aGplY2I0YzVpNjhjMWhjNF8yMDI2MTIwMlQyMzAwMDBaIHQ4cW1pdmU2M24yN21kajdndDAzbnRjMnU4QGc&amp;ctz=America/New_York">NLG Know Your Rights and Risks Training</a></div>
+        <div class="pick-why">The National Lawyers Guild runs this know-your-rights training at Wooden Shoe, the city&#39;s anarchist bookshop and the house venue for exactly this kind of political-education programming — practical legal grounding on what to do if you&#39;re stopped, searched, or detained, aimed at people who actually show up to actions and canvasses. No ticket, no gatekeeping, just groundwork that makes the rest of this report&#39;s protest and canvass listings safer to attend. South Philly, on South Street.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=704+South+St%2C+Philadelphia%2C+PA+19147">Wooden Shoe Books, 704 South St, Philadelphia, PA 19147</a></div>
+        <div class="pick-time-cost">6:00 PM · Not listed</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">3</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://www.meetup.com/dc_215/events/317398760/">Cracking &lt;redacted&gt;: Subverting Legacy Software</a></div>
+        <div class="pick-why">DC215&#39;s AppSec Village session digs into a real reverse-engineering case — how a defender cracked a piece of legacy business licensing software using database queries, web-proxy interception, and .NET disassembly — and what the process means for anyone stuck maintaining systems nobody wants to touch. Open house at 6, talk at 6:45, Q&amp;A after; light on specific tools, heavier on the durable process. Chinatown North, a short walk from the Convention Center — nearest is the Broad Street Line at Race-Vine or the Market-Frankford Line&#39;s 11th Street stop.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=319+N+11th+St+Room+5L">Reclaimers Hall, 319 N 11th St Room 5L</a></div>
+        <div class="pick-time-cost">6:00 PM · Not listed</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="hm">Honorable mentions: 🪐 Speculative Futures Reading Group: &#39;Neuromancer&#39; by William Gibson at Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States · 📼 Analog A/V Session at Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States</p>
+
+  <h3 class="cat-label">🎵 Music &amp; Concerts</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/2/roge-ensemble-novo-tickets">Rogê ~ Ensemble Novo</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Kung Fu Necktie</div>
+      <div class="event-time">7:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/2/colleen-green-and-sad13-tickets">Colleen Green and Sad13</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Ortlieb&#39;s</div>
+      <div class="event-time">7:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">🎬 Film &amp; Cinema</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.lightboxfilmcenter.org/events/zoe-beloff-presents-life-forgotten-screening-and-book-launch">⭐ Zoe Beloff presents Life Forgotten (screening and book launch)</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Bok Auditorium, 800 Mifflin St, Philadelphia, PA 19148, USA</div>
+      <div class="event-time">7:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">📚 Literary</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNnNwM2ViOWg2c3NqY2NoajcwbzMwYzFkNjRyamlkaGk2Z3BqOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&amp;ctz=America/New_York">🪐 Speculative Futures Reading Group: &#39;Neuromancer&#39; by William Gibson</a></div>
+      <div class="event-note">Iffy Books&#39; speculative-fiction reading group tackles Gibson&#39;s Neuromancer; bumped to the first Wednesday of the month per the listing.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States</div>
+      <div class="event-time">7:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">🤝 Community &amp; Politics</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.google.com/calendar/event?eid=YzhzNmFjcGtjbGgzMmI5bzY4cWo0YjlrNzFnajBiYjFjb282MmJiMWM5aGplY2I0YzVpNjhjMWhjNF8yMDI2MTIwMlQyMzAwMDBaIHQ4cW1pdmU2M24yN21kajdndDAzbnRjMnU4QGc&amp;ctz=America/New_York">⭐ NLG Know Your Rights and Risks Training</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Wooden Shoe Books, 704 South St, Philadelphia, PA 19147</div>
+      <div class="event-time">6:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/2/comics-for-sudan-tickets">Comics for Sudan</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Nikki Lopez</div>
+      <div class="event-time">8:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">💻 Tech &amp; Maker</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.meetup.com/dc_215/events/317398760/">⭐ Cracking &lt;redacted&gt;: Subverting Legacy Software</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Reclaimers Hall, 319 N 11th St Room 5L</div>
+      <div class="event-time">6:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNnNxMzRiOWg2c3NqY2NoaTYwbzMwYzFkNjRyamlkaGk2OHNqMGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&amp;ctz=America/New_York">📼 Analog A/V Session</a></div>
+      <div class="event-note">Hands-on VHS and audio-cassette analog-to-digital and digital-to-analog transfer equipment on site; registration coming soon.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States</div>
+      <div class="event-time">2:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.meetup.com/code-coffee-philly/events/317597568/">OG CODE Coding!</a></div>
+      <div class="event-note">Casual, pitch-free coding meetup for builders and designers, run with the Blockspace Community; RSVP with full name required for building security.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Blockspace Community Coworking!, 215 S Broad St, Philadelphia, PA 19107</div>
+      <div class="event-time">1:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">👻 Horror &amp; Occult</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.meetup.com/philadelphia-horror-meetup-group/events/317575999/">PRINCE OF DARKNESS (1987)</a></div>
+      <div class="event-note">John Carpenter&#39;s 1987 film: grad students and scientists unleash an ancient evil after opening a sealed canister in an abandoned church.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">(online)</div>
+      <div class="event-time">8:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <hr class="day-sep">
+  <h2 class="day-header" id="thursday">
+    <span class="day-name">Thursday</span>
+    <time class="day-date" datetime="2026-12-03">December 3</time>
+    <span class="day-rule"></span>
+  </h2>
+
+  <div class="top3-card">
+    <h3 class="top3-label">⭐ Top 3 Picks</h3>
+    <div class="top3-pick">
+      <div class="pick-num">1</div>
+      <div class="pick-main">
+        <div class="pick-name"><a href="https://open.spotify.com/artist/5ijO3JnnKpoAOTU4QaDgdW">La Sécurité</a>, with CDSM, Flavorless Gum</div>
+        <div class="pick-why">La Sécurité, Montreal&#39;s needling post-punk outfit, headlines PhilaMOCA with CDSM and Flavorless Gum opening — a genuine touring punk bill in a venue that usually reserves nights like this for exactly these bands. WXPN&#39;s own listing corroborates the full three-band lineup. $19.13 in advance per R5, at 531 N 12th St near the Convention Center — nearest is the Broad Street Line at Race-Vine or the Market-Frankford Line&#39;s 11th Street stop.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=531+N+12th+St%2C+Philadelphia%2C+PA+19123">PhilaMOCA</a></div>
+        <div class="pick-time-cost">8:00 PM · Not listed</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">2</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://do215.com/events/2026/12/3/slayher-philly-s-only-all-heavy-metal-drag-show-tickets">SLAYHER: Philly’s Only All Heavy Metal Drag Show</a></div>
+        <div class="pick-why">Billed as Philly&#39;s only all-heavy-metal drag show, SLAYHER fuses two of this report&#39;s recurring throughlines — metal and subversive queer performance — into one bill instead of treating them as separate nights. It&#39;s the kind of specific, unrepeatable combination that&#39;s easy to miss if you&#39;re not already watching for it. Northern Liberties, Spring Garden St — a short walk from the Market-Frankford Line&#39;s Spring Garden stop.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=435+Spring+Garden+St%2C+Philadelphia%2C+PA+19123">Silk City</a></div>
+        <div class="pick-time-cost">7:00 PM · Not listed</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">3</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://www.lightboxfilmcenter.org/events/caligaris-cure-lightbox-members-screening">Caligari&#39;s Cure LIGHTBOX MEMBERS SCREENING</a></div>
+        <div class="pick-why">Lightbox Film Center&#39;s rare members-only screening of Caligari&#39;s Cure trades directly on the German Expressionist horror reference its title promises — one more entry in Lightbox&#39;s own film/horror programming, a source that almost never turns up in these listings. *(Confirm details: the listing doesn&#39;t make clear whether non-members can attend.)* Logan Square, at Moore College of Art &amp; Design on Race St.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=1916+Race+St%2C+Philadelphia%2C+PA+19103">Moore College of Art &amp; Design, 1916 Race St, Philadelphia, PA 19103, USA</a></div>
+        <div class="pick-time-cost">7:00 PM · Not listed</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="hm">Honorable mentions: 🎶 Beginner Soldering: Modded Audio Aux Cable at Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States · Conversation and Book Signing with Moriel Rothman at Philadelphia Ethical Society</p>
+
+  <h3 class="cat-label">🎵 Music &amp; Concerts</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/3/slayher-philly-s-only-all-heavy-metal-drag-show-tickets">⭐ SLAYHER: Philly’s Only All Heavy Metal Drag Show</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Silk City</div>
+      <div class="event-time">7:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/3/la-securite-with-cdsm-tickets">⭐ La Sécurité, with CDSM, Flavorless Gum</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">PhilaMOCA</div>
+      <div class="event-time">8:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/3/temples-tickets">Temples</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Underground Arts</div>
+      <div class="event-time">8:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">🎬 Film &amp; Cinema</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.lightboxfilmcenter.org/events/caligaris-cure-lightbox-members-screening">⭐ Caligari&#39;s Cure LIGHTBOX MEMBERS SCREENING</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Moore College of Art &amp; Design, 1916 Race St, Philadelphia, PA 19103, USA</div>
+      <div class="event-time">7:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">📚 Literary</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/3/conversation-and-book-signing-with-moriel-rothman-tickets">Conversation and Book Signing with Moriel Rothman</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Philadelphia Ethical Society</div>
+      <div class="event-time">6:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">🤝 Community &amp; Politics</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/3/justice-101-faith-sanctuary-and-community-tickets">Justice 101: Faith, Sanctuary, and Community</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Eastern State Penitentiary</div>
+      <div class="event-time">5:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">🎨 Arts &amp; Workshops</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/3/warp-and-weft-of-radical-joy-tickets">Warp and Weft of Radical Joy</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">The Fabric Workshop and Museum</div>
+      <div class="event-time">5:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">💻 Tech &amp; Maker</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNzRvajhiOWg2c3NqY2NwZzcwcDMwYzFkNjRyamlkaGo2NHBqY2MxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&amp;ctz=America/New_York">🎶 Beginner Soldering: Modded Audio Aux Cable</a></div>
+      <div class="event-note">Beginner-friendly soldering workshop building a 3.5mm audio aux cable with a volume knob; $4.86 kit, sliding-scale instructor donation.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States</div>
+      <div class="event-time">2:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.meetup.com/code-coffee-philly/events/317426127/">Base44 - Data &amp; analytics build night</a></div>
+      <div class="event-note">Four-part evening turning a recurring team report into a self-serve app with Base44; vendor-hosted.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Temple University Center City Campus, 1515 Market St, Philadelphia, PA 19102, USA</div>
+      <div class="event-time">5:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.meetup.com/philly-hardware/events/317499725/">Philly Hardware Meetup Holiday Happy Hour!</a></div>
+      <div class="event-note">Casual holiday happy hour for hardware makers at Craft Hall; no featured speakers this time, cash bar.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Craft Hall, 901 N Delaware Ave, Philadelphia, PA 19123, USA</div>
+      <div class="event-time">6:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <hr class="day-sep">
+  <h2 class="day-header" id="friday">
+    <span class="day-name">Friday</span>
+    <time class="day-date" datetime="2026-12-04">December 4</time>
+    <span class="day-rule"></span>
+  </h2>
+
+  <div class="top3-card">
+    <h3 class="top3-label">⭐ Top 3 Picks</h3>
+    <div class="top3-pick">
+      <div class="pick-num">1</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://do215.com/events/2026/12/4/call-of-cthulhu-live-tickets">Call of Cthulhu Live!</a></div>
+        <div class="pick-why">The Glass Cannon Network brings its actual-play tabletop show to the stage for a live Call of Cthulhu session — Lovecraftian horror performed rather than screened, at Philly&#39;s most storied punk venue doing something entirely outside its usual booking. R5&#39;s listing puts doors at 7:30 and the show at 8, with tickets around $48. Center City, near Rittenhouse Square.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=2125+Chestnut+St%2C+Philadelphia%2C+PA+19103">First Unitarian Church</a></div>
+        <div class="pick-time-cost">8:00 PM · Not listed</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">2</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://do215.com/events/2026/12/4/philly-dsa-fundraiser-for-2027-city-council-tickets">Philly DSA Fundraiser for 2027 City Council</a></div>
+        <div class="pick-why">Philly DSA&#39;s fundraiser is pitched explicitly at next year&#39;s city council races — direct, unambiguous leftist electoral organizing rather than a generic mixer, and a chance to put money behind candidates before primary season gets loud. Hosted at the Ethical Society, a regular home for the city&#39;s political-education and activist programming. Rittenhouse Square, Center City.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=1906+Rittenhouse+Square%2C+Philadelphia%2C+PA+19103">Philadelphia Ethical Society</a></div>
+        <div class="pick-time-cost">7:00 PM · Not listed</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">3</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://www.therotunda.org/event/bowerbird-pres-water-can-assume-any-form-matthew-levy-tenor-saxophone-and-electronics">In-person! Bowerbird pres. Water Can Assume Any Form Matthew Levy, tenor saxophone and electronics</a></div>
+        <div class="pick-why">Bowerbird is Philadelphia&#39;s sharpest curator of experimental and new music, and this one pairs tenor saxophone with live electronics for a single-artist set that leans into exactly the free-jazz-adjacent, boundary-pushing territory this report tracks. The Rotunda&#39;s standing weeklies get deprioritized in this report on purpose, but its one-off programming like this is exactly what the venue is elevated for. West Philly, University City — a block off the Market-Frankford Line&#39;s 40th Street stop.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=4014+Walnut+St%2C+Philadelphia%2C+PA+19104">The Rotunda, 4014 Walnut St, Philadelphia, PA 19104</a></div>
+        <div class="pick-time-cost">8:00 PM · Not listed</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="hm">Honorable mentions: The Late(ish) Poetry Show at PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123 · The Carp (Clevo), Real Shocks, Sweepers, DNA Cream at Cousin Danny&#39;s (5001 Market Street)</p>
+
+  <h3 class="cat-label">🎵 Music &amp; Concerts</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.therotunda.org/event/bowerbird-pres-water-can-assume-any-form-matthew-levy-tenor-saxophone-and-electronics">⭐ In-person! Bowerbird pres. Water Can Assume Any Form Matthew Levy, tenor saxophone and electronics</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">The Rotunda, 4014 Walnut St, Philadelphia, PA 19104</div>
+      <div class="event-time">8:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://philly.askapunk.net/event/the-carp-clevo-real-shocks-sweepers-dna-cream">The Carp (Clevo), Real Shocks, Sweepers, DNA Cream</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Cousin Danny&#39;s (5001 Market Street)</div>
+      <div class="event-time">7:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">📚 Literary</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.thephillypigeon.org/">The Late(ish) Poetry Show</a></div>
+      <div class="event-note">Hosted by The Philly Pigeon poetry collective at PhilaMOCA; $15–$25 sliding scale, two sets.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123</div>
+      <div class="event-time">8:00, 8:30</div>
+      <div class="price-paid">$15–$25</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">🤝 Community &amp; Politics</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/4/philly-dsa-fundraiser-for-2027-city-council-tickets">⭐ Philly DSA Fundraiser for 2027 City Council</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Philadelphia Ethical Society</div>
+      <div class="event-time">7:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">💻 Tech &amp; Maker</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjBzM2FiOWg2c3NqY2QxZzZzcDMwYzFkNjRyamlkaGs2NHEzOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&amp;ctz=America/New_York">💻 Philly 2600 Meetup</a></div>
+      <div class="event-note">Monthly gathering for local hackers, phreaks, and infosec folks — the long-running 2600 meetup network&#39;s Philly chapter.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States</div>
+      <div class="event-time">6:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.meetup.com/dc_215/events/316815980/">Open House</a></div>
+      <div class="event-note">Casual hacker-space show-and-tell — bring your war-driving rig or Flipper Zero, or just hang out.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Ex Machina Parlor, 319 N 11th St Room 5D</div>
+      <div class="event-time">6:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.meetup.com/code-coffee-philly/events/317285508/">Decision Models: OpenJev, Decision 2.0 &amp; Runpod</a></div>
+      <div class="event-note">Building faster, cheaper AI agents using decision models instead of an LLM for every step, with OpenJev, Decision 2.0, and Runpod.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">(online)</div>
+      <div class="event-time">7:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">👻 Horror &amp; Occult</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/4/call-of-cthulhu-live-tickets">⭐ Call of Cthulhu Live!</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">First Unitarian Church</div>
+      <div class="event-time">8:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.meetup.com/philadelphia-horror-meetup-group/events/317576019/">UNHOLY NIGHT (2026)</a></div>
+      <div class="event-note">A family&#39;s Christmas Eve dinner turns deadly when a reanimated grandmother crashes the celebration with murderous intent.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">(online)</div>
+      <div class="event-time">9:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <hr class="day-sep">
+  <h2 class="day-header" id="saturday">
+    <span class="day-name">Saturday</span>
+    <time class="day-date" datetime="2026-12-05">December 5</time>
+    <span class="day-rule"></span>
+  </h2>
+
+  <div class="top3-card">
+    <h3 class="top3-label">⭐ Top 3 Picks</h3>
+    <div class="top3-pick">
+      <div class="pick-num">1</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://www.google.com/calendar/event?eid=N2w0dWR2MGhyaHNhZmI4cnAza2JkOXAzMDEgdDhxbWl2ZTYzbjI3bWRqN2d0MDNudGMydThAZw&amp;ctz=America/New_York">&quot;On Un/Certainty&quot; | Natasha Lennard and Malcolm Harris</a></div>
+        <div class="pick-why">Natasha Lennard — Intercept columnist and author of Being Numerous — discusses her new book On Un/Certainty with Malcolm Harris, whose Palo Alto was a genuine bestseller take on California capitalism&#39;s roots; two of the sharper left-wing nonfiction writers working right now, in conversation at the city&#39;s anarchist bookstore. This is exactly the political-education programming Wooden Shoe exists for, not a reading with a Q&amp;A tacked on. South Philly, on South Street.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=704+South+St%2C+Philadelphia%2C+PA+19147">Wooden Shoe Books, 704 South St, Philadelphia, PA 19147</a></div>
+        <div class="pick-time-cost">6:00 PM · Not listed</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">2</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://do215.com/events/2026/12/5/krampusnacht-burlesque-and-drag-tickets">Krampusnacht burlesque and drag</a></div>
+        <div class="pick-why">Krampus — the horned, child-punishing counterpart to St. Nick in Alpine folklore — gets a burlesque-and-drag treatment that fuses this report&#39;s horror/occult throughline with its subversive-nightlife one in a single seasonal show, rather than running them as separate nights. It&#39;s the kind of specific pairing that&#39;s easy to miss under a generic &quot;holiday party&quot; listing. Callowhill, a short walk from the Convention Center area.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue">Prism Arts Philadelphia</div>
+        <div class="pick-time-cost">8:00 PM · Not listed</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">3</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://www.therotunda.org/event/trans-art-mart">In-person! Trans Art Mart</a></div>
+        <div class="pick-why">A trans-run, trans-focused art market at The Rotunda — direct support for queer and trans makers rather than a generic craft fair, and exactly the kind of one-off community programming that gets this venue elevated in the first place (its standing weeklies are a different story). West Philly, University City — a block off the Market-Frankford Line&#39;s 40th Street stop.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=4014+Walnut+St%2C+Philadelphia%2C+PA+19104">The Rotunda, 4014 Walnut St, Philadelphia, PA 19104</a></div>
+        <div class="pick-time-cost">11:00 AM · Not listed</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="hm">Honorable mentions: Minor Victories Tour | Porcelain at PhilaMOCA · Our Stories with AAMP &amp; Uncle Bobbie at The African American Museum in Philadelphia</p>
+
+  <h3 class="cat-label">🎵 Music &amp; Concerts</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://r5productions.com/event/porcelain/philamoca/philadelphia-pennsylvania/">Minor Victories Tour | Porcelain</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">PhilaMOCA</div>
+      <div class="event-time">Doors: 7:30 pm | Show: 8 pm</div>
+      <div class="price-paid">$19.13</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/5/dead-wrong-2nd-annual-holiday-show-tickets">Dead Wrong: 2nd Annual Holiday Show</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">MilkBoy</div>
+      <div class="event-time">7:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/5/winner-of-the-ella-fitzgerald-competition-lucy-wijnands-saxophonist-victor-north-his-quartet-tickets">Winner of the Ella Fitzgerald Competition Lucy Wijnands + Saxophonist Victor North &amp; His Quartet</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Chris&#39; Jazz Cafe</div>
+      <div class="event-time">7:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">📚 Literary</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.google.com/calendar/event?eid=N2w0dWR2MGhyaHNhZmI4cnAza2JkOXAzMDEgdDhxbWl2ZTYzbjI3bWRqN2d0MDNudGMydThAZw&amp;ctz=America/New_York">⭐ &quot;On Un/Certainty&quot; | Natasha Lennard and Malcolm Harris</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Wooden Shoe Books, 704 South St, Philadelphia, PA 19147</div>
+      <div class="event-time">6:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/5/our-stories-with-aamp-uncle-bobbie-s-tenderheaded-with-michaela-angela-davis-tickets">Our Stories with AAMP &amp; Uncle Bobbie</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">The African American Museum in Philadelphia</div>
+      <div class="event-time">6:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">🤝 Community &amp; Politics</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.therotunda.org/event/trans-art-mart">⭐ In-person! Trans Art Mart</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">The Rotunda, 4014 Walnut St, Philadelphia, PA 19104</div>
+      <div class="event-time">11:00 AM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">💻 Tech &amp; Maker</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.meetup.com/code-coffee-philly/events/316048094/">Claude Code Philly</a></div>
+      <div class="event-note">Weekly hands-on meetup for builders using Claude Code to prototype, refactor, and pair-program.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Turkish Brew, 1444 N 7th St, Philadelphia, PA 19122</div>
+      <div class="event-time">1:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">👻 Horror &amp; Occult</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/5/krampusnacht-burlesque-and-drag-tickets">⭐ Krampusnacht burlesque and drag</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Prism Arts Philadelphia</div>
+      <div class="event-time">8:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.meetup.com/philadelphia-horror-meetup-group/events/317576081/">BEST PANCAKES IN THE COUNTY (2026)</a></div>
+      <div class="event-note">A cunning criminal returns to his remote diner after a botched FBI heist; rival assassins and a corrupt agent collide in the aftermath.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">(online)</div>
+      <div class="event-time">9:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://phillygoth.net/events/sex-dwarf-presents-let-there-be-light-2/">Sex Dwarf presents Let There Be Light</a></div>
+      <div class="event-note">DJ Robert Drake spins goth/industrial; $5 cover before 9pm, $10 after.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Broad Hall, 699 N. Broad St.</div>
+      <div class="event-time">Various</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <hr class="day-sep">
+  <h2 class="day-header" id="sunday">
+    <span class="day-name">Sunday</span>
+    <time class="day-date" datetime="2026-12-06">December 6</time>
+    <span class="day-rule"></span>
+  </h2>
+
+  <div class="top3-card">
+    <h3 class="top3-label">⭐ Top 3 Picks</h3>
+    <div class="top3-pick">
+      <div class="pick-num">1</div>
+      <div class="pick-main">
+        <div class="pick-name"><a href="https://open.spotify.com/artist/5SlxIxRqgFVFeSfpG6SHdf">Koffin Kats</a> + Voodoo Glow Skulls</div>
+        <div class="pick-why">Koffin Kats are horror-punk psychobilly lifers, and Voodoo Glow Skulls bring a ska-punk pedigree stretching back to the Epitaph &#39;90s — a bill that lands squarely on both the punk and horror throughlines this report tracks, on one stage the same night rather than split across two shows. Callowhill, a short walk from the Convention Center — nearest is the Broad Street Line at Race-Vine.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=1200+Callowhill+St%2C+Philadelphia%2C+PA+19123">Underground Arts</a></div>
+        <div class="pick-time-cost">7:00 PM · Not listed</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">2</div>
+      <div class="pick-main">
+        <div class="pick-name"><a href="https://open.spotify.com/artist/0P56i1KRTfv8CWGuPBjJD9">Isaiah J. Thompson</a></div>
+        <div class="pick-why">Isaiah J. Thompson is one of the sharper young jazz pianists working right now — a real, living continuation of the tradition rather than an archival-only act — and he&#39;s playing a full set at Annenberg the same weekend he&#39;s also teaching a masterclass there, which says something about how seriously the venue is treating the booking. University City, West Philly.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=3680+Walnut+St%2C+Philadelphia%2C+PA+19104">Annenberg Center for the Performing Arts</a></div>
+        <div class="pick-time-cost">7:00 PM · Not listed</div>
+      </div>
+    </div>
+    <div class="top3-pick">
+      <div class="pick-num">3</div>
+      <div class="pick-main">
+        <div class="pick-name"><a class="event-link" href="https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjBzMzJiOWg2c3NqY2Q5bjY4czMwYzFkNjRyamlkaGw2c3MzNGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&amp;ctz=America/New_York">🪩 RP2040 VJ Workshop</a></div>
+        <div class="pick-why">Build your own RP2040-based hardware for making live video art — the hands-on, build-it-yourself electronics project that&#39;s exactly Iffy Books&#39; lane, landing right on the DIY-electronics throughline this report keeps coming back to. The specific build is still TBD per the listing, so confirm what to bring before showing up. Point Breeze-adjacent, 404 S 20th St.</div>
+      </div>
+      <div class="pick-meta">
+        <div class="pick-venue"><a href="https://www.google.com/maps/search/?api=1&amp;query=404+S+20th+St%2C+Philadelphia%2C+PA+19146">Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States</a></div>
+        <div class="pick-time-cost">4:00 PM · Not listed</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="hm">Honorable mentions: 🏠 IndieWeb Homebrew Website Club at Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States · Genevieve Artadi ft. Louis Cole &amp; Chiquita Magic at MilkBoy</p>
+
+  <h3 class="cat-label">🎵 Music &amp; Concerts</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/6/koffin-kats-voodoo-glow-skulls-tickets">⭐ Koffin Kats + Voodoo Glow Skulls</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Underground Arts</div>
+      <div class="event-time">7:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/6/isaiah-j-thompson-tickets">⭐ Isaiah J. Thompson</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Annenberg Center for the Performing Arts</div>
+      <div class="event-time">7:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/6/genevieve-artadi-ft-louis-cole-chiquita-magic-tickets">Genevieve Artadi ft. Louis Cole &amp; Chiquita Magic</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">MilkBoy</div>
+      <div class="event-time">7:30 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://do215.com/events/2026/12/6/eloise-the-drama-queen-tour-tickets">Eloise - The Drama Queen Tour</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">The Foundry</div>
+      <div class="event-time">8:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.etix.com/ticket/p/90998079/">Castration Movie Chapter iii</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123</div>
+      <div class="event-time">7:00, 7:30</div>
+      <div class="price-paid">$12</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">💻 Tech &amp; Maker</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjBzMzJiOWg2c3NqY2Q5bjY4czMwYzFkNjRyamlkaGw2c3MzNGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&amp;ctz=America/New_York">⭐ 🪩 RP2040 VJ Workshop</a></div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States</div>
+      <div class="event-time">4:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjByM2ViOWg2c3NqY2Q5bzYwbzMwYzFkNjRyamlkaGw3MHJqNGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&amp;ctz=America/New_York">🏠 IndieWeb Homebrew Website Club</a></div>
+      <div class="event-note">Global network of meetups for reclaiming your web presence from social-media platforms; support for personal sites and blogging welcome.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States</div>
+      <div class="event-time">6:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <h3 class="cat-label">👻 Horror &amp; Occult</h3>
+  <div class="event-card">
+    <div class="event-left">
+      <div class="event-name"><a href="https://www.meetup.com/philadelphia-horror-meetup-group/events/317448401/">TV SHOW NIGHT: Dexter: Resurrection - Season 2</a></div>
+      <div class="event-note">Weekly watch-along for Dexter: Resurrection Season 2; this week is Episode 6.</div>
+    </div>
+    <div class="event-right">
+      <div class="event-venue">(online)</div>
+      <div class="event-time">9:00 PM</div>
+      <div class="price-paid">Not listed</div>
+    </div>
+  </div>
+
+  <!-- ALL WEEK / RECURRING -->
+  <h2 class="allweek-label">All Week / Recurring</h2>
+  <table class="allweek-table">
+    <thead><tr><th>Event</th><th>Venue</th><th>This week</th><th>Price</th></tr></thead>
+    <tr>
+      <td data-label="Event"><strong>Highlights of the Museum</strong></td>
+      <td data-label="Venue">Philadelphia Art Museum</td>
+      <td data-label="This week">Mon, Thu, Fri, Sat, Sun</td>
+      <td data-label="Price">Not listed</td>
+    </tr>
+    <tr>
+      <td data-label="Event"><strong>Exhibition Tour: Marcel Duchamp</strong></td>
+      <td data-label="Venue">Philadelphia Art Museum</td>
+      <td data-label="This week">Mon, Thu, Fri, Sat, Sun</td>
+      <td data-label="Price">Not listed</td>
+    </tr>
+    <tr>
+      <td data-label="Event"><strong>Impressionism &amp; Beyond</strong></td>
+      <td data-label="Venue">Philadelphia Art Museum</td>
+      <td data-label="This week">Mon, Thu, Fri, Sat, Sun</td>
+      <td data-label="Price">Not listed</td>
+    </tr>
+    <tr>
+      <td data-label="Event"><strong>A Nation of Artists Tour</strong></td>
+      <td data-label="Venue">Philadelphia Art Museum</td>
+      <td data-label="This week">Mon, Thu, Fri, Sat, Sun</td>
+      <td data-label="Price">Not listed</td>
+    </tr>
+    <tr>
+      <td data-label="Event"><strong>Titian to Turner</strong></td>
+      <td data-label="Venue">Philadelphia Art Museum</td>
+      <td data-label="This week">Mon, Thu, Fri, Sat, Sun</td>
+      <td data-label="Price">Not listed</td>
+    </tr>
+    <tr>
+      <td data-label="Event"><strong>Disney&#39;s FROZEN The Broadway Musical</strong></td>
+      <td data-label="Venue">Walnut Street Theatre</td>
+      <td data-label="This week">Wed, Thu, Fri, Sat, Sun</td>
+      <td data-label="Price">Not listed</td>
+    </tr>
+    <tr>
+      <td data-label="Event"><strong>The Weir</strong></td>
+      <td data-label="Venue">St Stephen&#39;s Theater</td>
+      <td data-label="This week">Wed, Thu, Fri, Sat, Sun</td>
+      <td data-label="Price">Not listed</td>
+    </tr>
+    <tr>
+      <td data-label="Event"><strong>Experiencing Esherick Tour</strong></td>
+      <td data-label="Venue">Wharton Esherick Museum</td>
+      <td data-label="This week">Wed, Thu, Fri, Sat, Sun</td>
+      <td data-label="Price">Not listed</td>
+    </tr>
+    <tr>
+      <td data-label="Event"><strong>Pippin</strong></td>
+      <td data-label="Venue">Quintessence Theatre</td>
+      <td data-label="This week">Wed, Thu, Fri, Sat, Sun</td>
+      <td data-label="Price">Not listed</td>
+    </tr>
+  </table>
+
+  <!-- WEEK IN NUMBERS -->
+  <h2 class="stats-label">Week in Numbers</h2>
+
+  <div class="funnel">
+    <div class="funnel-stage">
+      <div class="funnel-value">809</div>
+      <div class="funnel-label">Collected</div>
+    </div>
+    <div class="funnel-stage">
+      <div class="funnel-value">672</div>
+      <div class="funnel-label">Candidates</div>
+      <div class="funnel-drop">−17% from collected</div>
+    </div>
+    <div class="funnel-stage">
+      <div class="funnel-value">73</div>
+      <div class="funnel-label">Listed</div>
+      <div class="funnel-drop">−89% from candidates</div>
+    </div>
+    <div class="funnel-stage">
+      <div class="funnel-value">20</div>
+      <div class="funnel-label">Top 3 picks</div>
+      <div class="funnel-drop">−73% from listed</div>
+    </div>
+  </div>
+
+  <div class="stats-block">
+    <h3 class="stats-block-title">By category</h3>
+    <div class="stats-legend"><span class="swatch swatch-top3"></span>Top 3 pick <span class="swatch swatch-listed"></span>listed, not picked</div>
+    <div class="statbar-row" title="🎵 Music &amp; Concerts: 6 of 21 listed events became a Top 3 pick">
+      <div class="statbar-name">🎵 Music &amp; Concerts</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-top3" style="width: 28.6%"></span>
+        <span class="statbar-fill statbar-rest" style="width: 71.4%"></span>
+      </div>
+      <div class="statbar-value"><strong>6</strong> / 21</div>
+    </div>
+    <div class="statbar-row" title="💻 Tech &amp; Maker: 3 of 13 listed events became a Top 3 pick">
+      <div class="statbar-name">💻 Tech &amp; Maker</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-top3" style="width: 14.3%"></span>
+        <span class="statbar-fill statbar-rest" style="width: 47.6%"></span>
+      </div>
+      <div class="statbar-value"><strong>3</strong> / 13</div>
+    </div>
+    <div class="statbar-row" title="🎨 Arts &amp; Workshops: 0 of 11 listed events became a Top 3 pick">
+      <div class="statbar-name">🎨 Arts &amp; Workshops</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-rest" style="width: 52.4%"></span>
+      </div>
+      <div class="statbar-value"><strong>0</strong> / 11</div>
+    </div>
+    <div class="statbar-row" title="👻 Horror &amp; Occult: 3 of 10 listed events became a Top 3 pick">
+      <div class="statbar-name">👻 Horror &amp; Occult</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-top3" style="width: 14.3%"></span>
+        <span class="statbar-fill statbar-rest" style="width: 33.3%"></span>
+      </div>
+      <div class="statbar-value"><strong>3</strong> / 10</div>
+    </div>
+    <div class="statbar-row" title="📚 Literary: 1 of 8 listed events became a Top 3 pick">
+      <div class="statbar-name">📚 Literary</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-top3" style="width: 4.8%"></span>
+        <span class="statbar-fill statbar-rest" style="width: 33.3%"></span>
+      </div>
+      <div class="statbar-value"><strong>1</strong> / 8</div>
+    </div>
+    <div class="statbar-row" title="🤝 Community &amp; Politics: 4 of 7 listed events became a Top 3 pick">
+      <div class="statbar-name">🤝 Community &amp; Politics</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-top3" style="width: 19.0%"></span>
+        <span class="statbar-fill statbar-rest" style="width: 14.3%"></span>
+      </div>
+      <div class="statbar-value"><strong>4</strong> / 7</div>
+    </div>
+    <div class="statbar-row" title="🎬 Film &amp; Cinema: 3 of 3 listed events became a Top 3 pick">
+      <div class="statbar-name">🎬 Film &amp; Cinema</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-top3" style="width: 14.3%"></span>
+      </div>
+      <div class="statbar-value"><strong>3</strong> / 3</div>
+    </div>
+  </div>
+
+  <div class="stats-block">
+    <h3 class="stats-block-title">By source</h3>
+    <div class="statbar-row" title="Do215 supplied 40 of this week's listed events">
+      <div class="statbar-name">Do215</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-rest" style="width: 100.0%"></span>
+      </div>
+      <div class="statbar-value">40</div>
+    </div>
+    <div class="statbar-row" title="Meetup supplied 12 of this week's listed events">
+      <div class="statbar-name">Meetup</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-rest" style="width: 30.0%"></span>
+      </div>
+      <div class="statbar-value">12</div>
+    </div>
+    <div class="statbar-row" title="Iffy Books supplied 8 of this week's listed events">
+      <div class="statbar-name">Iffy Books</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-rest" style="width: 20.0%"></span>
+      </div>
+      <div class="statbar-value">8</div>
+    </div>
+    <div class="statbar-row" title="PhilaMOCA supplied 3 of this week's listed events">
+      <div class="statbar-name">PhilaMOCA</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-rest" style="width: 7.5%"></span>
+      </div>
+      <div class="statbar-value">3</div>
+    </div>
+    <div class="statbar-row" title="Lightbox Film Center supplied 2 of this week's listed events">
+      <div class="statbar-name">Lightbox Film Center</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-rest" style="width: 5.0%"></span>
+      </div>
+      <div class="statbar-value">2</div>
+    </div>
+    <div class="statbar-row" title="The Rotunda supplied 2 of this week's listed events">
+      <div class="statbar-name">The Rotunda</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-rest" style="width: 5.0%"></span>
+      </div>
+      <div class="statbar-value">2</div>
+    </div>
+    <div class="statbar-row" title="Wooden Shoe Books supplied 2 of this week's listed events">
+      <div class="statbar-name">Wooden Shoe Books</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-rest" style="width: 5.0%"></span>
+      </div>
+      <div class="statbar-value">2</div>
+    </div>
+    <div class="statbar-row" title="Philly Ask A Punk supplied 1 of this week's listed events">
+      <div class="statbar-name">Philly Ask A Punk</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-rest" style="width: 2.5%"></span>
+      </div>
+      <div class="statbar-value">1</div>
+    </div>
+    <div class="statbar-row" title="Phillygoth.net supplied 1 of this week's listed events">
+      <div class="statbar-name">Phillygoth.net</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-rest" style="width: 2.5%"></span>
+      </div>
+      <div class="statbar-value">1</div>
+    </div>
+    <div class="statbar-row" title="R5 Productions supplied 1 of this week's listed events">
+      <div class="statbar-name">R5 Productions</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-rest" style="width: 2.5%"></span>
+      </div>
+      <div class="statbar-value">1</div>
+    </div>
+    <div class="statbar-row" title="The Key by WXPN supplied 1 of this week's listed events">
+      <div class="statbar-name">The Key by WXPN</div>
+      <div class="statbar-track">
+        <span class="statbar-fill statbar-rest" style="width: 2.5%"></span>
+      </div>
+      <div class="statbar-value">1</div>
+    </div>
+  </div>
+
+  <p class="stats-health">
+    21 sources collected · 16 contributed events ·
+    none below their expected floor
+  </p>
+
+  <!-- SOURCES FOOTER -->
+  <div class="sources">
+    <a href="https://do215.com">Do215</a><span class="source-count">40</span> ·
+    <a href="https://lightboxfilmcenter.org">Lightbox Film Center</a><span class="source-count">2</span> ·
+    <a href="https://cinesp.net" class="source-silent">cinéSPEAK</a> ·
+    <a href="https://filmadelphia.org" class="source-silent">Philadelphia Film Society</a> ·
+    <a href="https://philamoca.org">PhilaMOCA</a><span class="source-count">3</span> ·
+    <a href="https://phillygoth.net">Phillygoth.net</a><span class="source-count">1</span> ·
+    <a href="https://www.philly-shows.com" class="source-silent">Philly-Shows.com</a> ·
+    <a href="https://iffybooks.net">Iffy Books</a><span class="source-count">8</span> ·
+    <a href="https://woodenshoebooks.org">Wooden Shoe Books</a><span class="source-count">2</span> ·
+    <a href="https://therotunda.org">The Rotunda</a><span class="source-count">2</span> ·
+    <a href="https://r5productions.com">R5 Productions</a><span class="source-count">1</span> ·
+    <a href="https://philly.askapunk.net">Philly Ask A Punk</a><span class="source-count">1</span> ·
+    <a href="https://xpn.org">The Key by WXPN</a><span class="source-count">1</span> ·
+    <a href="https://meetup.com">Meetup</a><span class="source-count">12</span> ·
+    <a href="https://lu.ma" class="source-silent">Luma</a> ·
+    <a href="https://calendar.google.com" class="source-silent">Google Calendar</a>
+  </div>
+
+</div>
+</body>
+</html>
