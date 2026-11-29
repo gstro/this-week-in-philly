@@ -1,0 +1,1236 @@
+{
+  "week": "2026-11-30",
+  "total_events_after_dedup": 672,
+  "collection_failures": [],
+  "days": [
+    {
+      "date": "2026-11-30",
+      "day_name": "Monday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "BIRDEMIC: SHOCK AND TERROR (2010)",
+          "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "venue_id": "489686",
+          "time": "7:00 PM",
+          "cost": "$10",
+          "url": "https://www.etix.com/ticket/p/66834411/",
+          "category": "🎬 Film & Cinema",
+          "source": "PhilaMOCA",
+          "is_music": false,
+          "sold_out": false,
+          "why": "PhilaMOCA's midnight-movie staple returns for the so-bad-it's-legendary killer-eagle disaster flick, the kind of gloriously inept cult horror the venue built its whole identity on screening to a rowdy, talk-back crowd. There are actually two showings crammed into one listing (7:00 and 7:30), so double check which you're booked for. $10, at 531 N 12th St near the Convention Center — closest is the Market-Frankford Line's 11th Street stop or the Broad Street Line at Race-Vine, a few blocks either way."
+        },
+        {
+          "rank": 2,
+          "title": "Cinema with Comrades Happy Hour + Movie Meetup",
+          "venue": "PFS Bourse Movie Theater",
+          "venue_id": "533702",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/cinema-with-comrades-happy-hour-movie-meetup-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A standing happy-hour-and-movie meetup for lefty film fans at the Bourse's PFS theater — drinks and conversation built around a screening, organized explicitly as a space for \"comrades\" rather than a studio marketing push. Do215 files it under Charity & Activism, not a plain screening, which tracks with the politically-minded crowd it's aimed at. Old City, inside The Bourse — a short walk from the Market-Frankford Line's 2nd Street stop."
+        }
+      ],
+      "honorable_mentions": [],
+      "events": [
+        {
+          "title": "Lena L. Presents: Gift & A Curse",
+          "venue": "City Winery",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/lena-l-presents-gift-a-curse-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "toomanystrikers",
+          "venue": "Underground Arts",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/toomanystrikers-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Jaeychino",
+          "venue": "Underground Arts",
+          "time": "",
+          "cost": "Not listed",
+          "url": "https://xpn.org/event/jaeychino/",
+          "category": "🎵 Music & Concerts",
+          "source": "WXPN",
+          "sold_out": false
+        },
+        {
+          "title": "BIRDEMIC: SHOCK AND TERROR (2010)",
+          "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+          "time": "7:00, 7:30",
+          "cost": "$10",
+          "url": "https://www.etix.com/ticket/p/66834411/",
+          "category": "🎬 Film & Cinema",
+          "source": "PhilaMOCA",
+          "sold_out": false
+        },
+        {
+          "title": "\"The Dispossessed\" Book Club: Session #",
+          "venue": "Philadelphia",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/the-dispossessed-book-club-session-tickets",
+          "category": "📚 Literary",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Mondays @ McCormick's - - 2000 Market St. Every Monday @ noon - Demand Dave McCormick meet with us!",
+          "venue": "Senator McCormicks Philly Ofc.",
+          "time": "12:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/mondays-mccormick-s-2000-market-st-every-monday-noon-demand-dave-mccormick-meet-with-us-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Cinema with Comrades Happy Hour + Movie Meetup",
+          "venue": "PFS Bourse Movie Theater",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/cinema-with-comrades-happy-hour-movie-meetup-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Highlights of the Museum",
+          "venue": "Philadelphia Art Museum",
+          "time": "11:00 AM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/highlights-of-the-museum-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-11-30",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-05",
+            "2026-12-06"
+          ]
+        },
+        {
+          "title": "Exhibition Tour: Marcel Duchamp",
+          "venue": "Philadelphia Art Museum",
+          "time": "12:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/exhibition-tour-marcel-duchamp-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-11-30",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-05",
+            "2026-12-06"
+          ]
+        },
+        {
+          "title": "Impressionism & Beyond",
+          "venue": "Philadelphia Art Museum",
+          "time": "12:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/impressionism-beyond-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-11-30",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-05",
+            "2026-12-06"
+          ]
+        },
+        {
+          "title": "Exhibition Tour: Rodin’s Hands",
+          "venue": "Philadelphia Art Museum",
+          "time": "1:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/exhibition-tour-rodin-s-hands-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "A Nation of Artists Tour",
+          "venue": "Philadelphia Art Museum",
+          "time": "1:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/a-nation-of-artists-tour-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-11-30",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-05",
+            "2026-12-06"
+          ]
+        },
+        {
+          "title": "Titian to Turner",
+          "venue": "Philadelphia Art Museum",
+          "time": "2:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/titian-to-turner-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-11-30",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-05",
+            "2026-12-06"
+          ]
+        },
+        {
+          "title": "Edward Scissorhands Bingo Hosted by Mary-Leigh",
+          "venue": "City Winery",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/11/30/edward-scissorhands-bingo-hosted-by-mary-leigh-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "day_name": "Tuesday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Underoath - Define the Great Line 20th Anniversary Tour",
+          "venue": "The Fillmore",
+          "address": "29 E Allen St, Philadelphia, PA 19123",
+          "venue_id": "489688",
+          "time": "6:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/1/underoath-define-the-great-line-20th-anniversary-tour-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Underoath hit post-hardcore/metalcore's screamo-adjacent sweet spot two decades ago with Define the Great Line, and they're playing it start to finish for the anniversary — a one-night-only heavy show that won't repeat. WXPN corroborates a stacked bill with August Burns Red, Atreyu, and Emery, a lineup heavier than a typical Fillmore Tuesday. Fishtown, a few blocks from the Market-Frankford Line's Girard stop."
+        },
+        {
+          "rank": 2,
+          "title": "The Boulet Brothers Dragula Season 7 Viewing Party",
+          "venue": "Strangelove's",
+          "venue_id": "503139",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/1/the-boulet-brothers-dragula-season-7-viewing-party-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "is_music": false,
+          "sold_out": false,
+          "why": "The Boulet Brothers' campy horror-drag competition gets a season-7 watch party at a Gayborhood queer bar — a direct hit on the overlap between horror, camp, and the city's underground queer nightlife. It's a viewing party, not a live set, so expect a crowd there to heckle and cheer along more than sit quietly. Midtown Village, Center City."
+        },
+        {
+          "rank": 3,
+          "title": "🎶 Intro to DJing with Mixxx at PhillyCAM",
+          "venue": "PhillyCAM, 699 Ranstead St, Philadelphia, 19106, United States",
+          "address": "699 Ranstead St, Philadelphia, PA 19106",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjBzMzhiOWg2c3NqY2M5azcwbzMwYzFkNjRyamlkaGg2a3BqOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Mixxx is free, open-source DJ software, and this hands-on class at PhillyCAM — the city's public-access media and tech nonprofit — teaches it on real community-studio gear rather than a laptop demo, landing right at the overlap of DIY electronics and open-source software this report keeps tracking. Old City, inside PhillyCAM at 699 Ranstead St, a short walk from the Market-Frankford Line's 2nd Street stop; sign-up required via phillycam.org/workshops."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "We Are Scientists: 20 Years of With Love And Squalor",
+          "venue": "The Foundry"
+        },
+        {
+          "title": "Tracey Nelson, with Oldstar, Circle Of Fire",
+          "venue": "PhilaMOCA"
+        }
+      ],
+      "events": [
+        {
+          "title": "Underoath - Define the Great Line 20th Anniversary Tour",
+          "venue": "The Fillmore",
+          "time": "6:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/1/underoath-define-the-great-line-20th-anniversary-tour-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "We Are Scientists: 20 Years of With Love And Squalor",
+          "venue": "The Foundry",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/1/we-are-scientists-20-years-of-with-love-and-squalor-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Tracey Nelson, with Oldstar, Circle Of Fire",
+          "venue": "PhilaMOCA",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/1/tracey-nelson-with-oldstar-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "✏️ The Writing Room",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "5:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFqNm9zajBiOWg2c3NqY2M5azZncTMwYzFkNjRyamlkaGg2a3BqOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "📚 Literary",
+          "source": "Iffy Books",
+          "sold_out": false,
+          "note": "Three 40-minute silent-writing sprints with 10-minute breaks in between; BYO coffee and laptop."
+        },
+        {
+          "title": "The Moth Storyslam: Anything Goes",
+          "venue": "Punch Line",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/1/the-moth-storyslam-anything-goes-tickets",
+          "category": "📚 Literary",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "🎶 Intro to DJing with Mixxx at PhillyCAM",
+          "venue": "PhillyCAM, 699 Ranstead St, Philadelphia, 19106, United States",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjBzMzhiOWg2c3NqY2M5azcwbzMwYzFkNjRyamlkaGg2a3BqOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "sold_out": false
+        },
+        {
+          "title": "The Boulet Brothers Dragula Season 7 Viewing Party",
+          "venue": "Strangelove's",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/1/the-boulet-brothers-dragula-season-7-viewing-party-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "A CHRISTMAS HORROR STORY (2015)",
+          "venue": "(online)",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/philadelphia-horror-meetup-group/events/317575992/",
+          "category": "👻 Horror & Occult",
+          "source": "Meetup: Philadelphia Horror",
+          "sold_out": false,
+          "note": "Anthology of four interwoven Christmas Eve horror tales, framed by an ominous radio host."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "day_name": "Wednesday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Zoe Beloff presents Life Forgotten (screening and book launch)",
+          "venue": "Bok Auditorium, 800 Mifflin St, Philadelphia, PA 19148, USA",
+          "address": "800 Mifflin St, Philadelphia, PA 19148",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.lightboxfilmcenter.org/events/zoe-beloff-presents-life-forgotten-screening-and-book-launch",
+          "category": "🎬 Film & Cinema",
+          "source": "Lightbox Film Center",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Lightbox Film Center is Philadelphia's premier venue for exactly this kind of thing and almost never turns up in these listings — artist and filmmaker Zoe Beloff presents Life Forgotten with a companion book launch, pairing an experimental screening with the literary object it grew out of. It's held at Bok, the old vocational school turned maker/arts hub, rather than a standard cinema seat. South Philly, Bok Building at 800 Mifflin St."
+        },
+        {
+          "rank": 2,
+          "title": "NLG Know Your Rights and Risks Training",
+          "venue": "Wooden Shoe Books, 704 South St, Philadelphia, PA 19147",
+          "address": "704 South St, Philadelphia, PA 19147",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=YzhzNmFjcGtjbGgzMmI5bzY4cWo0YjlrNzFnajBiYjFjb282MmJiMWM5aGplY2I0YzVpNjhjMWhjNF8yMDI2MTIwMlQyMzAwMDBaIHQ4cW1pdmU2M24yN21kajdndDAzbnRjMnU4QGc&ctz=America/New_York",
+          "category": "🤝 Community & Politics",
+          "source": "Wooden Shoe Books",
+          "is_music": false,
+          "sold_out": false,
+          "why": "The National Lawyers Guild runs this know-your-rights training at Wooden Shoe, the city's anarchist bookshop and the house venue for exactly this kind of political-education programming — practical legal grounding on what to do if you're stopped, searched, or detained, aimed at people who actually show up to actions and canvasses. No ticket, no gatekeeping, just groundwork that makes the rest of this report's protest and canvass listings safer to attend. South Philly, on South Street."
+        },
+        {
+          "rank": 3,
+          "title": "Cracking <redacted>: Subverting Legacy Software",
+          "venue": "Reclaimers Hall, 319 N 11th St Room 5L",
+          "address": "319 N 11th St Room 5L",
+          "venue_address": "319 N 11th St Room 5L",
+          "selection_address": "319 N 11th St, Philadelphia, PA 19107",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/dc_215/events/317398760/",
+          "category": "💻 Tech & Maker",
+          "source": "Meetup: DC 215",
+          "is_music": false,
+          "sold_out": false,
+          "why": "DC215's AppSec Village session digs into a real reverse-engineering case — how a defender cracked a piece of legacy business licensing software using database queries, web-proxy interception, and .NET disassembly — and what the process means for anyone stuck maintaining systems nobody wants to touch. Open house at 6, talk at 6:45, Q&A after; light on specific tools, heavier on the durable process. Chinatown North, a short walk from the Convention Center — nearest is the Broad Street Line at Race-Vine or the Market-Frankford Line's 11th Street stop."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "🪐 Speculative Futures Reading Group: 'Neuromancer' by William Gibson",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States"
+        },
+        {
+          "title": "📼 Analog A/V Session",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States"
+        }
+      ],
+      "events": [
+        {
+          "title": "Rogê ~ Ensemble Novo",
+          "venue": "Kung Fu Necktie",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/2/roge-ensemble-novo-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Colleen Green and Sad13",
+          "venue": "Ortlieb's",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/2/colleen-green-and-sad13-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Zoe Beloff presents Life Forgotten (screening and book launch)",
+          "venue": "Bok Auditorium, 800 Mifflin St, Philadelphia, PA 19148, USA",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.lightboxfilmcenter.org/events/zoe-beloff-presents-life-forgotten-screening-and-book-launch",
+          "category": "🎬 Film & Cinema",
+          "source": "Lightbox Film Center",
+          "sold_out": false
+        },
+        {
+          "title": "🪐 Speculative Futures Reading Group: 'Neuromancer' by William Gibson",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNnNwM2ViOWg2c3NqY2NoajcwbzMwYzFkNjRyamlkaGk2Z3BqOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "📚 Literary",
+          "source": "Iffy Books",
+          "sold_out": false,
+          "note": "Iffy Books' speculative-fiction reading group tackles Gibson's Neuromancer; bumped to the first Wednesday of the month per the listing."
+        },
+        {
+          "title": "NLG Know Your Rights and Risks Training",
+          "venue": "Wooden Shoe Books, 704 South St, Philadelphia, PA 19147",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=YzhzNmFjcGtjbGgzMmI5bzY4cWo0YjlrNzFnajBiYjFjb282MmJiMWM5aGplY2I0YzVpNjhjMWhjNF8yMDI2MTIwMlQyMzAwMDBaIHQ4cW1pdmU2M24yN21kajdndDAzbnRjMnU4QGc&ctz=America/New_York",
+          "category": "🤝 Community & Politics",
+          "source": "Wooden Shoe Books",
+          "sold_out": false
+        },
+        {
+          "title": "Comics for Sudan",
+          "venue": "Nikki Lopez",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/2/comics-for-sudan-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Disney's FROZEN The Broadway Musical",
+          "venue": "Walnut Street Theatre",
+          "time": "2:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/2/wst-show-2-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-05",
+            "2026-12-06"
+          ]
+        },
+        {
+          "title": "The Weir",
+          "venue": "St Stephen's Theater",
+          "time": "2:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/2/the-weir-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-05",
+            "2026-12-06"
+          ]
+        },
+        {
+          "title": "Experiencing Esherick Tour",
+          "venue": "Wharton Esherick Museum",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/2/experiencing-esherick-tour-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-05",
+            "2026-12-06"
+          ]
+        },
+        {
+          "title": "Pippin",
+          "venue": "Quintessence Theatre",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/2/pippin-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-05",
+            "2026-12-06"
+          ]
+        },
+        {
+          "title": "OG CODE Coding!",
+          "venue": "Blockspace Community Coworking!, 215 S Broad St, Philadelphia, PA 19107",
+          "time": "1:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/code-coffee-philly/events/317597568/",
+          "category": "💻 Tech & Maker",
+          "source": "Meetup: Code & Coffee",
+          "sold_out": false,
+          "note": "Casual, pitch-free coding meetup for builders and designers, run with the Blockspace Community; RSVP with full name required for building security."
+        },
+        {
+          "title": "📼 Analog A/V Session",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "2:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNnNxMzRiOWg2c3NqY2NoaTYwbzMwYzFkNjRyamlkaGk2OHNqMGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "sold_out": false,
+          "note": "Hands-on VHS and audio-cassette analog-to-digital and digital-to-analog transfer equipment on site; registration coming soon."
+        },
+        {
+          "title": "Cracking <redacted>: Subverting Legacy Software",
+          "venue": "Reclaimers Hall, 319 N 11th St Room 5L",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/dc_215/events/317398760/",
+          "category": "💻 Tech & Maker",
+          "source": "Meetup: DC 215",
+          "sold_out": false
+        },
+        {
+          "title": "PRINCE OF DARKNESS (1987)",
+          "venue": "(online)",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/philadelphia-horror-meetup-group/events/317575999/",
+          "category": "👻 Horror & Occult",
+          "source": "Meetup: Philadelphia Horror",
+          "sold_out": false,
+          "note": "John Carpenter's 1987 film: grad students and scientists unleash an ancient evil after opening a sealed canister in an abandoned church."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "day_name": "Thursday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "La Sécurité, with CDSM, Flavorless Gum",
+          "venue": "PhilaMOCA",
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "venue_id": "489686",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/3/la-securite-with-cdsm-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "is_music": true,
+          "sold_out": false,
+          "why": "La Sécurité, Montreal's needling post-punk outfit, headlines PhilaMOCA with CDSM and Flavorless Gum opening — a genuine touring punk bill in a venue that usually reserves nights like this for exactly these bands. WXPN's own listing corroborates the full three-band lineup. $19.13 in advance per R5, at 531 N 12th St near the Convention Center — nearest is the Broad Street Line at Race-Vine or the Market-Frankford Line's 11th Street stop."
+        },
+        {
+          "rank": 2,
+          "title": "SLAYHER: Philly’s Only All Heavy Metal Drag Show",
+          "venue": "Silk City",
+          "address": "435 Spring Garden St, Philadelphia, PA 19123",
+          "venue_id": "489703",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/3/slayher-philly-s-only-all-heavy-metal-drag-show-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Billed as Philly's only all-heavy-metal drag show, SLAYHER fuses two of this report's recurring throughlines — metal and subversive queer performance — into one bill instead of treating them as separate nights. It's the kind of specific, unrepeatable combination that's easy to miss if you're not already watching for it. Northern Liberties, Spring Garden St — a short walk from the Market-Frankford Line's Spring Garden stop."
+        },
+        {
+          "rank": 3,
+          "title": "Caligari's Cure LIGHTBOX MEMBERS SCREENING",
+          "venue": "Moore College of Art & Design, 1916 Race St, Philadelphia, PA 19103, USA",
+          "address": "1916 Race St, Philadelphia, PA 19103",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.lightboxfilmcenter.org/events/caligaris-cure-lightbox-members-screening",
+          "category": "🎬 Film & Cinema",
+          "source": "Lightbox Film Center",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Lightbox Film Center's rare members-only screening of Caligari's Cure trades directly on the German Expressionist horror reference its title promises — one more entry in Lightbox's own film/horror programming, a source that almost never turns up in these listings. *(Confirm details: the listing doesn't make clear whether non-members can attend.)* Logan Square, at Moore College of Art & Design on Race St."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "🎶 Beginner Soldering: Modded Audio Aux Cable",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States"
+        },
+        {
+          "title": "Conversation and Book Signing with Moriel Rothman",
+          "venue": "Philadelphia Ethical Society"
+        }
+      ],
+      "events": [
+        {
+          "title": "SLAYHER: Philly’s Only All Heavy Metal Drag Show",
+          "venue": "Silk City",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/3/slayher-philly-s-only-all-heavy-metal-drag-show-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Temples",
+          "venue": "Underground Arts",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/3/temples-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "La Sécurité, with CDSM, Flavorless Gum",
+          "venue": "PhilaMOCA",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/3/la-securite-with-cdsm-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Caligari's Cure LIGHTBOX MEMBERS SCREENING",
+          "venue": "Moore College of Art & Design, 1916 Race St, Philadelphia, PA 19103, USA",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.lightboxfilmcenter.org/events/caligaris-cure-lightbox-members-screening",
+          "category": "🎬 Film & Cinema",
+          "source": "Lightbox Film Center",
+          "sold_out": false
+        },
+        {
+          "title": "Conversation and Book Signing with Moriel Rothman",
+          "venue": "Philadelphia Ethical Society",
+          "time": "6:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/3/conversation-and-book-signing-with-moriel-rothman-tickets",
+          "category": "📚 Literary",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Justice 101: Faith, Sanctuary, and Community",
+          "venue": "Eastern State Penitentiary",
+          "time": "5:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/3/justice-101-faith-sanctuary-and-community-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Warp and Weft of Radical Joy",
+          "venue": "The Fabric Workshop and Museum",
+          "time": "5:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/3/warp-and-weft-of-radical-joy-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "🎶 Beginner Soldering: Modded Audio Aux Cable",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "2:30 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNzRvajhiOWg2c3NqY2NwZzcwcDMwYzFkNjRyamlkaGo2NHBqY2MxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "sold_out": false,
+          "note": "Beginner-friendly soldering workshop building a 3.5mm audio aux cable with a volume knob; $4.86 kit, sliding-scale instructor donation."
+        },
+        {
+          "title": "Base44 - Data & analytics build night",
+          "venue": "Temple University Center City Campus, 1515 Market St, Philadelphia, PA 19102, USA",
+          "time": "5:30 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/code-coffee-philly/events/317426127/",
+          "category": "💻 Tech & Maker",
+          "source": "Meetup: Code & Coffee",
+          "sold_out": false,
+          "note": "Four-part evening turning a recurring team report into a self-serve app with Base44; vendor-hosted."
+        },
+        {
+          "title": "Philly Hardware Meetup Holiday Happy Hour!",
+          "venue": "Craft Hall, 901 N Delaware Ave, Philadelphia, PA 19123, USA",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/philly-hardware/events/317499725/",
+          "category": "💻 Tech & Maker",
+          "source": "Meetup: Philly Hardware",
+          "sold_out": false,
+          "note": "Casual holiday happy hour for hardware makers at Craft Hall; no featured speakers this time, cash bar."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "day_name": "Friday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Call of Cthulhu Live!",
+          "venue": "First Unitarian Church",
+          "address": "2125 Chestnut St, Philadelphia, PA 19103",
+          "venue_id": "489685",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/4/call-of-cthulhu-live-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "is_music": false,
+          "sold_out": false,
+          "why": "The Glass Cannon Network brings its actual-play tabletop show to the stage for a live Call of Cthulhu session — Lovecraftian horror performed rather than screened, at Philly's most storied punk venue doing something entirely outside its usual booking. R5's listing puts doors at 7:30 and the show at 8, with tickets around $48. Center City, near Rittenhouse Square."
+        },
+        {
+          "rank": 2,
+          "title": "Philly DSA Fundraiser for 2027 City Council",
+          "venue": "Philadelphia Ethical Society",
+          "address": "1906 Rittenhouse Square, Philadelphia, PA 19103",
+          "venue_id": "512571",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/4/philly-dsa-fundraiser-for-2027-city-council-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Philly DSA's fundraiser is pitched explicitly at next year's city council races — direct, unambiguous leftist electoral organizing rather than a generic mixer, and a chance to put money behind candidates before primary season gets loud. Hosted at the Ethical Society, a regular home for the city's political-education and activist programming. Rittenhouse Square, Center City."
+        },
+        {
+          "rank": 3,
+          "title": "In-person! Bowerbird pres. Water Can Assume Any Form Matthew Levy, tenor saxophone and electronics",
+          "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+          "address": "4014 Walnut St, Philadelphia, PA 19104",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.therotunda.org/event/bowerbird-pres-water-can-assume-any-form-matthew-levy-tenor-saxophone-and-electronics",
+          "category": "🎵 Music & Concerts",
+          "source": "The Rotunda",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Bowerbird is Philadelphia's sharpest curator of experimental and new music, and this one pairs tenor saxophone with live electronics for a single-artist set that leans into exactly the free-jazz-adjacent, boundary-pushing territory this report tracks. The Rotunda's standing weeklies get deprioritized in this report on purpose, but its one-off programming like this is exactly what the venue is elevated for. West Philly, University City — a block off the Market-Frankford Line's 40th Street stop."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "The Late(ish) Poetry Show",
+          "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123"
+        },
+        {
+          "title": "The Carp (Clevo), Real Shocks, Sweepers, DNA Cream",
+          "venue": "Cousin Danny's (5001 Market Street)"
+        }
+      ],
+      "events": [
+        {
+          "title": "The Carp (Clevo), Real Shocks, Sweepers, DNA Cream",
+          "venue": "Cousin Danny's (5001 Market Street)",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://philly.askapunk.net/event/the-carp-clevo-real-shocks-sweepers-dna-cream",
+          "category": "🎵 Music & Concerts",
+          "source": "Philly Ask A Punk",
+          "sold_out": false
+        },
+        {
+          "title": "In-person! Bowerbird pres. Water Can Assume Any Form Matthew Levy, tenor saxophone and electronics",
+          "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.therotunda.org/event/bowerbird-pres-water-can-assume-any-form-matthew-levy-tenor-saxophone-and-electronics",
+          "category": "🎵 Music & Concerts",
+          "source": "The Rotunda",
+          "sold_out": false
+        },
+        {
+          "title": "The Late(ish) Poetry Show",
+          "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+          "time": "8:00, 8:30",
+          "cost": "$15–$25",
+          "url": "https://www.thephillypigeon.org/",
+          "category": "📚 Literary",
+          "source": "PhilaMOCA",
+          "sold_out": false,
+          "note": "Hosted by The Philly Pigeon poetry collective at PhilaMOCA; $15–$25 sliding scale, two sets."
+        },
+        {
+          "title": "Philly DSA Fundraiser for 2027 City Council",
+          "venue": "Philadelphia Ethical Society",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/4/philly-dsa-fundraiser-for-2027-city-council-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "💻 Philly 2600 Meetup",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjBzM2FiOWg2c3NqY2QxZzZzcDMwYzFkNjRyamlkaGs2NHEzOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "sold_out": false,
+          "note": "Monthly gathering for local hackers, phreaks, and infosec folks — the long-running 2600 meetup network's Philly chapter."
+        },
+        {
+          "title": "Open House",
+          "venue": "Ex Machina Parlor, 319 N 11th St Room 5D",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/dc_215/events/316815980/",
+          "category": "💻 Tech & Maker",
+          "source": "Meetup: DC 215",
+          "sold_out": false,
+          "note": "Casual hacker-space show-and-tell — bring your war-driving rig or Flipper Zero, or just hang out."
+        },
+        {
+          "title": "Decision Models: OpenJev, Decision 2.0 & Runpod",
+          "venue": "(online)",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/code-coffee-philly/events/317285508/",
+          "category": "💻 Tech & Maker",
+          "source": "Meetup: Code & Coffee",
+          "sold_out": false,
+          "note": "Building faster, cheaper AI agents using decision models instead of an LLM for every step, with OpenJev, Decision 2.0, and Runpod."
+        },
+        {
+          "title": "Call of Cthulhu Live!",
+          "venue": "First Unitarian Church",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/4/call-of-cthulhu-live-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "UNHOLY NIGHT (2026)",
+          "venue": "(online)",
+          "time": "9:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/philadelphia-horror-meetup-group/events/317576019/",
+          "category": "👻 Horror & Occult",
+          "source": "Meetup: Philadelphia Horror",
+          "sold_out": false,
+          "note": "A family's Christmas Eve dinner turns deadly when a reanimated grandmother crashes the celebration with murderous intent."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "day_name": "Saturday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "\"On Un/Certainty\" | Natasha Lennard and Malcolm Harris",
+          "venue": "Wooden Shoe Books, 704 South St, Philadelphia, PA 19147",
+          "address": "704 South St, Philadelphia, PA 19147",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=N2w0dWR2MGhyaHNhZmI4cnAza2JkOXAzMDEgdDhxbWl2ZTYzbjI3bWRqN2d0MDNudGMydThAZw&ctz=America/New_York",
+          "category": "📚 Literary",
+          "source": "Wooden Shoe Books",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Natasha Lennard — Intercept columnist and author of Being Numerous — discusses her new book On Un/Certainty with Malcolm Harris, whose Palo Alto was a genuine bestseller take on California capitalism's roots; two of the sharper left-wing nonfiction writers working right now, in conversation at the city's anarchist bookstore. This is exactly the political-education programming Wooden Shoe exists for, not a reading with a Q&A tacked on. South Philly, on South Street."
+        },
+        {
+          "rank": 2,
+          "title": "Krampusnacht burlesque and drag",
+          "venue": "Prism Arts Philadelphia",
+          "venue_id": "512260",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/5/krampusnacht-burlesque-and-drag-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Krampus — the horned, child-punishing counterpart to St. Nick in Alpine folklore — gets a burlesque-and-drag treatment that fuses this report's horror/occult throughline with its subversive-nightlife one in a single seasonal show, rather than running them as separate nights. It's the kind of specific pairing that's easy to miss under a generic \"holiday party\" listing. Callowhill, a short walk from the Convention Center area."
+        },
+        {
+          "rank": 3,
+          "title": "In-person! Trans Art Mart",
+          "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+          "address": "4014 Walnut St, Philadelphia, PA 19104",
+          "time": "11:00 AM",
+          "cost": "Not listed",
+          "url": "https://www.therotunda.org/event/trans-art-mart",
+          "category": "🤝 Community & Politics",
+          "source": "The Rotunda",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A trans-run, trans-focused art market at The Rotunda — direct support for queer and trans makers rather than a generic craft fair, and exactly the kind of one-off community programming that gets this venue elevated in the first place (its standing weeklies are a different story). West Philly, University City — a block off the Market-Frankford Line's 40th Street stop."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "Minor Victories Tour | Porcelain",
+          "venue": "PhilaMOCA"
+        },
+        {
+          "title": "Our Stories with AAMP & Uncle Bobbie",
+          "venue": "The African American Museum in Philadelphia"
+        }
+      ],
+      "events": [
+        {
+          "title": "Dead Wrong: 2nd Annual Holiday Show",
+          "venue": "MilkBoy",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/5/dead-wrong-2nd-annual-holiday-show-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Winner of the Ella Fitzgerald Competition Lucy Wijnands + Saxophonist Victor North & His Quartet",
+          "venue": "Chris' Jazz Cafe",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/5/winner-of-the-ella-fitzgerald-competition-lucy-wijnands-saxophonist-victor-north-his-quartet-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Minor Victories Tour | Porcelain",
+          "venue": "PhilaMOCA",
+          "time": "Doors: 7:30 pm | Show: 8 pm",
+          "cost": "$19.13",
+          "url": "https://r5productions.com/event/porcelain/philamoca/philadelphia-pennsylvania/",
+          "category": "🎵 Music & Concerts",
+          "source": "R5 Productions",
+          "sold_out": false
+        },
+        {
+          "title": "Our Stories with AAMP & Uncle Bobbie",
+          "venue": "The African American Museum in Philadelphia",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/5/our-stories-with-aamp-uncle-bobbie-s-tenderheaded-with-michaela-angela-davis-tickets",
+          "category": "📚 Literary",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "\"On Un/Certainty\" | Natasha Lennard and Malcolm Harris",
+          "venue": "Wooden Shoe Books, 704 South St, Philadelphia, PA 19147",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=N2w0dWR2MGhyaHNhZmI4cnAza2JkOXAzMDEgdDhxbWl2ZTYzbjI3bWRqN2d0MDNudGMydThAZw&ctz=America/New_York",
+          "category": "📚 Literary",
+          "source": "Wooden Shoe Books",
+          "sold_out": false
+        },
+        {
+          "title": "In-person! Trans Art Mart",
+          "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+          "time": "11:00 AM",
+          "cost": "Not listed",
+          "url": "https://www.therotunda.org/event/trans-art-mart",
+          "category": "🤝 Community & Politics",
+          "source": "The Rotunda",
+          "sold_out": false
+        },
+        {
+          "title": "Claude Code Philly",
+          "venue": "Turkish Brew, 1444 N 7th St, Philadelphia, PA 19122",
+          "time": "1:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/code-coffee-philly/events/316048094/",
+          "category": "💻 Tech & Maker",
+          "source": "Meetup: Code & Coffee",
+          "sold_out": false,
+          "note": "Weekly hands-on meetup for builders using Claude Code to prototype, refactor, and pair-program."
+        },
+        {
+          "title": "Krampusnacht burlesque and drag",
+          "venue": "Prism Arts Philadelphia",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/5/krampusnacht-burlesque-and-drag-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "BEST PANCAKES IN THE COUNTY (2026)",
+          "venue": "(online)",
+          "time": "9:30 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/philadelphia-horror-meetup-group/events/317576081/",
+          "category": "👻 Horror & Occult",
+          "source": "Meetup: Philadelphia Horror",
+          "sold_out": false,
+          "note": "A cunning criminal returns to his remote diner after a botched FBI heist; rival assassins and a corrupt agent collide in the aftermath."
+        },
+        {
+          "title": "Sex Dwarf presents Let There Be Light",
+          "venue": "Broad Hall, 699 N. Broad St.",
+          "time": "",
+          "cost": "Not listed",
+          "url": "https://phillygoth.net/events/sex-dwarf-presents-let-there-be-light-2/",
+          "category": "👻 Horror & Occult",
+          "source": "Phillygoth.net",
+          "sold_out": false,
+          "note": "DJ Robert Drake spins goth/industrial; $5 cover before 9pm, $10 after."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "day_name": "Sunday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Koffin Kats + Voodoo Glow Skulls",
+          "venue": "Underground Arts",
+          "address": "1200 Callowhill St, Philadelphia, PA 19123",
+          "venue_id": "489718",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/6/koffin-kats-voodoo-glow-skulls-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Koffin Kats are horror-punk psychobilly lifers, and Voodoo Glow Skulls bring a ska-punk pedigree stretching back to the Epitaph '90s — a bill that lands squarely on both the punk and horror throughlines this report tracks, on one stage the same night rather than split across two shows. Callowhill, a short walk from the Convention Center — nearest is the Broad Street Line at Race-Vine."
+        },
+        {
+          "rank": 2,
+          "title": "Isaiah J. Thompson",
+          "venue": "Annenberg Center for the Performing Arts",
+          "address": "3680 Walnut St, Philadelphia, PA 19104",
+          "venue_id": "512794",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/6/isaiah-j-thompson-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Isaiah J. Thompson is one of the sharper young jazz pianists working right now — a real, living continuation of the tradition rather than an archival-only act — and he's playing a full set at Annenberg the same weekend he's also teaching a masterclass there, which says something about how seriously the venue is treating the booking. University City, West Philly."
+        },
+        {
+          "rank": 3,
+          "title": "🪩 RP2040 VJ Workshop",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "address": "404 S 20th St, Philadelphia, PA 19146",
+          "time": "4:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjBzMzJiOWg2c3NqY2Q5bjY4czMwYzFkNjRyamlkaGw2c3MzNGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Build your own RP2040-based hardware for making live video art — the hands-on, build-it-yourself electronics project that's exactly Iffy Books' lane, landing right on the DIY-electronics throughline this report keeps coming back to. The specific build is still TBD per the listing, so confirm what to bring before showing up. Point Breeze-adjacent, 404 S 20th St."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "🏠 IndieWeb Homebrew Website Club",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States"
+        },
+        {
+          "title": "Genevieve Artadi ft. Louis Cole & Chiquita Magic",
+          "venue": "MilkBoy"
+        }
+      ],
+      "events": [
+        {
+          "title": "Koffin Kats + Voodoo Glow Skulls",
+          "venue": "Underground Arts",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/6/koffin-kats-voodoo-glow-skulls-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Isaiah J. Thompson",
+          "venue": "Annenberg Center for the Performing Arts",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/6/isaiah-j-thompson-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Genevieve Artadi ft. Louis Cole & Chiquita Magic",
+          "venue": "MilkBoy",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/6/genevieve-artadi-ft-louis-cole-chiquita-magic-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Eloise - The Drama Queen Tour",
+          "venue": "The Foundry",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/6/eloise-the-drama-queen-tour-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Castration Movie Chapter iii",
+          "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+          "time": "7:00, 7:30",
+          "cost": "$12",
+          "url": "https://www.etix.com/ticket/p/90998079/",
+          "category": "🎵 Music & Concerts",
+          "source": "PhilaMOCA",
+          "sold_out": false
+        },
+        {
+          "title": "🪩 RP2040 VJ Workshop",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "4:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjBzMzJiOWg2c3NqY2Q5bjY4czMwYzFkNjRyamlkaGw2c3MzNGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "sold_out": false
+        },
+        {
+          "title": "🏠 IndieWeb Homebrew Website Club",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjByM2ViOWg2c3NqY2Q5bzYwbzMwYzFkNjRyamlkaGw3MHJqNGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "sold_out": false,
+          "note": "Global network of meetups for reclaiming your web presence from social-media platforms; support for personal sites and blogging welcome."
+        },
+        {
+          "title": "TV SHOW NIGHT: Dexter: Resurrection - Season 2",
+          "venue": "(online)",
+          "time": "9:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/philadelphia-horror-meetup-group/events/317448401/",
+          "category": "👻 Horror & Occult",
+          "source": "Meetup: Philadelphia Horror",
+          "sold_out": false,
+          "note": "Weekly watch-along for Dexter: Resurrection Season 2; this week is Episode 6."
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-11-29T16:40:11"
+}
