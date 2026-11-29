@@ -1,0 +1,60 @@
+{
+  "source": "R5 Productions",
+  "collected_at": "2026-11-29T16:26:10.666654+00:00",
+  "events": [
+    {
+      "title": "Tracey Nelson",
+      "venue": "PhilaMOCA",
+      "date": "2026-12-01",
+      "time": "Doors: 7:30 pm | Show: 8 pm",
+      "cost": "$22.22",
+      "url": "https://r5productions.com/event/tracey-nelson/philamoca/philadelphia-pennsylvania/",
+      "description": ""
+    },
+    {
+      "title": "La S\u00e9curit\u00e9",
+      "venue": "PhilaMOCA",
+      "date": "2026-12-03",
+      "time": "Doors: 7:30 pm | Show: 8 pm",
+      "cost": "$19.13",
+      "url": "https://r5productions.com/event/la-s%c3%a9curit%c3%a9/philamoca/philadelphia-pennsylvania/",
+      "description": ""
+    },
+    {
+      "title": "The Glass Cannon Network Presents | A Special Seated Live Event | Call of Cthulhu Live!",
+      "venue": "The First Unitarian Church",
+      "date": "2026-12-04",
+      "time": "Doors: 7:30 pm | Show: 8 pm",
+      "cost": "$48.47",
+      "url": "https://r5productions.com/event/call-of-cthulhu-live/the-first-unitarian-church/philadelphia-pennsylvania/",
+      "description": "The Glass Cannon Network Presents | A Special Seated Live Event"
+    },
+    {
+      "title": "The Glass Cannon Network Presents | A Special Seated Live Event | Call of Cthulhu Live!",
+      "venue": "The First Unitarian Church",
+      "date": "2026-12-05",
+      "time": "Doors: 7:30 pm | Show: 8 pm",
+      "cost": "$48.47",
+      "url": "https://r5productions.com/event/call-of-cthulhu-live-2/the-first-unitarian-church/philadelphia-pennsylvania/",
+      "description": "The Glass Cannon Network Presents | A Special Seated Live Event"
+    },
+    {
+      "title": "Lily Seabird",
+      "venue": "Pageant : Soloveev",
+      "date": "2026-12-05",
+      "time": "Doors: 7:30 pm | Show: 8 pm",
+      "cost": "$20.16",
+      "url": "https://r5productions.com/event/lily-seabird/soloveev/philadelphia-pennsylvania/",
+      "description": ""
+    },
+    {
+      "title": "Minor Victories Tour | Porcelain",
+      "venue": "PhilaMOCA",
+      "date": "2026-12-05",
+      "time": "Doors: 7:30 pm | Show: 8 pm",
+      "cost": "$19.13",
+      "url": "https://r5productions.com/event/porcelain/philamoca/philadelphia-pennsylvania/",
+      "description": "Minor Victories Tour"
+    }
+  ]
+}
