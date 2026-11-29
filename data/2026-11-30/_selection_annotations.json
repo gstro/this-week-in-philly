@@ -1,0 +1,672 @@
+{
+  "week": "2026-11-30",
+  "collection_failures": [],
+  "days": [
+    {
+      "date": "2026-11-30",
+      "day_name": "Monday",
+      "top3": [
+        {
+          "id": "c0006",
+          "rank": 1,
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "category": "🎬 Film & Cinema",
+          "is_music": false,
+          "sold_out": false,
+          "time": "7:00 PM",
+          "why": "PhilaMOCA's midnight-movie staple returns for the so-bad-it's-legendary killer-eagle disaster flick, the kind of gloriously inept cult horror the venue built its whole identity on screening to a rowdy, talk-back crowd. There are actually two showings crammed into one listing (7:00 and 7:30), so double check which you're booked for. $10, at 531 N 12th St near the Convention Center — closest is the Market-Frankford Line's 11th Street stop or the Broad Street Line at Race-Vine, a few blocks either way."
+        },
+        {
+          "id": "c0030",
+          "rank": 2,
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A standing happy-hour-and-movie meetup for lefty film fans at the Bourse's PFS theater — drinks and conversation built around a screening, organized explicitly as a space for \"comrades\" rather than a studio marketing push. Do215 files it under Charity & Activism, not a plain screening, which tracks with the politically-minded crowd it's aimed at. Old City, inside The Bourse — a short walk from the Market-Frankford Line's 2nd Street stop."
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0006",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0030",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0000",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0007",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0564",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0008",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0014",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0017",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0018",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0019",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0020",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0021",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0024",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0032",
+          "category": "📚 Literary",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "day_name": "Tuesday",
+      "top3": [
+        {
+          "id": "c0037",
+          "rank": 1,
+          "address": "29 E Allen St, Philadelphia, PA 19123",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Underoath hit post-hardcore/metalcore's screamo-adjacent sweet spot two decades ago with Define the Great Line, and they're playing it start to finish for the anniversary — a one-night-only heavy show that won't repeat. WXPN corroborates a stacked bill with August Burns Red, Atreyu, and Emery, a lineup heavier than a typical Fillmore Tuesday. Fishtown, a few blocks from the Market-Frankford Line's Girard stop."
+        },
+        {
+          "id": "c0067",
+          "rank": 2,
+          "category": "👻 Horror & Occult",
+          "is_music": false,
+          "sold_out": false,
+          "why": "The Boulet Brothers' campy horror-drag competition gets a season-7 watch party at a Gayborhood queer bar — a direct hit on the overlap between horror, camp, and the city's underground queer nightlife. It's a viewing party, not a live set, so expect a crowd there to heckle and cheer along more than sit quietly. Midtown Village, Center City."
+        },
+        {
+          "id": "c0504",
+          "rank": 3,
+          "address": "699 Ranstead St, Philadelphia, PA 19106",
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Mixxx is free, open-source DJ software, and this hands-on class at PhillyCAM — the city's public-access media and tech nonprofit — teaches it on real community-studio gear rather than a laptop demo, landing right at the overlap of DIY electronics and open-source software this report keeps tracking. Old City, inside PhillyCAM at 699 Ranstead St, a short walk from the Market-Frankford Line's 2nd Street stop; sign-up required via phillycam.org/workshops."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0040"
+        },
+        {
+          "id": "c0042"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0037",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0067",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0504",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0040",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0042",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0038",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0520",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Anthology of four interwoven Christmas Eve horror tales, framed by an ominous radio host."
+        },
+        {
+          "id": "c0503",
+          "category": "📚 Literary",
+          "sold_out": false,
+          "note": "Three 40-minute silent-writing sprints with 10-minute breaks in between; BYO coffee and laptop."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "day_name": "Wednesday",
+      "top3": [
+        {
+          "id": "c0511",
+          "rank": 1,
+          "address": "800 Mifflin St, Philadelphia, PA 19148",
+          "category": "🎬 Film & Cinema",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Lightbox Film Center is Philadelphia's premier venue for exactly this kind of thing and almost never turns up in these listings — artist and filmmaker Zoe Beloff presents Life Forgotten with a companion book launch, pairing an experimental screening with the literary object it grew out of. It's held at Bok, the old vocational school turned maker/arts hub, rather than a standard cinema seat. South Philly, Bok Building at 800 Mifflin St."
+        },
+        {
+          "id": "c0561",
+          "rank": 2,
+          "address": "704 South St, Philadelphia, PA 19147",
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "why": "The National Lawyers Guild runs this know-your-rights training at Wooden Shoe, the city's anarchist bookshop and the house venue for exactly this kind of political-education programming — practical legal grounding on what to do if you're stopped, searched, or detained, aimed at people who actually show up to actions and canvasses. No ticket, no gatekeeping, just groundwork that makes the rest of this report's protest and canvass listings safer to attend. South Philly, on South Street."
+        },
+        {
+          "id": "c0518",
+          "rank": 3,
+          "address": "319 N 11th St, Philadelphia, PA 19107",
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "why": "DC215's AppSec Village session digs into a real reverse-engineering case — how a defender cracked a piece of legacy business licensing software using database queries, web-proxy interception, and .NET disassembly — and what the process means for anyone stuck maintaining systems nobody wants to touch. Open house at 6, talk at 6:45, Q&A after; light on specific tools, heavier on the durable process. Chinatown North, a short walk from the Convention Center — nearest is the Broad Street Line at Race-Vine or the Market-Frankford Line's 11th Street stop."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0506"
+        },
+        {
+          "id": "c0505"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0511",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0561",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0518",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0506",
+          "category": "📚 Literary",
+          "sold_out": false,
+          "note": "Iffy Books' speculative-fiction reading group tackles Gibson's Neuromancer; bumped to the first Wednesday of the month per the listing."
+        },
+        {
+          "id": "c0505",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Hands-on VHS and audio-cassette analog-to-digital and digital-to-analog transfer equipment on site; registration coming soon."
+        },
+        {
+          "id": "c0081",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0084",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0127",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0521",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "John Carpenter's 1987 film: grad students and scientists unleash an ancient evil after opening a sealed canister in an abandoned church."
+        },
+        {
+          "id": "c0514",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Casual, pitch-free coding meetup for builders and designers, run with the Blockspace Community; RSVP with full name required for building security."
+        },
+        {
+          "id": "c0106",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0107",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0119",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0121",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "day_name": "Thursday",
+      "top3": [
+        {
+          "id": "c0138",
+          "rank": 1,
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "La Sécurité, Montreal's needling post-punk outfit, headlines PhilaMOCA with CDSM and Flavorless Gum opening — a genuine touring punk bill in a venue that usually reserves nights like this for exactly these bands. WXPN's own listing corroborates the full three-band lineup. $19.13 in advance per R5, at 531 N 12th St near the Convention Center — nearest is the Broad Street Line at Race-Vine or the Market-Frankford Line's 11th Street stop."
+        },
+        {
+          "id": "c0153",
+          "rank": 2,
+          "address": "435 Spring Garden St, Philadelphia, PA 19123",
+          "category": "🎵 Music & Concerts",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Billed as Philly's only all-heavy-metal drag show, SLAYHER fuses two of this report's recurring throughlines — metal and subversive queer performance — into one bill instead of treating them as separate nights. It's the kind of specific, unrepeatable combination that's easy to miss if you're not already watching for it. Northern Liberties, Spring Garden St — a short walk from the Market-Frankford Line's Spring Garden stop."
+        },
+        {
+          "id": "c0512",
+          "rank": 3,
+          "address": "1916 Race St, Philadelphia, PA 19103",
+          "category": "🎬 Film & Cinema",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Lightbox Film Center's rare members-only screening of Caligari's Cure trades directly on the German Expressionist horror reference its title promises — one more entry in Lightbox's own film/horror programming, a source that almost never turns up in these listings. *(Confirm details: the listing doesn't make clear whether non-members can attend.)* Logan Square, at Moore College of Art & Design on Race St."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0507"
+        },
+        {
+          "id": "c0200"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0138",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0153",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0512",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0507",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Beginner-friendly soldering workshop building a 3.5mm audio aux cable with a volume knob; $4.86 kit, sliding-scale instructor donation."
+        },
+        {
+          "id": "c0200",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0132",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0515",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Four-part evening turning a recurring team report into a self-serve app with Base44; vendor-hosted."
+        },
+        {
+          "id": "c0525",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Casual holiday happy hour for hardware makers at Craft Hall; no featured speakers this time, cash bar."
+        },
+        {
+          "id": "c0185",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0186",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "day_name": "Friday",
+      "top3": [
+        {
+          "id": "c0307",
+          "rank": 1,
+          "address": "2125 Chestnut St, Philadelphia, PA 19103",
+          "category": "👻 Horror & Occult",
+          "is_music": false,
+          "sold_out": false,
+          "why": "The Glass Cannon Network brings its actual-play tabletop show to the stage for a live Call of Cthulhu session — Lovecraftian horror performed rather than screened, at Philly's most storied punk venue doing something entirely outside its usual booking. R5's listing puts doors at 7:30 and the show at 8, with tickets around $48. Center City, near Rittenhouse Square."
+        },
+        {
+          "id": "c0301",
+          "rank": 2,
+          "address": "1906 Rittenhouse Square, Philadelphia, PA 19103",
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Philly DSA's fundraiser is pitched explicitly at next year's city council races — direct, unambiguous leftist electoral organizing rather than a generic mixer, and a chance to put money behind candidates before primary season gets loud. Hosted at the Ethical Society, a regular home for the city's political-education and activist programming. Rittenhouse Square, Center City."
+        },
+        {
+          "id": "c0558",
+          "rank": 3,
+          "address": "4014 Walnut St, Philadelphia, PA 19104",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Bowerbird is Philadelphia's sharpest curator of experimental and new music, and this one pairs tenor saxophone with live electronics for a single-artist set that leans into exactly the free-jazz-adjacent, boundary-pushing territory this report tracks. The Rotunda's standing weeklies get deprioritized in this report on purpose, but its one-off programming like this is exactly what the venue is elevated for. West Philly, University City — a block off the Market-Frankford Line's 40th Street stop."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0544"
+        },
+        {
+          "id": "c0547"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0307",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0301",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0558",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0544",
+          "category": "📚 Literary",
+          "sold_out": false,
+          "note": "Hosted by The Philly Pigeon poetry collective at PhilaMOCA; $15–$25 sliding scale, two sets."
+        },
+        {
+          "id": "c0547",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0508",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Monthly gathering for local hackers, phreaks, and infosec folks — the long-running 2600 meetup network's Philly chapter."
+        },
+        {
+          "id": "c0519",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Casual hacker-space show-and-tell — bring your war-driving rig or Flipper Zero, or just hang out."
+        },
+        {
+          "id": "c0522",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "A family's Christmas Eve dinner turns deadly when a reanimated grandmother crashes the celebration with murderous intent."
+        },
+        {
+          "id": "c0516",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Building faster, cheaper AI agents using decision models instead of an LLM for every step, with OpenJev, Decision 2.0, and Runpod."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "day_name": "Saturday",
+      "top3": [
+        {
+          "id": "c0562",
+          "rank": 1,
+          "address": "704 South St, Philadelphia, PA 19147",
+          "category": "📚 Literary",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Natasha Lennard — Intercept columnist and author of Being Numerous — discusses her new book On Un/Certainty with Malcolm Harris, whose Palo Alto was a genuine bestseller take on California capitalism's roots; two of the sharper left-wing nonfiction writers working right now, in conversation at the city's anarchist bookstore. This is exactly the political-education programming Wooden Shoe exists for, not a reading with a Q&A tacked on. South Philly, on South Street."
+        },
+        {
+          "id": "c0439",
+          "rank": 2,
+          "category": "👻 Horror & Occult",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Krampus — the horned, child-punishing counterpart to St. Nick in Alpine folklore — gets a burlesque-and-drag treatment that fuses this report's horror/occult throughline with its subversive-nightlife one in a single seasonal show, rather than running them as separate nights. It's the kind of specific pairing that's easy to miss under a generic \"holiday party\" listing. Callowhill, a short walk from the Convention Center area."
+        },
+        {
+          "id": "c0559",
+          "rank": 3,
+          "address": "4014 Walnut St, Philadelphia, PA 19104",
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A trans-run, trans-focused art market at The Rotunda — direct support for queer and trans makers rather than a generic craft fair, and exactly the kind of one-off community programming that gets this venue elevated in the first place (its standing weeklies are a different story). West Philly, University City — a block off the Market-Frankford Line's 40th Street stop."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0557"
+        },
+        {
+          "id": "c0433"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0562",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0439",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0559",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0557",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0433",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0523",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "A cunning criminal returns to his remote diner after a botched FBI heist; rival assassins and a corrupt agent collide in the aftermath."
+        },
+        {
+          "id": "c0517",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Weekly hands-on meetup for builders using Claude Code to prototype, refactor, and pair-program."
+        },
+        {
+          "id": "c0551",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "DJ Robert Drake spins goth/industrial; $5 cover before 9pm, $10 after."
+        },
+        {
+          "id": "c0330",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0356",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "day_name": "Sunday",
+      "top3": [
+        {
+          "id": "c0444",
+          "rank": 1,
+          "address": "1200 Callowhill St, Philadelphia, PA 19123",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Koffin Kats are horror-punk psychobilly lifers, and Voodoo Glow Skulls bring a ska-punk pedigree stretching back to the Epitaph '90s — a bill that lands squarely on both the punk and horror throughlines this report tracks, on one stage the same night rather than split across two shows. Callowhill, a short walk from the Convention Center — nearest is the Broad Street Line at Race-Vine."
+        },
+        {
+          "id": "c0477",
+          "rank": 2,
+          "address": "3680 Walnut St, Philadelphia, PA 19104",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Isaiah J. Thompson is one of the sharper young jazz pianists working right now — a real, living continuation of the tradition rather than an archival-only act — and he's playing a full set at Annenberg the same weekend he's also teaching a masterclass there, which says something about how seriously the venue is treating the booking. University City, West Philly."
+        },
+        {
+          "id": "c0509",
+          "rank": 3,
+          "address": "404 S 20th St, Philadelphia, PA 19146",
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Build your own RP2040-based hardware for making live video art — the hands-on, build-it-yourself electronics project that's exactly Iffy Books' lane, landing right on the DIY-electronics throughline this report keeps coming back to. The specific build is still TBD per the listing, so confirm what to bring before showing up. Point Breeze-adjacent, 404 S 20th St."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0510"
+        },
+        {
+          "id": "c0453"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0444",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0477",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0509",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0510",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Global network of meetups for reclaiming your web presence from social-media platforms; support for personal sites and blogging welcome."
+        },
+        {
+          "id": "c0453",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0524",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Weekly watch-along for Dexter: Resurrection Season 2; this week is Episode 6."
+        },
+        {
+          "id": "c0546",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0459",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        }
+      ]
+    }
+  ]
+}
