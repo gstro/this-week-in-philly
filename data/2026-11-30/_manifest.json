@@ -1,0 +1,91 @@
+{
+  "week": "2026-11-30",
+  "run_started": "2026-11-29T16:26:09.896512+00:00",
+  "run_completed": "2026-11-29T16:26:51.933596+00:00",
+  "sources": {
+    "cinespeak": {
+      "status": "ok",
+      "events": 0
+    },
+    "do215": {
+      "status": "ok",
+      "events": 608
+    },
+    "iffy-books": {
+      "status": "ok",
+      "events": 8
+    },
+    "lightbox-film-center": {
+      "status": "ok",
+      "events": 2
+    },
+    "luma": {
+      "status": "ok",
+      "events": 1
+    },
+    "meetup-ai-philly": {
+      "status": "ok",
+      "events": 0
+    },
+    "meetup-code-coffee": {
+      "status": "ok",
+      "events": 4
+    },
+    "meetup-dc215": {
+      "status": "ok",
+      "events": 2
+    },
+    "meetup-owasp": {
+      "status": "ok",
+      "events": 0
+    },
+    "meetup-philadelphia-horror-meetup-group": {
+      "status": "ok",
+      "events": 5
+    },
+    "meetup-philly-hardware": {
+      "status": "ok",
+      "events": 1
+    },
+    "meetup-tech-in-motion": {
+      "status": "ok",
+      "events": 0
+    },
+    "philadelphia-film-society": {
+      "status": "ok",
+      "events": 16
+    },
+    "philamoca": {
+      "status": "ok",
+      "events": 6
+    },
+    "philly-ask-a-punk": {
+      "status": "ok",
+      "events": 1
+    },
+    "philly-shows": {
+      "status": "ok",
+      "events": 0
+    },
+    "phillygoth": {
+      "status": "ok",
+      "events": 8
+    },
+    "r5-productions": {
+      "status": "ok",
+      "events": 6
+    },
+    "the-rotunda": {
+      "status": "ok",
+      "events": 3
+    },
+    "wooden-shoe-books": {
+      "status": "ok",
+      "events": 2
+    },
+    "wxpn": {
+      "status": "ok",
+      "events": 136
+    }
+  }
+}

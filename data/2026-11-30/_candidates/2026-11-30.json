@@ -1,0 +1,451 @@
+{
+  "week": "2026-11-30",
+  "date": "2026-11-30",
+  "collection_failures": [],
+  "candidates": [
+    {
+      "title": "toomanystrikers",
+      "venue": "Underground Arts",
+      "date": "2026-11-30",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/toomanystrikers-tickets",
+      "description": "Music (Hip Hop) · North Philly, Callowhill / Loft District",
+      "source": "Do215",
+      "id": "c0000"
+    },
+    {
+      "title": "Free Movie: Elf",
+      "venue": "Sellersville Theater",
+      "date": "2026-11-30",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/free-movie-elf-tickets",
+      "description": "Theatre & Performing Arts (Rock) · Bucks County Suburbs, Doylestown",
+      "source": "Do215",
+      "id": "c0001"
+    },
+    {
+      "title": "Carbon Copy Quizzo",
+      "venue": "Carbon Copy",
+      "date": "2026-11-30",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/weekly/mon/carbon-copy-quizzo",
+      "description": "Trivia, Open Mics & Other",
+      "source": "Do215",
+      "id": "c0002"
+    },
+    {
+      "title": "Video Bingo: Holiday Edition",
+      "venue": "MilkBoy South Street",
+      "date": "2026-11-30",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/video-bingo-holiday-edition-tickets",
+      "description": "DJ/Parties",
+      "source": "Do215",
+      "id": "c0003"
+    },
+    {
+      "title": "Punk Rock Karaoke",
+      "venue": "Tattooed Moms",
+      "date": "2026-11-30",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/punk-rock-karaoke-tickets",
+      "description": "Trivia, Open Mics & Other · South Philly, South Street",
+      "source": "Do215",
+      "id": "c0004"
+    },
+    {
+      "title": "The Schuylkill Library Book Club",
+      "venue": "The Fallser Club",
+      "date": "2026-11-30",
+      "time": "5:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/the-schuylkill-library-book-club-tickets",
+      "description": "Music · Northwest Philly, Manayunk",
+      "source": "Do215",
+      "id": "c0005"
+    },
+    {
+      "title": "BIRDEMIC: SHOCK AND TERROR (2010)",
+      "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+      "date": "2026-11-30",
+      "time": "7:00, 7:30",
+      "cost": "$10",
+      "url": "https://www.etix.com/ticket/p/66834411/",
+      "description": "",
+      "source": "PhilaMOCA",
+      "id": "c0006"
+    },
+    {
+      "title": "Lena L. Presents: Gift & A Curse",
+      "venue": "City Winery",
+      "date": "2026-11-30",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/lena-l-presents-gift-a-curse-tickets",
+      "description": "Music · Center City, Chinatown",
+      "source": "Do215",
+      "id": "c0007"
+    },
+    {
+      "title": "Edward Scissorhands Bingo Hosted by Mary-Leigh",
+      "venue": "City Winery",
+      "date": "2026-11-30",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/edward-scissorhands-bingo-hosted-by-mary-leigh-tickets",
+      "description": "Music · Center City, Chinatown",
+      "source": "Do215",
+      "id": "c0008"
+    },
+    {
+      "title": "Wellness Walks",
+      "venue": "The Farm at Awbury",
+      "date": "2026-11-30",
+      "time": "7:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/wellness-walks-tickets",
+      "description": "Arts & Culture · Northwest Philly, Mt. Airy",
+      "source": "Do215",
+      "id": "c0009"
+    },
+    {
+      "title": "Sensory-Friendly Day",
+      "venue": "National Constitution Center",
+      "date": "2026-11-30",
+      "time": "9:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/sensory-friendly-day-tickets",
+      "description": "Arts & Family · Center City, Old City",
+      "source": "Do215",
+      "id": "c0011"
+    },
+    {
+      "title": "2B | Drawing and Painting I and II (4/4)",
+      "venue": "Woodmere Art Museum",
+      "date": "2026-11-30",
+      "time": "9:30 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/2b-drawing-and-painting-i-and-ii-4-4-tickets",
+      "description": "Arts & Culture · Northwest Philly, Chestnut Hill",
+      "source": "Do215",
+      "id": "c0012"
+    },
+    {
+      "title": "2B | Drawing and Painting I and II (1/4)",
+      "venue": "Woodmere Art Museum",
+      "date": "2026-11-30",
+      "time": "9:30 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/2b-drawing-and-painting-i-and-ii-1-4-tickets",
+      "description": "Arts & Culture · Northwest Philly, Chestnut Hill",
+      "source": "Do215",
+      "id": "c0013"
+    },
+    {
+      "title": "Highlights of the Museum",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-11-30",
+      "time": "11:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/highlights-of-the-museum-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-11-30",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "recurrence_count": 5,
+      "id": "c0014"
+    },
+    {
+      "title": "A Nation of Artists: Members’ Closer Look",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-11-30",
+      "time": "11:30 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/a-nation-of-artists-members-closer-look-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "id": "c0015"
+    },
+    {
+      "title": "Mondays @ McCormick's - - 2000 Market St. Every Monday @ noon - Demand Dave McCormick meet with us!",
+      "venue": "Senator McCormicks Philly Ofc.",
+      "date": "2026-11-30",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/mondays-mccormick-s-2000-market-st-every-monday-noon-demand-dave-mccormick-meet-with-us-tickets",
+      "description": "Charity & Activism",
+      "source": "Do215",
+      "id": "c0017"
+    },
+    {
+      "title": "Exhibition Tour: Marcel Duchamp",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-11-30",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/exhibition-tour-marcel-duchamp-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-11-30",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "recurrence_count": 5,
+      "id": "c0018"
+    },
+    {
+      "title": "Impressionism & Beyond",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-11-30",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/impressionism-beyond-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-11-30",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "recurrence_count": 5,
+      "id": "c0019"
+    },
+    {
+      "title": "Exhibition Tour: Rodin’s Hands",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-11-30",
+      "time": "1:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/exhibition-tour-rodin-s-hands-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "id": "c0020"
+    },
+    {
+      "title": "A Nation of Artists Tour",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-11-30",
+      "time": "1:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/a-nation-of-artists-tour-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-11-30",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "recurrence_count": 5,
+      "id": "c0021"
+    },
+    {
+      "title": "3B | Introduction to Oil Painting & Beyond (4/4)",
+      "venue": "Woodmere Art Museum",
+      "date": "2026-11-30",
+      "time": "1:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/3b-introduction-to-oil-painting-beyond-4-4-tickets",
+      "description": "Arts & Culture · Northwest Philly, Chestnut Hill",
+      "source": "Do215",
+      "id": "c0022"
+    },
+    {
+      "title": "3B | Introduction to Oil Painting & Beyond (1/4)",
+      "venue": "Woodmere Art Museum",
+      "date": "2026-11-30",
+      "time": "1:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/3b-introduction-to-oil-painting-beyond-1-4-tickets",
+      "description": "Arts & Culture · Northwest Philly, Chestnut Hill",
+      "source": "Do215",
+      "id": "c0023"
+    },
+    {
+      "title": "Titian to Turner",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-11-30",
+      "time": "2:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/titian-to-turner-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-11-30",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "recurrence_count": 5,
+      "id": "c0024"
+    },
+    {
+      "title": "Industry Night at Buttonwood Grill",
+      "venue": "Peddler's Village",
+      "date": "2026-11-30",
+      "time": "4:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/industry-night-at-buttonwood-grill-tickets",
+      "description": "Arts & Family · Bucks County Suburbs, New Hope",
+      "source": "Do215",
+      "id": "c0025"
+    },
+    {
+      "title": "Photos with Santa",
+      "venue": "Shady Brook Farm",
+      "date": "2026-11-30",
+      "time": "5:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/photos-with-santa-tickets",
+      "description": "Family & Kids · Bucks County Suburbs, New Hope",
+      "source": "Do215",
+      "occurrences": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "recurrence_count": 5,
+      "id": "c0026"
+    },
+    {
+      "title": "Gift and Gather",
+      "venue": "Tattooed Moms",
+      "date": "2026-11-30",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/gift-and-gather-tickets",
+      "description": "Trivia, Open Mics & Other · South Philly, South Street",
+      "source": "Do215",
+      "id": "c0027"
+    },
+    {
+      "title": "Yoga",
+      "venue": "The People’s Gallery",
+      "date": "2026-11-30",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/yoga-tickets",
+      "description": "Arts & Culture · Center City, Washington Square West",
+      "source": "Do215",
+      "id": "c0028"
+    },
+    {
+      "title": "Cinema with Comrades Happy Hour + Movie Meetup",
+      "venue": "PFS Bourse Movie Theater",
+      "date": "2026-11-30",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/cinema-with-comrades-happy-hour-movie-meetup-tickets",
+      "description": "Charity & Activism",
+      "source": "Do215",
+      "id": "c0030"
+    },
+    {
+      "title": "Watch Wilma - Digital Streaming",
+      "venue": "Wilma Theatre",
+      "date": "2026-11-30",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/watch-wilma-digital-streaming-tickets",
+      "description": "Theatre & Performing Arts · Center City, Avenue of the Arts",
+      "source": "Do215",
+      "id": "c0031"
+    },
+    {
+      "title": "\"The Dispossessed\" Book Club: Session #",
+      "venue": "Philadelphia",
+      "date": "2026-11-30",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/the-dispossessed-book-club-session-tickets",
+      "description": "Charity & Activism",
+      "source": "Do215",
+      "id": "c0032"
+    },
+    {
+      "title": "EF: Open Mic & Industry Night",
+      "venue": "Wissahickon Brewing Company",
+      "date": "2026-11-30",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/ef-open-mic-industry-night-tickets",
+      "description": "Food & Drink · Northwest Philly, Manayunk",
+      "source": "Do215",
+      "id": "c0033"
+    },
+    {
+      "title": "Showcase Supreme",
+      "venue": "Claude's Comedy Club & Bar",
+      "date": "2026-11-30",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/showcase-supreme-tickets",
+      "description": "Comedy · South Philly, East Passyunk",
+      "source": "Do215",
+      "id": "c0034"
+    },
+    {
+      "title": "‘Sing Your Life’ Karaoke by Sara Sherr",
+      "venue": "The 700",
+      "date": "2026-11-30",
+      "time": "9:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/sing-your-life-karaoke-by-sara-sherr-tickets",
+      "description": "DJ/Parties · North Philly, Northern Liberties",
+      "source": "Do215",
+      "id": "c0035"
+    },
+    {
+      "title": "Open Mic Night",
+      "venue": "Fergie's Pub",
+      "date": "2026-11-30",
+      "time": "9:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/11/30/open-mic-night-tickets",
+      "description": "Trivia, Open Mics & Other",
+      "source": "Do215",
+      "id": "c0036"
+    },
+    {
+      "title": "Lena L.",
+      "venue": "City Winery",
+      "date": "2026-11-30",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/lena-l/",
+      "description": "",
+      "source": "WXPN",
+      "id": "c0563"
+    },
+    {
+      "title": "Jaeychino",
+      "venue": "Underground Arts",
+      "date": "2026-11-30",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/jaeychino/",
+      "description": "",
+      "source": "WXPN",
+      "id": "c0564"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "The Rotunda",
+  "collected_at": "2026-11-29T16:26:16.418450+00:00",
+  "events": [
+    {
+      "title": "In-person! Bowerbird pres. Water Can Assume Any Form Matthew Levy, tenor saxophone and electronics",
+      "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+      "date": "2026-12-04",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://www.therotunda.org/event/bowerbird-pres-water-can-assume-any-form-matthew-levy-tenor-saxophone-and-electronics",
+      "description": "In-person! Bowerbird pres. Water Can Assume Any Form Matthew Levy, tenor saxophone and electronics"
+    },
+    {
+      "title": "In-person! Trans Art Mart",
+      "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+      "date": "2026-12-05",
+      "time": "11:00 AM",
+      "cost": "",
+      "url": "https://www.therotunda.org/event/trans-art-mart",
+      "description": "In-person! Trans Art Mart"
+    },
+    {
+      "title": "in-person! Trans Art Mart",
+      "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+      "date": "2026-12-06",
+      "time": "11:00 AM",
+      "cost": "",
+      "url": "https://www.therotunda.org/event/trans-art-mart-2026-12-06-11-00-00-0500",
+      "description": "in-person! Trans Art Mart"
+    }
+  ]
+}
