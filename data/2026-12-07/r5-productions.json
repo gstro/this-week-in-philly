@@ -1,0 +1,51 @@
+{
+  "source": "R5 Productions",
+  "collected_at": "2026-12-06T16:30:52.861742+00:00",
+  "events": [
+    {
+      "title": "WXPN 88.5 Welcomes | Friendship & Charlotte Cornfield",
+      "venue": "The First Unitarian Church",
+      "date": "2026-12-08",
+      "time": "Doors: 7:30 pm | Show: 8 pm",
+      "cost": "$30.96",
+      "url": "https://r5productions.com/event/friendship-charlotte-cornfield/the-first-unitarian-church/philadelphia-pennsylvania/",
+      "description": "WXPN 88.5 Welcomes"
+    },
+    {
+      "title": "A Special Seated Show with | Advance Base",
+      "venue": "The Side Chapel of the First Unitarian Church",
+      "date": "2026-12-11",
+      "time": "Doors: 7:30 pm | Show: 8 pm",
+      "cost": "$19.13",
+      "url": "https://r5productions.com/event/advance-base/the-side-chapel-of-the-first-unitarian-church/philadelphia-pennsylvania/",
+      "description": "A Special Seated Show with"
+    },
+    {
+      "title": "General Speech Presents | Ulcer",
+      "venue": "Upper Darby Post 214 American Legion",
+      "date": "2026-12-12",
+      "time": "Doors: 6 pm | Show: 6:30 pm",
+      "cost": "$30.96",
+      "url": "https://r5productions.com/event/ulcer/upper-darby-post-214-american-legion/upper-darby-pennsylvania/",
+      "description": "General Speech Presents"
+    },
+    {
+      "title": "First Annual Holiday Show | Bike Routes",
+      "venue": "The First Unitarian Church",
+      "date": "2026-12-12",
+      "time": "Doors: 7:30 pm | Show: 8 pm",
+      "cost": "$30.96",
+      "url": "https://r5productions.com/event/bike-routes-2/the-first-unitarian-church/philadelphia-pennsylvania/",
+      "description": "First Annual Holiday Show"
+    },
+    {
+      "title": "Terminal Crew Of Dudes | Whitmer Thomas",
+      "venue": "PhilaMOCA",
+      "date": "2026-12-13",
+      "time": "Doors: 7:30 pm | Show: 8 pm",
+      "cost": "$25.81",
+      "url": "https://r5productions.com/event/whitmer-thomas-3/philamoca/philadelphia-pennsylvania/",
+      "description": "Terminal Crew Of Dudes"
+    }
+  ]
+}

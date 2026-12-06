@@ -1,0 +1,16 @@
+{
+  "source": "Meetup: OWASP",
+  "collected_at": "2026-12-06T16:31:12.375927+00:00",
+  "events": [
+    {
+      "title": "OWASP Capture the Flag at BSides Philly",
+      "venue": "Live! Casino & Hotel Philadelphia, 900 Packer Ave, Philadelphia, PA 19148, USA",
+      "date": "2026-12-11",
+      "time": "9:00 AM",
+      "cost": "",
+      "url": "https://www.meetup.com/owasp-philadelphia-chapter/events/317705279/",
+      "description": "OWASP Philadelphia Chapter\nBSides Philly is one of the biggest cybersecurity events in the Philadelphia community, and our chapter is proud to be back for 2026. This year, along with our parent foundation, we will be hosting an OWASP Capture The Flag competition!\n\nDrop in between talks or play all day\\. The CTF runs on \\| OWASP CTF in a Box\\, an open\\-source OWASP project\\, with two tracks:\n\u2022 Jeopardy: quick 10-minute puzzles up to a full-day investigation. New challenges unlock at 9:00, 12:00 and 15:00, and some only exist at the venue.\n\u2022 Secure Development: don\u2019t just find the bug, fix it. Patch real vulnerable apps, open a pull request, and an automated judge scores your fix.\n\nBring a laptop and a GitHub account, and find the CTF table. AI is welcome. It just won\u2019t be enough. Solo or in a team, all skill levels.\n\nTo learn more, and purchase conference tickets, check out:\n\nhttps://bsidesphilly.org/ctf\nhttps://ctf.owasp.org/",
+      "venue_address": "900 Packer Ave, Philadelphia, PA 19148, USA"
+    }
+  ]
+}

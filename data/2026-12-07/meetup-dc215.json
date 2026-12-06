@@ -1,0 +1,36 @@
+{
+  "source": "Meetup: DC 215",
+  "collected_at": "2026-12-06T16:31:10.340339+00:00",
+  "events": [
+    {
+      "title": "BSides Philly",
+      "venue": "Live! Casino & Hotel Philadelphia, 900 Packer Ave, Philadelphia, PA 19148, USA",
+      "date": "2026-12-11",
+      "time": "9:00 AM",
+      "cost": "",
+      "url": "https://www.meetup.com/dc_215/events/316690037/",
+      "description": "DC215\nBSides Philly is one of our favorite days of the year and DC215 is proud to be part of it. Find us running the lockpicking village, Meshtastic mesh networking demos, and drone exhibitions. Come learn something new, meet your people, and see how Philadelphia's hacker community is building, connecting, and growing. For tickets please visit:\n\nhttps://bsidesphilly.org/",
+      "venue_address": "900 Packer Ave, Philadelphia, PA 19148, USA"
+    },
+    {
+      "title": "Soldering Village Workshop",
+      "venue": "Reclaimers Hall, 319 N 11th St Room 5L",
+      "date": "2026-12-12",
+      "time": "11:00 AM",
+      "cost": "",
+      "url": "https://www.meetup.com/dc_215/events/317262610/",
+      "description": "DC215\nJoin DC215 for a hands-on Soldering Village Workshop at Reclaimers Hall! Whether you\u2019re a complete beginner or looking to sharpen your skills, this event is perfect for anyone interested in learning the art of soldering. Kits will be available for purchase ($5-$10 each), and donations are welcome to support our group. We\u2019ll provide guided instruction to help you master this essential technique. Come ready to create, learn, and have fun in a supportive, engaging environment!",
+      "venue_address": "319 N 11th St Room 5L"
+    },
+    {
+      "title": "Study Hall / Work on CTFs",
+      "venue": "Ex Machina Parlor, 319 N 11th St Room 5D",
+      "date": "2026-12-12",
+      "time": "11:00 AM",
+      "cost": "",
+      "url": "https://www.meetup.com/dc_215/events/317539431/",
+      "description": "DC215\nTime to get together and work on or just discuss the CTF.",
+      "venue_address": "319 N 11th St Room 5D"
+    }
+  ]
+}
