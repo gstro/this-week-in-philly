@@ -1,0 +1,847 @@
+{
+  "week": "2026-12-07",
+  "collection_failures": [],
+  "days": [
+    {
+      "date": "2026-12-07",
+      "day_name": "Monday",
+      "top3": [
+        {
+          "id": "c0526",
+          "rank": 1,
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "category": "👻 Horror & Occult",
+          "is_music": false,
+          "sold_out": false,
+          "time": "7:00 PM",
+          "why": "PhilaMOCA's psychotronic series is the venue doing what it does best: deliberately unhinged exploitation and horror programming with no explanation offered and none needed. It's a DIY-cinema-only kind of night, and $5 at the door keeps it an easy yes. Doors at 7:00 PM, screening at 7:30 PM."
+        },
+        {
+          "id": "c0486",
+          "rank": 2,
+          "address": "3675 Market St Ste 100, Philadelphia, PA 19104",
+          "category": "🎬 Film & Cinema",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Swamp Cinema's roving DIY film night lands at Two Locals Brewing with a preview of experimental filmmaker Xenia's upcoming feature MAMABABY, plus an exclusive first look at a brand-new short she just finished this month. Thirty minutes of deliberately strange, femme-centered filmmaking, followed by a talkback and a custom cocktail — merch sales go straight to funding the feature."
+        },
+        {
+          "id": "c0031",
+          "rank": 3,
+          "address": "530 South St, Philadelphia, PA 19147",
+          "category": "🎨 Arts & Workshops",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A full cast reads Die Hard aloud, start to finish, at South Street's favorite dive bar — the kind of gleefully low-stakes, laugh-at-the-genre night that's easy to overlook on a Monday. Tattooed Mom's upstairs room is the right space for it: cheap drinks, zero pretension, a crowd of strangers quoting along."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0542"
+        },
+        {
+          "id": "c0006"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0526",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0486",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0031",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0542",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0006",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0481",
+          "category": "🤝 Community & Politics",
+          "sold_out": false,
+          "note": "Social hangout for trans and non-binary folks, their partners, and allies, with snacks and coffee; happens every first and third Monday."
+        },
+        {
+          "id": "c0025",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0030",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0015",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0016",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0019",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0020",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0021",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0023",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "day_name": "Tuesday",
+      "top3": [
+        {
+          "id": "c0061",
+          "rank": 1,
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A political-education class digging into dialectical materialism — foundational Marxist theory, taught outside any university setting and open to whoever shows up. 'Night School' implies an ongoing series, but this specific topic is reason enough to go once: it's theory that actually clarifies how organizers think about change, not abstraction for its own sake."
+        },
+        {
+          "id": "c0048",
+          "rank": 2,
+          "address": "2125 Chestnut St, Philadelphia, PA 19103",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Friendship (hazy, literate indie rock, locally rooted) and more eaze (glitchy ambient-pop experimentalist) share a bill at Philly's most storied punk and hardcore room — R5 Productions books far outside genre lines here, and this is a good example of it. Charlotte Cornfield's songwriting rounds out the lineup."
+        },
+        {
+          "id": "c0060",
+          "rank": 3,
+          "address": "2008 Delancey Place, Philadelphia, PA 19103",
+          "category": "📚 Literary",
+          "is_music": false,
+          "sold_out": false,
+          "why": "This month's pick for the Rosenbach's book club is The Haunted House — a cozy, horror-adjacent read for December at a small Rittenhouse Square museum best known for holding Bram Stoker's working notes for Dracula (general knowledge about the venue, not stated in this listing). A good easy-to-miss literary night in a building worth seeing on its own."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0527"
+        },
+        {
+          "id": "c0493"
+        },
+        {
+          "id": "c0063"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0061",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0048",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0060",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0527",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0493",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Hands-on Rust coding meetup at Blockspace — bring a laptop; help available with ownership/borrowing, compiler errors, and systems-programming tooling."
+        },
+        {
+          "id": "c0063",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0064",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0502",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Horror-comedy watch-along: the 2010 cult favorite about two misunderstood hillbillies mistaken for murderers by paranoid college kids."
+        },
+        {
+          "id": "c0482",
+          "category": "📚 Literary",
+          "sold_out": false,
+          "note": "Three 40-minute silent-writing sprints with 10-minute breaks and check-ins in between; BYO laptop and coffee."
+        },
+        {
+          "id": "c0059",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0046",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0044",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0039",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0047",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "day_name": "Wednesday",
+      "top3": [
+        {
+          "id": "c0078",
+          "rank": 1,
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Deaf Club is the noise-punk project fronted by Justin Pearson (The Locust, Retox, Head Wound City) — feedback-driven, confrontational hardcore at a venue built for exactly this kind of show (general knowledge about the band). Commitment and Disappearances round out a bill that's loud, weird, and unapologetically underground."
+        },
+        {
+          "id": "c0072",
+          "rank": 2,
+          "address": "1200 Callowhill St, Philadelphia, PA 19123",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Emma Ruth Rundle (ex-Marriages, Red Sparowes, occasional Thou collaborator) writes heavy, doom-adjacent folk that rewards a quiet room and real attention — a genuine must-see for anyone into where metal and singer-songwriter writing meet (general knowledge about the artist, not stated in this listing). Underground Arts is the right room for the volume and the mood both."
+        },
+        {
+          "id": "c0101",
+          "rank": 3,
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A tenant-organizing march and rally demanding safe, healthy housing — direct action against slumlords rather than a panel talking about the problem. It's easy to miss if you're not already plugged into tenant organizing, and exactly the sort of community-and-political-stakes event this report exists to surface."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0532"
+        },
+        {
+          "id": "c0122"
+        },
+        {
+          "id": "c0125"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0078",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0072",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0101",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0532",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Goth club night, 21+, 9pm–1am, $15+ at the door."
+        },
+        {
+          "id": "c0122",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Penda's Fen (1974) is a cult British folk-horror TV film about pastoral English identity and repressed queerness (general knowledge; not stated in this listing)."
+        },
+        {
+          "id": "c0125",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0086",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0087",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0092",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0079",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0508",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "A beloved 1987 cult indie comedy (general knowledge, not stated in this listing); rated PG, 92 minutes."
+        },
+        {
+          "id": "c0510",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "1993 Amy Tan adaptation, a landmark for Asian-American representation in American film (general knowledge, not stated in this listing); rated R, 138 minutes."
+        },
+        {
+          "id": "c0483",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Hands-on analog-to-digital and digital-to-analog transfer session with VHS tapes and audio cassettes."
+        },
+        {
+          "id": "c0487",
+          "category": "📚 Literary",
+          "sold_out": false,
+          "note": "Low-key social reading meetup — bring your own book, read individually, then chat (or not); happens 2nd & 4th Wednesdays."
+        },
+        {
+          "id": "c0494",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "A low-key, no-pitch coding meetup for builders and designers — \"the meetup that started it all,\" now run with Blockspace Community."
+        },
+        {
+          "id": "c0503",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Horror-thriller watch-along: three coworkers trapped by an unknown assailant during a late-night ATM visit."
+        },
+        {
+          "id": "c0543",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0544",
+          "category": "🤝 Community & Politics",
+          "sold_out": false,
+          "note": "BIPOC-only, 18+, ID required — a community-specific kink/social event; check eligibility before planning to attend."
+        },
+        {
+          "id": "c0120",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0108",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false,
+          "note": "Conor McPherson's acclaimed ghost-story drama, in a multi-week run (general knowledge, not stated in this listing)."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "day_name": "Thursday",
+      "top3": [
+        {
+          "id": "c0545",
+          "rank": 1,
+          "address": "4014 Walnut St, Philadelphia, PA 19104",
+          "category": "🎬 Film & Cinema",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A one-night double feature: Köln 75, which dramatizes the story behind Keith Jarrett's legendary 1975 Köln Concert, paired with Soundtrack to a Coup d'État, the Oscar-nominated documentary tracing how US State Department jazz-diplomacy tours intersected with the CIA-backed overthrow of Congo's Patrice Lumumba (general knowledge about both films, not stated in this listing). Film, jazz history, and Cold War politics in one sitting, at a venue that saves its oddest, best programming for nights exactly like this."
+        },
+        {
+          "id": "c0164",
+          "rank": 2,
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "category": "🎬 Film & Cinema",
+          "is_music": false,
+          "sold_out": false,
+          "time": "7:00 PM",
+          "why": "This is the touring \"Northwoods Christmas\" cut of Hundreds of Beavers, the no-budget slapstick epic that became a genuine word-of-mouth cult hit — a 19th-century fur trapper versus an army of guys in beaver suits, shot like a silent film with live-action Looney Tunes logic, now with a holiday-themed intro tacked on (general knowledge about the film, not stated in this listing). It's popular enough here that PhilaMOCA already has an encore booked for the 17th. Doors 7:00 PM, screening at 7:30 PM."
+        },
+        {
+          "id": "c0165",
+          "rank": 3,
+          "address": "2321 Emerald Street, Philadelphia, PA 19125",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Dave Burrell (loft-jazz-era pianist, longtime Archie Shepp collaborator) and Steve Swell (prolific free-jazz trombonist out of New York's downtown scene) play a duo set — exactly the AACM-adjacent free-jazz lineage Philly's scene still runs on (general knowledge about both musicians, not stated in this listing). The Perch is a small improvised-music space in Kensington/Fishtown, a block from the York-Dauphin stop on the Market-Frankford Line."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0133"
+        },
+        {
+          "id": "c0132"
+        },
+        {
+          "id": "c0196"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0545",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0164",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0165",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0133",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false,
+          "note": "Highly influential sludge-metal pioneers out of New Orleans, rarely touring (general knowledge, not stated in this listing)."
+        },
+        {
+          "id": "c0132",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false,
+          "note": "A live band plays classic video-game soundtracks in sync while a gamer speedruns the game on screen (general knowledge about the format, not stated in this listing)."
+        },
+        {
+          "id": "c0196",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0151",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0153",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0155",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0184",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0149",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0161",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false,
+          "note": "Philadelphia Ballet's annual run, using George Balanchine's choreography — a holiday institution at the Academy of Music."
+        },
+        {
+          "id": "c0179",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "day_name": "Friday",
+      "top3": [
+        {
+          "id": "c0260",
+          "rank": 1,
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "category": "👻 Horror & Occult",
+          "is_music": false,
+          "sold_out": false,
+          "time": "7:00 PM",
+          "why": "PhilaMOCA's annual Psycho Santa tradition: a 16mm double feature, a pot-luck dinner, a physical-media gift exchange, and photos with a decidedly unsettling Santa — horror culture and holiday kitsch collapsed into one night, exactly the kind of thing this venue does better than anywhere else in the city. $20 at the door; doors 7:00 PM, screening at 7:30 PM."
+        },
+        {
+          "id": "c0204",
+          "rank": 2,
+          "address": "29 E Allen St, Philadelphia, PA 19123",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "GWAR is the shock-rock institution that's been drenching audiences in fake blood and absurdist gore for four decades — a genuinely unmissable theatrical spectacle, not just a concert (general knowledge about the band, not stated in this listing). The Fillmore is a bigger room than this report usually favors, but this is exactly the exception the avoid-large-venues rule exists for."
+        },
+        {
+          "id": "c0549",
+          "rank": 3,
+          "address": "704 South St, Philadelphia, PA 19147",
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A practical skills training, not a lecture: de-escalation techniques for community organizers and anyone doing public-facing mutual aid, taught by the Red Rabbis. It runs monthly, but the content is the point here, not novelty — concrete tools for staying grounded and co-regulating through tension, from one of the city's most reliably radical bookstores. Masks required and provided."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0501"
+        },
+        {
+          "id": "c0256"
+        },
+        {
+          "id": "c0546"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0260",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0204",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0549",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0501",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "A day-long capture-the-flag with a Jeopardy track (puzzles from 10 minutes to all-day) and a Secure Development track where you fix real bugs instead of just finding them; new challenges unlock at 9, 12, and 3."
+        },
+        {
+          "id": "c0256",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0546",
+          "category": "📚 Literary",
+          "sold_out": false,
+          "note": "Paul Halpern is a physicist and science writer known for popular books on quantum mechanics and Schrödinger's cat (general knowledge about the speaker, not stated in this listing)."
+        },
+        {
+          "id": "c0484",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Build a spinning-top toy with LED lights that flash as it spins; no soldering experience required."
+        },
+        {
+          "id": "c0491",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "An open build day for AI/agent tooling centered on the Model Context Protocol (MCP), which lets AI applications connect to outside tools and data; 10 AM–6 PM, drop in anytime."
+        },
+        {
+          "id": "c0498",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "DC215 runs a lockpicking village plus Meshtastic mesh-networking demos and drone exhibitions as part of the broader BSides Philly security conference."
+        },
+        {
+          "id": "c0207",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0616",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0285",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0217",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "day_name": "Saturday",
+      "top3": [
+        {
+          "id": "c0485",
+          "rank": 1,
+          "address": "1913 N Broad St, Philadelphia, PA 19122",
+          "category": "📚 Literary",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Philly Soapbox's annual zine fest fills Temple's Mitten Hall with small-press and self-published work — DIY publishing at its most literal, and the kind of thing that's easy to miss if you're not already in that world. Free, 11 AM–5 PM, on North Broad near the Cecil B. Moore–Temple University stop on the Broad Street Line."
+        },
+        {
+          "id": "c0328",
+          "rank": 2,
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "category": "🎨 Arts & Workshops",
+          "is_music": false,
+          "sold_out": false,
+          "time": "7:30 PM",
+          "why": "AWFUL Wrestling stages its theatrical, lo-fi pro wrestling at PhilaMOCA — somewhere between a midnight movie and a backyard show, with the venue's usual commitment to doing the weird thing all the way. $25 at the door; doors 7:30 PM, bell time 8:00 PM."
+        },
+        {
+          "id": "c0499",
+          "rank": 3,
+          "address": "319 N 11th St, Philadelphia, PA 19107",
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "why": "DC215 runs a hands-on soldering workshop open to complete beginners — kits run $5–10, and it's the kind of low-stakes, skill-building DIY electronics session that's genuinely rare to find outside a hackerspace. Donations support the group beyond the kit cost."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0517"
+        },
+        {
+          "id": "c0540"
+        },
+        {
+          "id": "c0550"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0485",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0328",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0499",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0517",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Kubrick's final film (1999), a dreamlike, unsettling psychosexual drama (general knowledge, not stated in this listing); rated R, 159 minutes."
+        },
+        {
+          "id": "c0540",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false,
+          "note": "Billed as the first in an annual holiday tradition for this project, with Rich People, Equipment, and Jetty Bones opening."
+        },
+        {
+          "id": "c0550",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0516",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Karyn Kusama's 2016 slow-burn cult-horror thriller (general knowledge, not stated in this listing); rated Not Rated, 100 minutes."
+        },
+        {
+          "id": "c0547",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0535",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "21+, 10pm–3am, with DJs Gina and EBGIII."
+        },
+        {
+          "id": "c0500",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Open work session to discuss or grind on capture-the-flag challenges."
+        },
+        {
+          "id": "c0497",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Casual pair-programming meetup comparing Claude Code, Codex, and other agentic coding workflows — bring a laptop and a project to test."
+        },
+        {
+          "id": "c0539",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false,
+          "note": "Hardcore/powerviolence bill in Upper Darby, just outside the city limits."
+        },
+        {
+          "id": "c0511",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Gabriel Axel's 1987 Oscar-winning Danish classic about a feast that becomes an act of grace (general knowledge, not stated in this listing); rated G, 102 minutes."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "day_name": "Sunday",
+      "top3": [
+        {
+          "id": "c0548",
+          "rank": 1,
+          "address": "4014 Walnut St, Philadelphia, PA 19104",
+          "category": "👻 Horror & Occult",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A full shadow cast acts out Rocky Horror live in front of the screen while it plays — call-and-response lines, props, costumes, the whole ritual (general knowledge about the shadow-cast tradition, not stated in this listing). It's The Rotunda's kind of chaos: queer, campy, and participatory in a way a regular movie theater can't replicate."
+        },
+        {
+          "id": "c0475",
+          "rank": 2,
+          "address": "1906 Rittenhouse Square, Philadelphia, PA 19103",
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Amy Goodman, longtime host of Democracy Now!, does a screening and conversation at the Ethical Society — independent political journalism getting an actual room and a Q&A instead of just a podcast feed (general knowledge about Goodman, not stated in this listing). A rare chance to ask a working journalist about the news directly rather than just consuming it."
+        },
+        {
+          "id": "c0421",
+          "rank": 3,
+          "address": "1026 Spring Garden St, Philadelphia, PA 19123",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "The Bouncing Souls are New Jersey pop-punk lifers — 30-plus years in and still touring hard — and this bill stacks them with The Suicide Machines, The Flatliners, and The Jack Knives for a genuinely loaded night of melodic hardcore and punk (general knowledge about the bands; full lineup from this week's companion listing, not the primary one)."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0453"
+        },
+        {
+          "id": "c0454"
+        },
+        {
+          "id": "c0438"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0548",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0475",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0421",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0453",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false,
+          "note": "Urban Waste are NYHC (New York hardcore) veterans from the genre's early-80s first wave (general knowledge, not stated in this listing)."
+        },
+        {
+          "id": "c0454",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false,
+          "note": "The Philadelphia Clef Club of Jazz and Performing Arts is one of the city's oldest Black musicians' institutions, dating to the early 1900s (general knowledge about the venue, not stated in this listing); a swing-themed holiday show from its community big band."
+        },
+        {
+          "id": "c0438",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false,
+          "note": "Comedian-musician known for the HBO special The Golden One, blending stand-up with original songs (general knowledge, not stated in this listing)."
+        },
+        {
+          "id": "c0536",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "21+, 6–10pm, $10; DJs spin 80s/90s dance, new wave, alt, classic industrial, and electronic."
+        },
+        {
+          "id": "c0506",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Weekly online watch-along for Dexter: Resurrection Season 2 — this week is Episode 7."
+        },
+        {
+          "id": "c0426",
+          "category": "🌿 Markets & Outdoors",
+          "sold_out": false
+        },
+        {
+          "id": "c0467",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        }
+      ]
+    }
+  ]
+}
