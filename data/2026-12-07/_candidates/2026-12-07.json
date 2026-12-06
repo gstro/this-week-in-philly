@@ -1,0 +1,460 @@
+{
+  "week": "2026-12-07",
+  "date": "2026-12-07",
+  "collection_failures": [],
+  "candidates": [
+    {
+      "title": "Concerts at the College&nbsp;",
+      "venue": "Mütter Museum",
+      "date": "2026-12-07",
+      "time": "6:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/concerts-at-the-college-nbsp-tickets",
+      "description": "Arts & Culture · Center City, Rittenhouse Square",
+      "source": "Do215",
+      "id": "c0000"
+    },
+    {
+      "title": "Carbon Copy Quizzo",
+      "venue": "Carbon Copy",
+      "date": "2026-12-07",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/weekly/mon/carbon-copy-quizzo",
+      "description": "Trivia, Open Mics & Other",
+      "source": "Do215",
+      "id": "c0001"
+    },
+    {
+      "title": "John Doyle, Cathie Ryan, and Mick McAuley \"An Irish Christmas\"",
+      "venue": "City Winery",
+      "date": "2026-12-07",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/john-doyle-cathie-ryan-and-mick-mcauley-an-irish-christmas-tickets",
+      "description": "Music (Folk & Blues) · Center City, Chinatown",
+      "source": "Do215",
+      "id": "c0002"
+    },
+    {
+      "title": "Emily Catalano",
+      "venue": "Helium Comedy Club",
+      "date": "2026-12-07",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/emily-catalano-tickets",
+      "description": "Comedy (Hip Hop) · Center City, Rittenhouse Square",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "recurrence_count": 3,
+      "id": "c0003"
+    },
+    {
+      "title": "Siren Song- Melinda Rice",
+      "venue": "Foy Park",
+      "date": "2026-12-07",
+      "time": "1:50 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/siren-song-melinda-rice-tickets",
+      "description": "Music",
+      "source": "Do215",
+      "id": "c0004"
+    },
+    {
+      "title": "Light Up Conshohocken",
+      "venue": "Mary Wood Park",
+      "date": "2026-12-07",
+      "time": "5:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/light-up-conshohocken-tickets",
+      "description": "Holiday",
+      "source": "Do215",
+      "id": "c0005"
+    },
+    {
+      "title": "Secret Chord Concert | The LeeVees “Hannukah Party For All”",
+      "venue": "Weitzman National Museum of American Jewish History",
+      "date": "2026-12-07",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/secret-chord-concert-the-leevees-hannukah-party-for-all-tickets",
+      "description": "Arts & Culture",
+      "source": "Do215",
+      "id": "c0006"
+    },
+    {
+      "title": "Free Community Dance",
+      "venue": "Venice Island (Performing Arts Center) Manayunk",
+      "date": "2026-12-07",
+      "time": "6:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/free-community-dance-tickets",
+      "description": "Music · Northwest Philly, Manayunk",
+      "source": "Do215",
+      "id": "c0007"
+    },
+    {
+      "title": "Possessed by Paul James  & Coleman Williams",
+      "venue": "John and Peter's",
+      "date": "2026-12-07",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/possessed-by-paul-james-coleman-williams-tickets",
+      "description": "Music",
+      "source": "Do215",
+      "id": "c0008"
+    },
+    {
+      "title": "Behind! An Industry Night Showcase",
+      "venue": "Claude's Comedy Club & Bar",
+      "date": "2026-12-07",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/industry-night-showcase-tickets",
+      "description": "Comedy (R&B / Soul) · South Philly, East Passyunk",
+      "source": "Do215",
+      "id": "c0009"
+    },
+    {
+      "title": "Wellness Walks",
+      "venue": "The Farm at Awbury",
+      "date": "2026-12-07",
+      "time": "7:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/wellness-walks-tickets",
+      "description": "Arts & Culture · Northwest Philly, Mt. Airy",
+      "source": "Do215",
+      "id": "c0010"
+    },
+    {
+      "title": "We Walk Philly",
+      "venue": "Clark Park",
+      "date": "2026-12-07",
+      "time": "8:30 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/we-walk-philly-tickets",
+      "description": "Outdoors · West Philly, University City",
+      "source": "Do215",
+      "id": "c0012"
+    },
+    {
+      "title": "2B | Drawing and Painting I and II (2/4)",
+      "venue": "Woodmere Art Museum",
+      "date": "2026-12-07",
+      "time": "9:30 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/2b-drawing-and-painting-i-and-ii-2-4-tickets",
+      "description": "Arts & Culture · Northwest Philly, Chestnut Hill",
+      "source": "Do215",
+      "id": "c0014"
+    },
+    {
+      "title": "Highlights of the Museum",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-07",
+      "time": "11:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/highlights-of-the-museum-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-07",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "recurrence_count": 5,
+      "id": "c0015"
+    },
+    {
+      "title": "A Nation of Artists: Members’ Closer Look",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-07",
+      "time": "11:30 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/a-nation-of-artists-members-closer-look-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "id": "c0016"
+    },
+    {
+      "title": "Mondays @ McCormick's - - 2000 Market St. Every Monday @ noon - Demand Dave McCormick meet with us!",
+      "venue": "Senator McCormicks Philly Ofc.",
+      "date": "2026-12-07",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/mondays-mccormick-s-2000-market-st-every-monday-noon-demand-dave-mccormick-meet-with-us-tickets",
+      "description": "Charity & Activism",
+      "source": "Do215",
+      "id": "c0018"
+    },
+    {
+      "title": "Exhibition Tour: Marcel Duchamp",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-07",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/exhibition-tour-marcel-duchamp-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-07",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "recurrence_count": 5,
+      "id": "c0019"
+    },
+    {
+      "title": "Impressionism & Beyond",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-07",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/impressionism-beyond-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-07",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "recurrence_count": 5,
+      "id": "c0020"
+    },
+    {
+      "title": "A Nation of Artists Tour",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-07",
+      "time": "1:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/a-nation-of-artists-tour-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-07",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "recurrence_count": 5,
+      "id": "c0021"
+    },
+    {
+      "title": "3B | Introduction to Oil Painting & Beyond (2/4)",
+      "venue": "Woodmere Art Museum",
+      "date": "2026-12-07",
+      "time": "1:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/3b-introduction-to-oil-painting-beyond-2-4-tickets",
+      "description": "Arts & Culture · Northwest Philly, Chestnut Hill",
+      "source": "Do215",
+      "id": "c0022"
+    },
+    {
+      "title": "Titian to Turner",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-07",
+      "time": "2:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/titian-to-turner-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-07",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "recurrence_count": 5,
+      "id": "c0023"
+    },
+    {
+      "title": "Philly Pub Sing",
+      "venue": "Fergie's Pub",
+      "date": "2026-12-07",
+      "time": "5:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/philly-pub-sing-tickets",
+      "description": "Trivia, Open Mics & Other",
+      "source": "Do215",
+      "id": "c0024"
+    },
+    {
+      "title": "Housing Committee Monthly Meeting",
+      "venue": "Workers United",
+      "date": "2026-12-07",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/housing-committee-monthly-meeting-tickets",
+      "description": "Charity & Activism · Center City, Rittenhouse Square",
+      "source": "Do215",
+      "id": "c0025"
+    },
+    {
+      "title": "Declaring Independence: From British Subjects to an American People",
+      "venue": "National Constitution Center",
+      "date": "2026-12-07",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/declaring-independence-from-british-subjects-to-an-american-people-tickets",
+      "description": "Arts & Family · Center City, Old City",
+      "source": "Do215",
+      "id": "c0026"
+    },
+    {
+      "title": "Yoga",
+      "venue": "The People’s Gallery",
+      "date": "2026-12-07",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/yoga-tickets",
+      "description": "Arts & Culture · Center City, Washington Square West",
+      "source": "Do215",
+      "id": "c0027"
+    },
+    {
+      "title": "Philadelphia December Vinofile VIP+ Pick-Up Party",
+      "venue": "City Winery",
+      "date": "2026-12-07",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/philadelphia-december-vinofile-vip-pick-up-party-tickets",
+      "description": "Music · Center City, Chinatown",
+      "source": "Do215",
+      "id": "c0028"
+    },
+    {
+      "title": "PES Classics Book Club",
+      "venue": "Philadelphia Ethical Society",
+      "date": "2026-12-07",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/pes-classics-book-club-tickets",
+      "description": "Charity & Activism · Center City, Rittenhouse Square",
+      "source": "Do215",
+      "id": "c0030"
+    },
+    {
+      "title": "Die Hard: A Live Reading",
+      "venue": "Tattooed Moms",
+      "date": "2026-12-07",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/die-hard-a-live-reading-tickets",
+      "description": "Trivia, Open Mics & Other · South Philly, South Street",
+      "source": "Do215",
+      "id": "c0031"
+    },
+    {
+      "title": "Phil Vassar \"25 Years of Paradise\"",
+      "venue": "Sellersville Theater",
+      "date": "2026-12-07",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/phil-vassar-25-years-of-paradise-tickets",
+      "description": "Theatre & Performing Arts · Bucks County Suburbs, Doylestown",
+      "source": "Do215",
+      "id": "c0032"
+    },
+    {
+      "title": "EF: Open Mic & Industry Night",
+      "venue": "Wissahickon Brewing Company",
+      "date": "2026-12-07",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/ef-open-mic-industry-night-tickets",
+      "description": "Food & Drink · Northwest Philly, Manayunk",
+      "source": "Do215",
+      "id": "c0033"
+    },
+    {
+      "title": "Open Mic Night",
+      "venue": "Fergie's Pub",
+      "date": "2026-12-07",
+      "time": "9:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/7/open-mic-night-tickets",
+      "description": "Trivia, Open Mics & Other",
+      "source": "Do215",
+      "id": "c0034"
+    },
+    {
+      "title": "☕️ Coffee Talk",
+      "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+      "date": "2026-12-07",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNjRxajhiOWg2c3NqY2RobTZvcTMwYzFkNjRyamlkaG02c3BqY2MxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+      "description": "A social hangout every first and third Monday for trans and non-binary people, their significant others, and allies. We have snacks and coffee.",
+      "source": "Iffy Books",
+      "id": "c0481"
+    },
+    {
+      "title": "Swamp Cinema Encore",
+      "venue": "Two Locals Brewing, 3675 Market St Ste 100, Philadelphia, PA 19104, USA",
+      "date": "2026-12-07",
+      "time": "6:30 PM",
+      "cost": "",
+      "url": "",
+      "description": "Get up-to-date information at: https://luma.com/bmi1pcnh\n\nAddress:\nTwo Locals Brewing\nPhiladelphia, PA\nUnited States\n\nThis is the Swamp Cinema Network 🌴\nThis screening features teasers for Xenia's upcoming magnum opus MAMABABY, as well as an exclusive look at her brand new film (just completed as of November 11),\nb🌀*?***e (🤫)\nMAMABABY Merch will also be on sale in limited quantities. Get you a lil holiday gift. All proceeds support the production of MAMABABY.\nFilm Runtime: 30 min.\nPlease stick around for a talkback after the film and enjoy the custom Swamp Siren cocktail <3\nSupport Black femme…",
+      "source": "Luma",
+      "id": "c0486"
+    },
+    {
+      "title": "Philadelphia Psychotronic Film Society",
+      "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+      "date": "2026-12-07",
+      "time": "7:00, 7:30",
+      "cost": "$5 At Door",
+      "url": "https://psychotronicphilly.org/",
+      "description": "Warning: Psychotronic films may contain extreme subject matter, attend at your own risk.",
+      "source": "PhilaMOCA",
+      "id": "c0526"
+    },
+    {
+      "title": "In-person! Penn Department of South Asia Studies Fall 2026 Tabla Concert with Professor Aqeelh Bhatti",
+      "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+      "date": "2026-12-07",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://www.therotunda.org/event/penn-department-of-south-asia-studies-fall-2026-tabla-concert-with-professor-aqeelh-bhatti",
+      "description": "In-person! Penn Department of South Asia Studies Fall 2026 Tabla Concert with Professor Aqeelh Bhatti",
+      "source": "The Rotunda",
+      "id": "c0542"
+    },
+    {
+      "title": "John Doyle / Cathie Ryan / Mick McAuley",
+      "venue": "City Winery",
+      "date": "2026-12-07",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/john-doyle-cathie-ryan-mick-mcauley/",
+      "description": "",
+      "source": "WXPN",
+      "id": "c0551"
+    },
+    {
+      "title": "Phil Vassar",
+      "venue": "Sellersville Theater",
+      "date": "2026-12-07",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/phil-vassar/",
+      "description": "",
+      "source": "WXPN",
+      "id": "c0552"
+    }
+  ]
+}
