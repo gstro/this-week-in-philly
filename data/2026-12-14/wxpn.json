@@ -1,0 +1,951 @@
+{
+  "source": "WXPN",
+  "collected_at": "2026-12-13T22:59:45.135997+00:00",
+  "events": [
+    {
+      "title": "The Disco Biscuits",
+      "venue": "Ardmore Music Hall",
+      "date": "2026-12-14",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-disco-biscuits/",
+      "description": "WXPN Welcomes"
+    },
+    {
+      "title": "Piebald / Perennial",
+      "venue": "MilkBoy",
+      "date": "2026-12-14",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/piebald/",
+      "description": ""
+    },
+    {
+      "title": "Molly Hatchet",
+      "venue": "Sellersville Theater",
+      "date": "2026-12-14",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/molly-hatchet-2/",
+      "description": ""
+    },
+    {
+      "title": "Matisyahu / Brothers of Redemption",
+      "venue": "The Queen",
+      "date": "2026-12-14",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/matisyahu-brothers-of-redemption/",
+      "description": ""
+    },
+    {
+      "title": "The Disco Biscuits",
+      "venue": "Ardmore Music Hall",
+      "date": "2026-12-15",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-disco-biscuits-2/",
+      "description": "WXPN Welcomes"
+    },
+    {
+      "title": "WXPN Welcomes Angela Autumn & Florry",
+      "venue": "West Art",
+      "date": "2026-12-15",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/angela-autumn-florry/",
+      "description": "Central PA, WXPN Welcomes"
+    },
+    {
+      "title": "Jingle Ball feat. Sombr / Charlie Puth / One Republic / Ludacris / AD\u00c9LA / Jason Derulo / Kylie Cantrall / The Beaches / JYT",
+      "venue": "Xfinity Mobile Arena",
+      "date": "2026-12-15",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/jingle-ball-feat-sombr-charlie-puth-one-republic-ludacris-adela-jason-derulo-kylie-cantrall-the-beaches-jyt/",
+      "description": ""
+    },
+    {
+      "title": "Josh Lawrence",
+      "venue": "Chris\u2019 Jazz Cafe",
+      "date": "2026-12-15",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/josh-lawrence-2/",
+      "description": ""
+    },
+    {
+      "title": "A Take 6 Christmas",
+      "venue": "City Winery",
+      "date": "2026-12-15",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/take-6/",
+      "description": ""
+    },
+    {
+      "title": "Greg Sover / Brian Quinn Band",
+      "venue": "Sellersville Theater",
+      "date": "2026-12-15",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/greg-sover/",
+      "description": ""
+    },
+    {
+      "title": "Unless / Sunstroke / Hisself",
+      "venue": "Nikki Lopez",
+      "date": "2026-12-15",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/unless-sunstroke-hisself/",
+      "description": ""
+    },
+    {
+      "title": "Ben Folds / The Philadelphia Orchestra",
+      "venue": "Marian Anderson Hall",
+      "date": "2026-12-16",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/ben-folds-the-philadelphia-orchestra/",
+      "description": ""
+    },
+    {
+      "title": "The Disco Biscuits",
+      "venue": "Ardmore Music Hall",
+      "date": "2026-12-16",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-disco-biscuits-3/",
+      "description": "WXPN Welcomes"
+    },
+    {
+      "title": "Tab Benoit / Bonerama",
+      "venue": "The Colonial Theatre",
+      "date": "2026-12-16",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/tab-benoit-bonerama/",
+      "description": ""
+    },
+    {
+      "title": "Lucas Beltran / The Peter Frank Orchestra",
+      "venue": "Chris\u2019 Jazz Cafe",
+      "date": "2026-12-16",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/lucas-beltran-the-peter-frank-orchestra/",
+      "description": ""
+    },
+    {
+      "title": "Nadir Azimm",
+      "venue": "City Winery",
+      "date": "2026-12-16",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/nadir-azimm/",
+      "description": ""
+    },
+    {
+      "title": "Senses Fail / Koyo / Initiate",
+      "venue": "Theatre of Living Arts",
+      "date": "2026-12-16",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/senses-fail/",
+      "description": ""
+    },
+    {
+      "title": "Sue Foley / GA-20",
+      "venue": "Sellersville Theater",
+      "date": "2026-12-16",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/sue-foley/",
+      "description": ""
+    },
+    {
+      "title": "Haley Heynderickx",
+      "venue": "West Art",
+      "date": "2026-12-16",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/haley-heynderickx/",
+      "description": "Central PA"
+    },
+    {
+      "title": "Behn Gillece Vibes",
+      "venue": "Time",
+      "date": "2026-12-16",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/behn-gillece-vibes-4/",
+      "description": ""
+    },
+    {
+      "title": "Steven Page",
+      "venue": "Sellersville Theater",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/steven-page/",
+      "description": "WXPN Welcomes"
+    },
+    {
+      "title": "WXPN Welcomes Mondo Cozmo",
+      "venue": "The Foundry",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/mondo-cozmo/",
+      "description": "WXPN Welcomes"
+    },
+    {
+      "title": "Anthony Green",
+      "venue": "The Colonial Theatre",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/anthony-green/",
+      "description": ""
+    },
+    {
+      "title": "Marta S\u00e1nchez",
+      "venue": "Solar Myth",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/marta-sanchez/",
+      "description": ""
+    },
+    {
+      "title": "J. Sebastian Bongiovi & His Band",
+      "venue": "Chris\u2019 Jazz Cafe",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/j-sebastian-bongiovi-his-band/",
+      "description": ""
+    },
+    {
+      "title": "Musiq Soulchild",
+      "venue": "City Winery",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/musiq-soulchild/",
+      "description": ""
+    },
+    {
+      "title": "Darlene Love",
+      "venue": "Keswick Theatre",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/darlene-love/",
+      "description": ""
+    },
+    {
+      "title": "Creepoid",
+      "venue": "Underground Arts",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/creepoid/",
+      "description": ""
+    },
+    {
+      "title": "Meredith Marks",
+      "venue": "Union Transfer",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/meredith-marks/",
+      "description": ""
+    },
+    {
+      "title": "Jon Lampley / Corey Bernhard / CJ Mills",
+      "venue": "MilkBoy",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/jon-lampley/",
+      "description": ""
+    },
+    {
+      "title": "The Casualties",
+      "venue": "Phantom Power",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-casualties/",
+      "description": "Central PA"
+    },
+    {
+      "title": "Midland",
+      "venue": "Wind Creek Steel Stage at PNC Plaza",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/midland/",
+      "description": "Lehigh Valley"
+    },
+    {
+      "title": "2Rarre",
+      "venue": "Brooklyn Bowl",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/2rarre/",
+      "description": ""
+    },
+    {
+      "title": "York Street Hustle",
+      "venue": "118 North",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/york-street-hustle/",
+      "description": ""
+    },
+    {
+      "title": "Murphy\u2019s Law",
+      "venue": "Dingbatz",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/murphys-law/",
+      "description": "New Jersey"
+    },
+    {
+      "title": "The Ritualists / Jesse Jordan / Flock of Indifference / Nite Music",
+      "venue": "Nikki Lopez",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-ritualists-jesse-jordan-flock-of-indifference-nite-music/",
+      "description": ""
+    },
+    {
+      "title": "The Chris Stevens Duo",
+      "venue": "Liberty Bell Gastropub",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-chris-stevens-duo/",
+      "description": ""
+    },
+    {
+      "title": "Ski Mask The Slump God",
+      "venue": "The Queen",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/ski-mask-the-slump-god-2/",
+      "description": ""
+    },
+    {
+      "title": "Jim Holton",
+      "venue": "Time",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/jim-holton/",
+      "description": ""
+    },
+    {
+      "title": "QThree / FOHDH Matthew / Dave Amigo / Mark Ryan / Groundskeepr",
+      "venue": "Ortlieb\u2019s",
+      "date": "2026-12-17",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/qthree-fohdh-matthew-dave-amigo-mark-ryan-groundskeepr/",
+      "description": ""
+    },
+    {
+      "title": "The Disco Biscuits",
+      "venue": "Ardmore Music Hall",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-disco-biscuits-4/",
+      "description": "WXPN Welcomes"
+    },
+    {
+      "title": "Emma Nissen",
+      "venue": "Sellersville Theater",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/emma-nissen/",
+      "description": ""
+    },
+    {
+      "title": "The Starting Line / Aaron West and the Roaring Twenties / The Prize Fight",
+      "venue": "Theatre of Living Arts",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-starting-line/",
+      "description": ""
+    },
+    {
+      "title": "Choir! Choir! Choir!",
+      "venue": "Zellerbach Theatre",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/choir-choir-choir/",
+      "description": ""
+    },
+    {
+      "title": "Joe Block\u2019s Holiday Extravaganza feat. Shabnam Abedi / Imani Rousselle",
+      "venue": "Chris\u2019 Jazz Cafe",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/joe-blocks-holiday-extravaganza-feat-shabnam-abedi-imani-rousselle/",
+      "description": ""
+    },
+    {
+      "title": "Found Wandering Christmas Concert",
+      "venue": "Medley Arts Center",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/found-wandering-christmas-concert/",
+      "description": ""
+    },
+    {
+      "title": "From Good Homes",
+      "venue": "The Newton Theatre",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/from-good-homes/",
+      "description": "New Jersey"
+    },
+    {
+      "title": "Haley Heynerickx / John Roseboro",
+      "venue": "The Sanctuary at The First Unitarian Church",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/haley-heynerickx-john-roseboro/",
+      "description": ""
+    },
+    {
+      "title": "Jake Thistle",
+      "venue": "The Stone Pony",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/jake-thistle/",
+      "description": "New Jersey"
+    },
+    {
+      "title": "Ski Mask the Slump God",
+      "venue": "Archer Music Hall",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/ski-mask-the-slump-god/",
+      "description": "Lehigh Valley"
+    },
+    {
+      "title": "Insomnium",
+      "venue": "Reverb",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/insomnium/",
+      "description": "Lehigh Valley"
+    },
+    {
+      "title": "they are gutting a body of water / Jim E. Brown / Big Nick",
+      "venue": "Union Transfer",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/they-are-gutting-a-body-of-water-jim-e-brown-big-nick/",
+      "description": ""
+    },
+    {
+      "title": "Thee Sinseers / Taylor Williams",
+      "venue": "Underground Arts",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/thee-sinseers-taylor-williams/",
+      "description": ""
+    },
+    {
+      "title": "Aaron West and the Roaring Twenties",
+      "venue": "Theatre of Living Arts",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/aaron-west-and-the-roaring-twenties/",
+      "description": ""
+    },
+    {
+      "title": "Added Color / Friend / Hotbed",
+      "venue": "MilkBoy",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/added-color/",
+      "description": ""
+    },
+    {
+      "title": "Jimmie\u2019s Chicken Shack",
+      "venue": "Phantom Power",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/jimmies-chicken-shack/",
+      "description": "Central PA"
+    },
+    {
+      "title": "Nazir Ebo / Tim Watson / Emmanuel Michael / Tone Whitfield / Vittorio",
+      "venue": "Ortlieb\u2019s",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/nazir-ebo/",
+      "description": ""
+    },
+    {
+      "title": "Into the Mystic",
+      "venue": "118 North",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/into-the-mystic/",
+      "description": ""
+    },
+    {
+      "title": "Goings",
+      "venue": "Ruba Club",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/goings/",
+      "description": ""
+    },
+    {
+      "title": "Magnolia Boulevard",
+      "venue": "Mauch Chunk Opera House",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/magnolia-boulevard/",
+      "description": "Lehigh Valley"
+    },
+    {
+      "title": "Lady A",
+      "venue": "Xcite Center",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/lady-a/",
+      "description": ""
+    },
+    {
+      "title": "Creem Circus / The Droogettes / Slim Chance Band",
+      "venue": "Kung Fu Necktie",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/creem-circus-the-droogettes-slim-chance-band/",
+      "description": ""
+    },
+    {
+      "title": "Local Honeymoon / Gazee / Dear Season",
+      "venue": "PhilaMOCA",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/local-honeymoon-gazee-dear-season/",
+      "description": ""
+    },
+    {
+      "title": "Kat Rivers & The Second Sight / Dreemy",
+      "venue": "Silk City",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/kat-rivers-the-second-sight-dreemy/",
+      "description": ""
+    },
+    {
+      "title": "Carol Riddick",
+      "venue": "SOUTH Jazz Club",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/carol-riddick/",
+      "description": ""
+    },
+    {
+      "title": "Better Off Dead",
+      "venue": "The Queen",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/better-off-dead/",
+      "description": ""
+    },
+    {
+      "title": "Keith DeStefano",
+      "venue": "Time",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/keith-destefano-3/",
+      "description": ""
+    },
+    {
+      "title": "Partly Cloudy",
+      "venue": "Time",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/partly-cloudy/",
+      "description": ""
+    },
+    {
+      "title": "WXPN Free At Noon: MONDO COZMO",
+      "venue": "WXPN 3025 Walnut Street",
+      "date": "2026-12-18",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/wxpn-free-at-noon-mondo-cozmo/",
+      "description": "Free At Noon, WXPN Welcomes"
+    },
+    {
+      "title": "The Disco Biscuits",
+      "venue": "Ardmore Music Hall",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-disco-biscuits-5/",
+      "description": "WXPN Welcomes"
+    },
+    {
+      "title": "Bitchfork / Kat Rivers and the Second Sight",
+      "venue": "Dawson Street Pub",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/bitchfork/",
+      "description": ""
+    },
+    {
+      "title": "An American Celtic Christmas",
+      "venue": "Keswick Theatre",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/an-american-celtic-christmas/",
+      "description": ""
+    },
+    {
+      "title": "The Starting Line / Texas Is the Reason / Marietta / Chris Simpson",
+      "venue": "The Fillmore",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-starting-line-texas-is-the-reason-marietta-chris-simpson/",
+      "description": ""
+    },
+    {
+      "title": "Slow Gherkin / Stop the Presses / Grupo Sumak",
+      "venue": "PhilaMOCA",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/slow-gherkin-stop-the-presses-grupo-sumak/",
+      "description": ""
+    },
+    {
+      "title": "Trace Mountains / Mallory Hawk",
+      "venue": "Ruba Club",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/trace-mountains-mallory-hawk/",
+      "description": ""
+    },
+    {
+      "title": "Joe Block\u2019s Holiday Extravaganza feat. Shabnam Abedi / Imani Rousselle",
+      "venue": "Chris\u2019 Jazz Cafe",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/joe-blocks-holiday-extravaganza-feat-shabnam-abedi-imani-rousselle-2/",
+      "description": ""
+    },
+    {
+      "title": "Joshua Mitchell",
+      "venue": "City Winery",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/joshua-mitchell/",
+      "description": ""
+    },
+    {
+      "title": "From Good Homes",
+      "venue": "The Newton Theatre",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/from-good-homes-2/",
+      "description": "New Jersey"
+    },
+    {
+      "title": "Consider the Source",
+      "venue": "The Abbey Bar",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/consider-the-source/",
+      "description": "Central PA"
+    },
+    {
+      "title": "The Nerds",
+      "venue": "The Stone Pony",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-nerds/",
+      "description": "New Jersey"
+    },
+    {
+      "title": "Blood for Blood",
+      "venue": "Reverb",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/blood-for-blood/",
+      "description": "Lehigh Valley"
+    },
+    {
+      "title": "Manic Focus / Russ Liquid",
+      "venue": "Underground Arts",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/manic-focus/",
+      "description": ""
+    },
+    {
+      "title": "Dice Raw",
+      "venue": "Underground Arts",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/dice-raw/",
+      "description": ""
+    },
+    {
+      "title": "New Vision / Elephant Jake / King Rat",
+      "venue": "MilkBoy",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/new-vision/",
+      "description": ""
+    },
+    {
+      "title": "Apes of the State",
+      "venue": "Phantom Power",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/apes-of-the-state/",
+      "description": "Central PA"
+    },
+    {
+      "title": "Nazir Ebo / Tim Watson / Emmanuel Michael / Tone Whitfield / Vittorio",
+      "venue": "Ortlieb\u2019s",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/nazir-ebo-2/",
+      "description": ""
+    },
+    {
+      "title": "Chuck Rissmiller",
+      "venue": "Sherman Theater",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/chuck-rissmiller/",
+      "description": "Lehigh Valley"
+    },
+    {
+      "title": "Brandon Meyer Trio",
+      "venue": "Nostalgia Fishtown",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/brandon-meyer-trio/",
+      "description": ""
+    },
+    {
+      "title": "Township Rebellion",
+      "venue": "Dingbatz",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/township-rebellion/",
+      "description": "New Jersey"
+    },
+    {
+      "title": "Mr. Unloved",
+      "venue": "McDuff\u2019s Tavern",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/mr-unloved-mr-unloved-mr-unloved-in-person-at-mcduffs-tavern/",
+      "description": ""
+    },
+    {
+      "title": "Brooke Falls / Rilith / Zivio Fantom / Make Your Maze",
+      "venue": "Nikki Lopez",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/brooke-falls-rilith-zivio-fantom-make-your-maze/",
+      "description": ""
+    },
+    {
+      "title": "A Benefit For Caring For Friends Fighting Hunger feat. Ashy Finn / Concourse / The Michigans / Jon Charles Dwyer",
+      "venue": "Ortlieb\u2019s",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/a-benefit-for-caring-for-friends-fighting-hunger-feat-ashy-finn-concourse-the-michigans-jon-charles-dwyer/",
+      "description": ""
+    },
+    {
+      "title": "Carol Riddick",
+      "venue": "SOUTH Jazz Club",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/carol-riddick-2/",
+      "description": ""
+    },
+    {
+      "title": "Ikechi Onyenaka",
+      "venue": "Time",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/ikechi-onyenaka-2/",
+      "description": ""
+    },
+    {
+      "title": "Passages feat. Victor Vieira-Branco / Patagial Veil / ADAB",
+      "venue": "St. Michaels Lutheran Church",
+      "date": "2026-12-19",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/passages-feat-victor-vieira-branco-patagial-veil-adab/",
+      "description": ""
+    },
+    {
+      "title": "The Disco Biscuits",
+      "venue": "Ardmore Music Hall",
+      "date": "2026-12-20",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-disco-biscuits-6/",
+      "description": "WXPN Welcomes"
+    },
+    {
+      "title": "Mary Fahl (formerly of October Project) \u2013 \u201cWintersongs\u201d",
+      "venue": "Sellersville Theater",
+      "date": "2026-12-20",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/mary-fahl-formerly-of-october-project-wintersongs/",
+      "description": ""
+    },
+    {
+      "title": "Trans-Siberian Orchestra",
+      "venue": "Xfinity Mobile Arena",
+      "date": "2026-12-20",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/trans-siberian-orchestra/",
+      "description": ""
+    },
+    {
+      "title": "Damien Escobar",
+      "venue": "City Winery",
+      "date": "2026-12-20",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/damien-escobar/",
+      "description": ""
+    },
+    {
+      "title": "Richard Saunders",
+      "venue": "City Winery",
+      "date": "2026-12-20",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/richard-saunders/",
+      "description": ""
+    },
+    {
+      "title": "Slowey & The Boats",
+      "venue": "Dawson Street Pub",
+      "date": "2026-12-20",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/slowey-the-boats/",
+      "description": ""
+    },
+    {
+      "title": "Senses Fail / One Step Closer / Initiate",
+      "venue": "Theatre of Living Arts",
+      "date": "2026-12-20",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/senses-fail-2/",
+      "description": ""
+    },
+    {
+      "title": "The Bean Tones",
+      "venue": "118 North",
+      "date": "2026-12-20",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-bean-tones/",
+      "description": ""
+    },
+    {
+      "title": "Chandelier / The III / Nrg / Souvenir",
+      "venue": "Ortlieb\u2019s",
+      "date": "2026-12-20",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/chandelier-the-iii-nrg-souvenir/",
+      "description": ""
+    },
+    {
+      "title": "Carol Riddick",
+      "venue": "SOUTH Jazz Club",
+      "date": "2026-12-20",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/carol-riddick-3/",
+      "description": ""
+    }
+  ]
+}

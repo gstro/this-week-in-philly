@@ -1,0 +1,42 @@
+{
+  "source": "The Rotunda",
+  "collected_at": "2026-12-13T22:59:34.797525+00:00",
+  "events": [
+    {
+      "title": "In-person! Weekly improvised music drop-in jam session",
+      "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+      "date": "2026-12-16",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://www.therotunda.org/event/in-person-weekly-improvised-music-drop-in-jam-session-2026-12-16-12-00-00-0500",
+      "description": "In-person! Weekly improvised music drop-in jam session"
+    },
+    {
+      "title": "in-person! Fire Museum Presents: Habibi G\u00fcn",
+      "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+      "date": "2026-12-17",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://www.therotunda.org/event/fire-museum-presents-habibi-gun",
+      "description": "in-person! Fire Museum Presents: Habibi G\u00fcn"
+    },
+    {
+      "title": "In-person! Comedy Show Toy Drive hosted by Coby Jack",
+      "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://www.therotunda.org/event/comedy-show-toy-drive-hosted-by-coby-jack",
+      "description": "In-person! Comedy Show Toy Drive hosted by Coby Jack"
+    },
+    {
+      "title": "In-person! George Shands Record Release Show with Jason Calhoun, Sean McGuiness, and Snowcaps",
+      "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+      "date": "2026-12-20",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://www.therotunda.org/event/george-shands-record-release-show-with-jason-calhoun-sean-mcguiness-and-snowcaps",
+      "description": "In-person! George Shands Record Release Show with Jason Calhoun, Sean McGuiness, and Snowcaps"
+    }
+  ]
+}
