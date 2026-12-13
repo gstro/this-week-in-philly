@@ -1,0 +1,1142 @@
+{
+  "week": "2026-12-14",
+  "collection_failures": [],
+  "days": [
+    {
+      "date": "2026-12-14",
+      "day_name": "Monday",
+      "top3": [
+        {
+          "id": "c0038",
+          "rank": 1,
+          "address": "719 Catharine St, Philadelphia, PA 19147",
+          "category": "🎬 Film & Cinema",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Isabel Sandoval — the Filipino-American trans filmmaker behind Lingua Franca and one of the most distinctive voices in current independent film — anchors this installment of Fleisher's 'Solidarity Cinema' series, pairing her work with an explicitly political framing rather than a straight retrospective screening. It's the rare combination of queer-forward, politically engaged cinema in a community art space rather than a multiplex. Fleisher Art Memorial is in Bella Vista, South Philly — an easy trip from home base."
+        },
+        {
+          "id": "c0044",
+          "rank": 2,
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "category": "👻 Horror & Occult",
+          "is_music": false,
+          "sold_out": false,
+          "time": "7:00 PM",
+          "why": "No official synopsis is up yet, but the title alone — AN EX-HOOKER'S CHRISTMAS NIGHTMARE — signals exactly the gleefully tasteless, uncensored holiday fare PhilaMOCA has built its reputation on. Two showtimes tonight, 7:00 and 7:30 PM, for a flat $12. It's in Callowhill just north of Chinatown — the Broad Street Line's Spring Garden station is about a five-minute walk."
+        },
+        {
+          "id": "c0448",
+          "rank": 3,
+          "address": "404 S 20th St, Philadelphia, PA 19146",
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A hands-on beginner HTML workshop at Iffy Books: build a static personal homepage like it's 1999 and host it free on Neocities, no experience required (bring a laptop if you've got one). Led by Ragman (Richard Green) in the same room that runs Iffy's politics and zine programming, with a $10–25 suggested donation and no one turned away for lack of funds."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0509"
+        },
+        {
+          "id": "c0518"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0038",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0044",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0448",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0509",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0518",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0006",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0008",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0011",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0016",
+          "category": "🌿 Markets & Outdoors",
+          "sold_out": false
+        },
+        {
+          "id": "c0020",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0022",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0025",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0026",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0027",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0028",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0029",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0030",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0036",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0037",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0042",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0474",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Online horror watch-along for a member's birthday pick: 2008's The Midnight Meat Train (1hr 43m), about a photographer tracking a serial killer who preys on late-night commuters."
+        },
+        {
+          "id": "c0517",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "day_name": "Tuesday",
+      "top3": [
+        {
+          "id": "c0500",
+          "rank": 1,
+          "address": "421 N 7th St, Philadelphia, PA 19123",
+          "category": "👻 Horror & Occult",
+          "is_music": false,
+          "sold_out": false,
+          "time": "9:00 PM",
+          "why": "Doom's signature goth night goes full pagan-ritual theater for this one — 'An Evening of Metal Burlesque Pagan Revelry' pairs dark cabaret with heavy music in a 21+ room built for exactly this kind of unapologetically weird show. Doors at 8, the show itself at 9, for $15.71. It's a few blocks off North Broad in the Poplar/Northern Liberties area — the Broad Street Line's Spring Garden station is roughly a ten-minute walk, or take the 57 bus up 7th St."
+        },
+        {
+          "id": "c0458",
+          "rank": 2,
+          "address": "709 N 2nd St 3rd Floor, Philadelphia, PA 19123",
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A hands-on talk that builds a working AI coding agent from scratch in roughly 400 lines of Ruby — the 'oh, that's all it is?' demystification of agentic tools rather than another hype deck. Hosted at Indy Hall's clubhouse in Northern Liberties; take the Market-Frankford Line to Spring Garden and it's two blocks away (follow the posted instructions to get the door code texted to you)."
+        },
+        {
+          "id": "c0080",
+          "rank": 3,
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A low-key on-ramp into Philly DSA's chapter — meet organizers and fellow new members outside of a formal meeting agenda, in South Philly on South Street. It's the unglamorous, recurring infrastructure-building that leftist organizing actually runs on rather than a one-off rally, which is exactly why it's easy to overlook in a week full of flashier picks."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0449"
+        },
+        {
+          "id": "c0055"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0500",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0458",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0080",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0449",
+          "category": "📚 Literary",
+          "sold_out": false,
+          "note": "Three 40-minute silent writing sprints with 10-minute breaks and accountability check-ins; BYO coffee, water, and a laptop charger."
+        },
+        {
+          "id": "c0055",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0053",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0059",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0060",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0062",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0063",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0071",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0074",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0075",
+          "category": "🌿 Markets & Outdoors",
+          "sold_out": false
+        },
+        {
+          "id": "c0078",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0082",
+          "category": "🤝 Community & Politics",
+          "sold_out": false,
+          "note": "*(confirm details)* — no specific venue listed."
+        },
+        {
+          "id": "c0084",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0089",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0090",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0091",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0081",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0475",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Online horror watch-along: 2008's Eden Lake (1hr 31m) — a couple's lakeside getaway turns into a fight for survival against a gang of feral local teens."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "day_name": "Wednesday",
+      "top3": [
+        {
+          "id": "c0100",
+          "rank": 1,
+          "address": "334 South St, Philadelphia, PA 19147",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "The Do215 listing goes by the generic tour name 'Still Searching,' but WXPN's own listing for the same night, venue, and time confirms the real bill: Senses Fail with Koyo and Initiate — a genuine post-hardcore/screamo lineup, not a vague alt-rock package. Senses Fail have been a fixture of that scene since the early 2000s, and TLA on South Street is one of the city's better mid-size rooms for it."
+        },
+        {
+          "id": "c0104",
+          "rank": 2,
+          "address": "1026 Spring Garden St, Philadelphia, PA 19123",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Durand Bernarr — the velvet-voiced R&B vocalist best known for his work alongside Erykah Badu and for a solo catalog that treats soul and gospel as living traditions rather than nostalgia acts — headlines this one. Club 1BD typically pairs a real vocalist with a DJ-driven party atmosphere, so expect a set plus dancing rather than a seated show. Union Transfer is in Spring Garden, a couple of blocks from the Broad Street Line's Spring Garden station."
+        },
+        {
+          "id": "c0450",
+          "rank": 3,
+          "address": "404 S 20th St, Philadelphia, PA 19146",
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Bring your own VHS tapes and cassettes and get hands-on with analog-to-digital (and back again) transfer equipment at Iffy Books — a tactile, un-nerdy entry point into electronics tinkering that fits right alongside the shop's usual DIY and zine programming. No price is listed; expect Iffy's usual pay-what-you-can approach."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0451"
+        },
+        {
+          "id": "c0471"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0100",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0104",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0450",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0451",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false,
+          "note": "Screen-free gathering for writing, craft, and zine-making — bring projects, books, or CDs; snacks and zine supplies provided."
+        },
+        {
+          "id": "c0471",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "The original Code & Coffee meetup, now run with the Blockspace Community — open coding/building time, no talks or pitches."
+        },
+        {
+          "id": "c0097",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0106",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0110",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0111",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0136",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0142",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0147",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0531",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0114",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0511",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0120",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0126",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0128",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0137",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0140",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0124",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0135",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0131",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0134",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0476",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Online watch-along for a member's birthday pick: 1986's Howard the Duck (1hr 51m) — a sarcastic alien duck teams up with a scientist and a rock singer to stop an invasion."
+        },
+        {
+          "id": "c0485",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated R. 2 hr 4 min."
+        },
+        {
+          "id": "c0486",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated R. 1 hr 51 min."
+        },
+        {
+          "id": "c0487",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated R. 2 hr 1 min."
+        },
+        {
+          "id": "c0488",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated R. 2 hr 6 min."
+        },
+        {
+          "id": "c0489",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Not Rated. 2 hr 1 min."
+        },
+        {
+          "id": "c0490",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Not Rated. 1 hr 45 min."
+        },
+        {
+          "id": "c0491",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated R. 1 hr 55 min."
+        },
+        {
+          "id": "c0492",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated R. 1 hr 58 min."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "day_name": "Thursday",
+      "top3": [
+        {
+          "id": "c0499",
+          "rank": 1,
+          "address": "1200 Callowhill St, Philadelphia, PA 19123",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Philly's own Creepoid — long-running purveyors of noise-soaked, shoegaze-tinged post-punk — headline a bill billed straight-up as 'experimental / noise rock / post-punk / punk,' no genre-washing required. Underground Arts is built for exactly this kind of volume and murk. It's in Callowhill just north of the Convention Center — the Broad Street Line's Spring Garden station is roughly a ten-minute walk."
+        },
+        {
+          "id": "c0180",
+          "rank": 2,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Marta Sánchez — a Spanish-American pianist and composer who's become one of the more consistently acclaimed voices in current jazz, with her own quartet records drawing serious critical attention — plays an intimate set at Solar Myth, a dedicated jazz room in East Passyunk. It's the kind of show that's easy to miss entirely if you're not already tracking the contemporary jazz circuit, and it's a short trip from Point Breeze."
+        },
+        {
+          "id": "c0452",
+          "rank": 3,
+          "address": "404 S 20th St, Philadelphia, PA 19146",
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A genuinely beginner-friendly soldering workshop: build a 3.5mm audio aux cable with its own volume knob and a low-pass-filter capacitor port, no electronics background required. It's the kind of small, skill-building DIY electronics session Iffy Books runs constantly and that's easy to let slide past unnoticed."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0151"
+        },
+        {
+          "id": "c0453"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0499",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0180",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0452",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0151",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0453",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "No-instructor peer learning meetup — figure out new tech skills together through zines, trial and error, and shared knowledge, not lectures."
+        },
+        {
+          "id": "c0083",
+          "category": "🤝 Community & Politics",
+          "sold_out": false,
+          "note": "*(confirm details)* — no specific venue listed."
+        },
+        {
+          "id": "c0156",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0159",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0163",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0171",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0205",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0213",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0214",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0534",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0512",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0206",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0203",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0167",
+          "category": "🎪 Festivals & Major Events",
+          "sold_out": false
+        },
+        {
+          "id": "c0192",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0194",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0195",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "day_name": "Friday",
+      "top3": [
+        {
+          "id": "c0294",
+          "rank": 1,
+          "category": "📚 Literary",
+          "is_music": false,
+          "sold_out": false,
+          "why": "No synopsis is listed, but the title alone points straight at Sonia Sanchez — the Philadelphia-connected poet, playwright, and Black Arts Movement pioneer whose work fused literature directly with civil-rights and Black liberation politics. A small Center City gallery screening rather than a lecture hall is exactly the kind of easy-to-miss, politically engaged literary event worth catching. Washington Square West, well within Center City — no transit note needed."
+        },
+        {
+          "id": "c0515",
+          "rank": 2,
+          "address": "704 South St, Philadelphia, PA 19147",
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "why": "The monthly Third Friday lockpicking night returns to Wooden Shoe Books — hands-on physical-security skill-building, not a lecture, in the back room of Philly's own anarchist bookstore, open to total beginners and seasoned safecrackers alike. It's a fitting literal complement to the shop's usual politics and zine programming: understanding how locks (and surveillance) actually work is its own kind of DIY literacy."
+        },
+        {
+          "id": "c0292",
+          "rank": 3,
+          "address": "9201 Germantown Ave, Philadelphia, PA 19118",
+          "category": "🎵 Music & Concerts",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A tribute set built around Nina Simone — whose catalog treated soul, jazz, and the civil rights movement as inseparable, not a genre cleanly split from her politics. No specific performer is listed, so go in expecting a themed program rather than a single headliner. It's in Chestnut Hill, reachable via SEPTA's Chestnut Hill West Regional Rail line — a real trip from South Philly, but a fitting room for this material."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0243"
+        },
+        {
+          "id": "c0510"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0294",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0515",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0292",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0243",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0510",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0227",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0229",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0232",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0237",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0242",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0240",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0255",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0220",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0276",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0152",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0291",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0464",
+          "category": "🤝 Community & Politics",
+          "sold_out": false,
+          "note": "A behind-the-scenes conversation with Amtrak's Adam Krom; meet at the Angel statue in 30th Street Station's main concourse before heading up to Amtrak's own office."
+        },
+        {
+          "id": "c0281",
+          "category": "🌿 Markets & Outdoors",
+          "sold_out": false
+        },
+        {
+          "id": "c0283",
+          "category": "🌿 Markets & Outdoors",
+          "sold_out": false
+        },
+        {
+          "id": "c0297",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "day_name": "Saturday",
+      "top3": [
+        {
+          "id": "c0516",
+          "rank": 1,
+          "address": "704 South St, Philadelphia, PA 19147",
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Hands-on training on tenants' legal rights and what to actually do when facing eviction in Philadelphia — direct, practical movement infrastructure rather than a rally or a teach-in. It's held in the back room of Wooden Shoe Books, the city's anarchist bookstore, which runs exactly this kind of unglamorous organizing support alongside its usual reading series."
+        },
+        {
+          "id": "c0481",
+          "rank": 2,
+          "address": "1412 Chestnut St, Philadelphia, PA 19102",
+          "category": "🎬 Film & Cinema",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Sarraounia (1986) — Mauritanian director Med Hondo's anti-colonial epic about a Nigerien queen who organizes armed resistance against French colonial forces — gets a rare big-screen outing at the Film Society. It's the kind of politically direct, internationally significant African cinema that almost never plays Philadelphia theatrically. Center City, no transit note needed."
+        },
+        {
+          "id": "c0498",
+          "rank": 3,
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "category": "🎨 Arts & Workshops",
+          "is_music": false,
+          "sold_out": false,
+          "time": "1:00 PM",
+          "why": "Famed pro-wrestling journalist Bill Apter performs a one-man show built around the launch of the first-ever Apter Mag — admission includes a copy of the magazine — a deeply specific bit of pop-culture ephemera that could only really happen at PhilaMOCA. Doors around 1:00, show at 1:30, $20–$30. It's in Callowhill just north of Chinatown — the Broad Street Line's Spring Garden station is roughly a ten-minute walk."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0340"
+        },
+        {
+          "id": "c0454"
+        },
+        {
+          "id": "c0497"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0516",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0481",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0498",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0340",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false,
+          "note": "20th anniversary of the long-running, Philly-rooted hardcore festival; the venue name matches other listings tagged 'Lehigh Valley' today, so this is very likely in Reading, PA, not the city proper — worth it for hardcore loyalists, but confirm location before heading out."
+        },
+        {
+          "id": "c0454",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Build a USB 2.0 extension cable from a $2.99 kit; $5–15 suggested donation for the instructor's time."
+        },
+        {
+          "id": "c0497",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0363",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0359",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0357",
+          "category": "🌿 Markets & Outdoors",
+          "sold_out": false
+        },
+        {
+          "id": "c0341",
+          "category": "🌿 Markets & Outdoors",
+          "sold_out": false
+        },
+        {
+          "id": "c0353",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0507",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0472",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0311",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0334",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0333",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0318",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0388",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0582",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0256",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0588",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0338",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0228",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0384",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0480",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated PG-13. 2 hr 17 min."
+        },
+        {
+          "id": "c0482",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated PG-13. 2 hr 46 min."
+        },
+        {
+          "id": "c0483",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated PG. 1 hr 42 min."
+        },
+        {
+          "id": "c0484",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated PG. 1 hr 46 min."
+        },
+        {
+          "id": "c0493",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Not Rated. 1 hr 35 min."
+        },
+        {
+          "id": "c0494",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated R. 1 hr 55 min."
+        },
+        {
+          "id": "c0495",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated PG-13. 1 hr 38 min."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "day_name": "Sunday",
+      "top3": [
+        {
+          "id": "c0402",
+          "rank": 1,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "William Parker is one of the defining bassists of the AACM/free-jazz lineage — a genuine living link to Sun Ra-adjacent Philadelphia and New York avant-garde jazz — joining local saxophonist Bobby Zankel's long-running Wonderful Sound ensemble for a winter solstice edition. It's exactly the kind of rare, serious free-jazz booking that's easy to miss if you're not already tracking the scene. Black Squirrel Club is in Fishtown, north of Center City — plan for a bus or rideshare rather than a short walk."
+        },
+        {
+          "id": "c0455",
+          "rank": 2,
+          "address": "404 S 20th St, Philadelphia, PA 19146",
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Build a pocket digital notebook — a tiny USB-keyboard note-taking device — from an ESP32-S3 microcontroller, a 1-inch OLED display, and a microSD reader on a solderless breadboard, no soldering required. It's a genuinely hands-on introduction to I2C and SPI protocols for anyone curious about embedded hardware, taught in Iffy Books' usual beginner-friendly, bring-a-laptop format."
+        },
+        {
+          "id": "c0514",
+          "rank": 3,
+          "address": "4014 Walnut St, Philadelphia, PA 19104",
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "A record release show with a full local bill — Jason Calhoun, Sean McGuiness, and Snowcaps opening — booked into The Rotunda's stage on a night its own standing weeklies (the Wednesday improv jam, the Tuesday Vogue practice) aren't running. That's exactly the kind of one-off programming that makes checking the Rotunda's calendar worth it beyond the regulars. Free or pay-what-you-can as usual, in University City — an easy trip from home base."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0101"
+        },
+        {
+          "id": "c0508"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0402",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0455",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0514",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0101",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0508",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0477",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Online horror watch-along: 1981's An American Werewolf in London (1hr 37m) — two American students on a walking tour of Britain are attacked by a werewolf the locals refuse to acknowledge."
+        },
+        {
+          "id": "c0478",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0403",
+          "category": "🌿 Markets & Outdoors",
+          "sold_out": false
+        },
+        {
+          "id": "c0411",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0406",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0414",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0404",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0418",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        }
+      ]
+    }
+  ]
+}
