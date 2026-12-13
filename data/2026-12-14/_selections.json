@@ -1,0 +1,2238 @@
+{
+  "week": "2026-12-14",
+  "total_events_after_dedup": 598,
+  "collection_failures": [],
+  "days": [
+    {
+      "date": "2026-12-14",
+      "day_name": "Monday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Lingua Franca: Solidarity Cinema with Isabel Sandoval",
+          "venue": "Fleisher Art Memorial",
+          "address": "719 Catharine St, Philadelphia, PA 19147",
+          "venue_id": "504480",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/lingua-franca-solidarity-cinema-with-isabel-sandoval-tickets",
+          "category": "🎬 Film & Cinema",
+          "source": "Do215",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Isabel Sandoval — the Filipino-American trans filmmaker behind Lingua Franca and one of the most distinctive voices in current independent film — anchors this installment of Fleisher's 'Solidarity Cinema' series, pairing her work with an explicitly political framing rather than a straight retrospective screening. It's the rare combination of queer-forward, politically engaged cinema in a community art space rather than a multiplex. Fleisher Art Memorial is in Bella Vista, South Philly — an easy trip from home base."
+        },
+        {
+          "rank": 2,
+          "title": "AN EX-HOOKER’S CHRISTMAS NIGHTMARE",
+          "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "venue_id": "489686",
+          "time": "7:00 PM",
+          "cost": "$12",
+          "url": "https://www.etix.com/ticket/p/37359981/",
+          "category": "👻 Horror & Occult",
+          "source": "PhilaMOCA",
+          "is_music": false,
+          "sold_out": false,
+          "why": "No official synopsis is up yet, but the title alone — AN EX-HOOKER'S CHRISTMAS NIGHTMARE — signals exactly the gleefully tasteless, uncensored holiday fare PhilaMOCA has built its reputation on. Two showtimes tonight, 7:00 and 7:30 PM, for a flat $12. It's in Callowhill just north of Chinatown — the Broad Street Line's Spring Garden station is about a five-minute walk."
+        },
+        {
+          "rank": 3,
+          "title": "🚧 Make Your First Website",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "address": "404 S 20th St, Philadelphia, PA 19146",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNjBvMzZiOWg2c3NqZWNobjY0cDMwYzFkNjRyamlkcGk2c3MzOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A hands-on beginner HTML workshop at Iffy Books: build a static personal homepage like it's 1999 and host it free on Neocities, no experience required (bring a laptop if you've got one). Led by Ragman (Richard Green) in the same room that runs Iffy's politics and zine programming, with a $10–25 suggested donation and no one turned away for lack of funds."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "A Bob Wilson x R5 Joint | Pig Pen",
+          "venue": "Cousin Danny’s"
+        },
+        {
+          "title": "Piebald / Perennial",
+          "venue": "MilkBoy"
+        }
+      ],
+      "events": [
+        {
+          "title": "Pink Martini All-Stars present A Season of Stars",
+          "venue": "Marian Anderson Hall",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/pink-martini-all-stars-present-a-season-of-stars-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Jody Nardone Trio \"A Charlie Brown Christmas\"",
+          "venue": "City Winery",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/jody-nardone-trio-a-charlie-brown-christmas-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Fishtown Choir Christmas Show",
+          "venue": "Ortlieb's",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/fishtown-choir-christmas-show-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "A Bob Wilson x R5 Joint | Pig Pen",
+          "venue": "Cousin Danny’s",
+          "time": "Doors: 7 pm | Show: 8 pm",
+          "cost": "$25.81",
+          "url": "https://r5productions.com/event/pig-pen/cousin-dannys-2/",
+          "category": "🎵 Music & Concerts",
+          "source": "R5 Productions",
+          "sold_out": false
+        },
+        {
+          "title": "The Disco Biscuits",
+          "venue": "Ardmore Music Hall",
+          "time": "",
+          "cost": "Not listed",
+          "url": "https://xpn.org/event/the-disco-biscuits/",
+          "category": "🎵 Music & Concerts",
+          "source": "WXPN",
+          "sold_out": false,
+          "recurrence_count": 6,
+          "occurrences": [
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "Piebald / Perennial",
+          "venue": "MilkBoy",
+          "time": "",
+          "cost": "Not listed",
+          "url": "https://xpn.org/event/piebald/",
+          "category": "🎵 Music & Concerts",
+          "source": "WXPN",
+          "sold_out": false
+        },
+        {
+          "title": "Lingua Franca: Solidarity Cinema with Isabel Sandoval",
+          "venue": "Fleisher Art Memorial",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/lingua-franca-solidarity-cinema-with-isabel-sandoval-tickets",
+          "category": "🎬 Film & Cinema",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "HOPE: Why 250 Years of American Jewish History Gives Us Optimism with Nicholas Lemann",
+          "venue": "Weitzman National Museum of American Jewish History",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/hope-why-250-years-of-american-jewish-history-gives-us-optimism-with-nicholas-lemann-tickets",
+          "category": "📚 Literary",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Mondays @ McCormick's - - 2000 Market St. Every Monday @ noon - Demand Dave McCormick meet with us!",
+          "venue": "Senator McCormicks Philly Ofc.",
+          "time": "12:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/mondays-mccormick-s-2000-market-st-every-monday-noon-demand-dave-mccormick-meet-with-us-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "In Pursuit: Philadelphia and the Making of America",
+          "venue": "Philadelphia Ethical Society",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/in-pursuit-philadelphia-and-the-making-of-america-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Highlights of the Museum",
+          "venue": "Philadelphia Art Museum",
+          "time": "11:00 AM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/highlights-of-the-museum-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-14",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "Exhibition Tour: Marcel Duchamp",
+          "venue": "Philadelphia Art Museum",
+          "time": "12:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/exhibition-tour-marcel-duchamp-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-14",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "Impressionism & Beyond",
+          "venue": "Philadelphia Art Museum",
+          "time": "12:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/impressionism-beyond-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-14",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "A Nation of Artists Tour",
+          "venue": "Philadelphia Art Museum",
+          "time": "1:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/a-nation-of-artists-tour-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-14",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "Exhibition Tour: Rodin’s Hands",
+          "venue": "Philadelphia Art Museum",
+          "time": "1:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/exhibition-tour-rodin-s-hands-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 4,
+          "occurrences": [
+            "2026-12-14",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "Titian to Turner",
+          "venue": "Philadelphia Art Museum",
+          "time": "2:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/titian-to-turner-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-14",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "Coffee Can Sewing Caddy",
+          "venue": "Stitch and Destroy",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/coffee-can-sewing-caddy-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "🚧 Make Your First Website",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNjBvMzZiOWg2c3NqZWNobjY0cDMwYzFkNjRyamlkcGk2c3MzOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "sold_out": false
+        },
+        {
+          "title": "Wellness Walks",
+          "venue": "The Farm at Awbury",
+          "time": "7:00 AM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/wellness-walks-tickets",
+          "category": "🌿 Markets & Outdoors",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Art, Ritual, and Death in the 19th Century",
+          "venue": "The Barnes Foundation",
+          "time": "10:00 AM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/14/art-ritual-and-death-in-the-19th-century-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "THE MIDNIGHT MEAT TRAIN (2008)",
+          "venue": "(online)",
+          "time": "9:30 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/philadelphia-horror-meetup-group/events/317755119/",
+          "category": "👻 Horror & Occult",
+          "source": "Meetup: Philadelphia Horror",
+          "sold_out": false,
+          "note": "Online horror watch-along for a member's birthday pick: 2008's The Midnight Meat Train (1hr 43m), about a photographer tracking a serial killer who preys on late-night commuters."
+        },
+        {
+          "title": "AN EX-HOOKER’S CHRISTMAS NIGHTMARE",
+          "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+          "time": "7:00, 7:30",
+          "cost": "$12",
+          "url": "https://www.etix.com/ticket/p/37359981/",
+          "category": "👻 Horror & Occult",
+          "source": "PhilaMOCA",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "day_name": "Tuesday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Ritual VIII: The Darkness - An Evening of Metal Burlesque Pagan Revelry",
+          "venue": "Doom, 421 N 7th St",
+          "address": "421 N 7th St, Philadelphia, PA 19123",
+          "time": "9:00 PM",
+          "cost": "Not listed",
+          "url": "https://phillygoth.net/events/ritual-viii-the-darkness-an-evening-of-metal-burlesque-pagan-revelry/",
+          "category": "👻 Horror & Occult",
+          "source": "Phillygoth.net",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Doom's signature goth night goes full pagan-ritual theater for this one — 'An Evening of Metal Burlesque Pagan Revelry' pairs dark cabaret with heavy music in a 21+ room built for exactly this kind of unapologetically weird show. Doors at 8, the show itself at 9, for $15.71. It's a few blocks off North Broad in the Poplar/Northern Liberties area — the Broad Street Line's Spring Garden station is roughly a ten-minute walk, or take the 57 bus up 7th St."
+        },
+        {
+          "rank": 2,
+          "title": "Your own AI Agent in ~400 lines of Ruby",
+          "venue": "Indy Hall Clubhouse at 709 N 2nd St, 709 N 2nd St 3rd Floor, Philadelphia, PA 19123, USA",
+          "address": "709 N 2nd St 3rd Floor, Philadelphia, PA 19123",
+          "time": "5:30 PM",
+          "cost": "Not listed",
+          "url": "",
+          "category": "💻 Tech & Maker",
+          "source": "Luma",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A hands-on talk that builds a working AI coding agent from scratch in roughly 400 lines of Ruby — the 'oh, that's all it is?' demystification of agentic tools rather than another hype deck. Hosted at Indy Hall's clubhouse in Northern Liberties; take the Market-Frankford Line to Spring Garden and it's two blocks away (follow the posted instructions to get the door code texted to you)."
+        },
+        {
+          "rank": 3,
+          "title": "Philly DSA New Member Social",
+          "venue": "Nikki Lopez",
+          "venue_id": "511812",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/philly-dsa-new-member-social-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A low-key on-ramp into Philly DSA's chapter — meet organizers and fellow new members outside of a formal meeting agenda, in South Philly on South Street. It's the unglamorous, recurring infrastructure-building that leftist organizing actually runs on rather than a one-off rally, which is exactly why it's easy to overlook in a week full of flashier picks."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "✏️ The Writing Room",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States"
+        },
+        {
+          "title": "Josh Lawrence & Holiday Soul",
+          "venue": "Chris' Jazz Cafe"
+        }
+      ],
+      "events": [
+        {
+          "title": "Not just Jazz free music concerts",
+          "venue": "FDR Park",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/not-just-jazz-free-music-concerts-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Unless , Sunstroke, Hisself",
+          "venue": "Nikki Lopez",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/unless-sunstroke-hisself-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Open Improvisation Lab: Max Glazier & Dylan Delgiudice",
+          "venue": "The Living Signal",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/open-improvisation-lab-max-glazier-dylan-delgiudice-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Josh Lawrence & Holiday Soul",
+          "venue": "Chris' Jazz Cafe",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/josh-lawrence-and-that-too-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "A Take 6 Christmas",
+          "venue": "City Winery",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/a-take-6-christmas-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Film | Battleground",
+          "venue": "Woodmere Art Museum",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/film-battleground-tickets",
+          "category": "🎬 Film & Cinema",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "✏️ The Writing Room",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "5:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFqNm9zajRiOWg2c3NqZWNwbDZnbzMwYzFkNjRyamlkcGo2b3BqMGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "📚 Literary",
+          "source": "Iffy Books",
+          "sold_out": false,
+          "note": "Three 40-minute silent writing sprints with 10-minute breaks and accountability check-ins; BYO coffee, water, and a laptop charger."
+        },
+        {
+          "title": "Book Club | The Republic of Letters: Rebellion, Rights, and the Early Republic | In-Person",
+          "venue": "The Rosenbach Museum and Library",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/book-club-the-republic-of-letters-rebellion-rights-and-the-early-republic-in-person-tickets",
+          "category": "📚 Literary",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "A Conversation on Religious Freedom",
+          "venue": "National Constitution Center",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/a-conversation-on-religious-freedom-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Philly DSA New Member Social",
+          "venue": "Nikki Lopez",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/philly-dsa-new-member-social-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Trans Rights and Bodily Autonomy Meeting",
+          "venue": "Philadelphia",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/trans-rights-and-bodily-autonomy-meeting-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false,
+          "note": "*(confirm details)* — no specific venue listed."
+        },
+        {
+          "title": "A Christmas Carol",
+          "venue": "Walnut Street Theatre",
+          "time": "10:30 AM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/a-christmas-carol-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 6,
+          "occurrences": [
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "Disney's FROZEN the Broadway Musical",
+          "venue": "Walnut Street Theatre",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/disney-s-frozen-the-broadway-musical-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 4,
+          "occurrences": [
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-19"
+          ]
+        },
+        {
+          "title": "Irving Berlin's Holiday Inn",
+          "venue": "Bucks County Playhouse",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/irving-berlin-s-holiday-inn-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 6,
+          "occurrences": [
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "Operation Mincemeat: A New Musical",
+          "venue": "Forrest Theatre",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/operation-mincemeat-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 6,
+          "occurrences": [
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "Your own AI Agent in ~400 lines of Ruby",
+          "venue": "Indy Hall Clubhouse at 709 N 2nd St, 709 N 2nd St 3rd Floor, Philadelphia, PA 19123, USA",
+          "time": "5:30 PM",
+          "cost": "Not listed",
+          "url": "",
+          "category": "💻 Tech & Maker",
+          "source": "Luma",
+          "sold_out": false
+        },
+        {
+          "title": "Park after Dark: Moonwalk + Stargazing",
+          "venue": "Lemon Hill Drive & Sedgely Drive",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/park-after-dark-moonwalk-stargazing-tickets",
+          "category": "🌿 Markets & Outdoors",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Full Moon Sound Bath + Healing Circle",
+          "venue": "Bok Building",
+          "time": "6:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/full-moon-sound-bath-healing-circle-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "The Boulet Brothers Dragula Season 7 Viewing Party",
+          "venue": "Strangelove's",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/15/the-boulet-brothers-dragula-season-7-viewing-party-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "EDEN LAKE (2008)",
+          "venue": "(online)",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/philadelphia-horror-meetup-group/events/317755520/",
+          "category": "👻 Horror & Occult",
+          "source": "Meetup: Philadelphia Horror",
+          "sold_out": false,
+          "note": "Online horror watch-along: 2008's Eden Lake (1hr 31m) — a couple's lakeside getaway turns into a fight for survival against a gang of feral local teens."
+        },
+        {
+          "title": "Ritual VIII: The Darkness - An Evening of Metal Burlesque Pagan Revelry",
+          "venue": "Doom, 421 N 7th St",
+          "time": "",
+          "cost": "Not listed",
+          "url": "https://phillygoth.net/events/ritual-viii-the-darkness-an-evening-of-metal-burlesque-pagan-revelry/",
+          "category": "👻 Horror & Occult",
+          "source": "Phillygoth.net",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "day_name": "Wednesday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Still Searching",
+          "venue": "Theatre of Living Arts",
+          "address": "334 South St, Philadelphia, PA 19147",
+          "venue_id": "489719",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/still-searching-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "is_music": true,
+          "sold_out": false,
+          "why": "The Do215 listing goes by the generic tour name 'Still Searching,' but WXPN's own listing for the same night, venue, and time confirms the real bill: Senses Fail with Koyo and Initiate — a genuine post-hardcore/screamo lineup, not a vague alt-rock package. Senses Fail have been a fixture of that scene since the early 2000s, and TLA on South Street is one of the city's better mid-size rooms for it."
+        },
+        {
+          "rank": 2,
+          "title": "CLUB 1BD ft. Durand Bernarr",
+          "venue": "Union Transfer",
+          "address": "1026 Spring Garden St, Philadelphia, PA 19123",
+          "venue_id": "489588",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/club-1bd-ft-durand-bernarr-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Durand Bernarr — the velvet-voiced R&B vocalist best known for his work alongside Erykah Badu and for a solo catalog that treats soul and gospel as living traditions rather than nostalgia acts — headlines this one. Club 1BD typically pairs a real vocalist with a DJ-driven party atmosphere, so expect a set plus dancing rather than a seated show. Union Transfer is in Spring Garden, a couple of blocks from the Broad Street Line's Spring Garden station."
+        },
+        {
+          "rank": 3,
+          "title": "📼 Analog A/V Session",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "address": "404 S 20th St, Philadelphia, PA 19146",
+          "time": "2:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNnNxMzhiOWg2c3NqZWQxaTc0cjMwYzFkNjRyamlkcGs2Y3MzY2MxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Bring your own VHS tapes and cassettes and get hands-on with analog-to-digital (and back again) transfer equipment at Iffy Books — a tactile, un-nerdy entry point into electronics tinkering that fits right alongside the shop's usual DIY and zine programming. No price is listed; expect Iffy's usual pay-what-you-can approach."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "🐌 Slow Living Support Group",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States"
+        },
+        {
+          "title": "OG CODE Coding!",
+          "venue": "Blockspace Community Coworking!, 215 S Broad St, Philadelphia, PA 19107"
+        }
+      ],
+      "events": [
+        {
+          "title": "In-person! Weekly improvised music drop-in jam session",
+          "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+          "time": "12:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.therotunda.org/event/in-person-weekly-improvised-music-drop-in-jam-session-2026-12-16-12-00-00-0500",
+          "category": "🎵 Music & Concerts",
+          "source": "The Rotunda",
+          "sold_out": false
+        },
+        {
+          "title": "Still Searching",
+          "venue": "Theatre of Living Arts",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/still-searching-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "CLUB 1BD ft. Durand Bernarr",
+          "venue": "Union Transfer",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/club-1bd-ft-durand-bernarr-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Soul Sessions: Soulful Holiday Classics",
+          "venue": "FRINGE BAR",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/soul-sessions-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Lucas Beltran with the Peter Frank Orchestra",
+          "venue": "Chris' Jazz Cafe",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/lucas-beltran-with-the-peter-frank-orchestra-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Flipphone Presents: Very Delta Live: Delta Work Live Podcast w/ special guest Sapphira Cristal",
+          "venue": "City Winery",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/flipphone-presents-very-delta-live-delta-work-live-podcast-w-special-guest-sapphira-cristal-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Rnb After Dark Presents: Nadir Azimm Live",
+          "venue": "City Winery",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/rnb-after-dark-presents-nadir-azimm-live-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Darlene Love",
+          "venue": "Keswick Theatre",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/darlene-love-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Andrew DeNicola Quartet",
+          "venue": "Cellar Dog",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/andrew-denicola-quartet-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Peter Frank Big Band Christmas Show",
+          "venue": "Chris' Jazz Cafe",
+          "time": "9:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/peter-frank-big-band-christmas-show-tickets-zMn8lrz",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Eric Wortham Trio: Velvet Christmas Show & Jam",
+          "venue": "The Velvet Whip",
+          "time": "9:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/eric-wortham-presents-a-very-snowy-velvet-night-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Behn Gillece Vibes",
+          "venue": "Time",
+          "time": "",
+          "cost": "Not listed",
+          "url": "https://xpn.org/event/behn-gillece-vibes-4/",
+          "category": "🎵 Music & Concerts",
+          "source": "WXPN",
+          "sold_out": false
+        },
+        {
+          "title": "Elsinore (2026)",
+          "venue": "PFS Bourse Theater, 400 Ranstead St, Philadelphia, PA 19106",
+          "time": "3:50 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-bourse-theater-aadjc/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Rated R. 1 hr 51 min."
+        },
+        {
+          "title": "Closure (2026)",
+          "venue": "PFS Bourse Theater, 400 Ranstead St, Philadelphia, PA 19106",
+          "time": "4:15 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-bourse-theater-aadjc/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Not Rated. 1 hr 45 min."
+        },
+        {
+          "title": "HOWARD THE DUCK (1986)",
+          "venue": "(venue not listed)",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/philadelphia-horror-meetup-group/events/317755600/",
+          "category": "🎬 Film & Cinema",
+          "source": "Meetup: Philadelphia Horror",
+          "sold_out": false,
+          "note": "Online watch-along for a member's birthday pick: 1986's Howard the Duck (1hr 51m) — a sarcastic alien duck teams up with a scientist and a rock singer to stop an invasion."
+        },
+        {
+          "title": "Josephine (2026)",
+          "venue": "PFS Bourse Theater, 400 Ranstead St, Philadelphia, PA 19106",
+          "time": "8:30 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-bourse-theater-aadjc/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Rated R. 2 hr 1 min."
+        },
+        {
+          "title": "Behemoth! (2026)",
+          "venue": "PFS Bourse Theater, 400 Ranstead St, Philadelphia, PA 19106",
+          "time": "3:15 PM, 6:15 PM, 8:55 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-bourse-theater-aadjc/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Rated R. 2 hr 4 min."
+        },
+        {
+          "title": "Club Kid (2026)",
+          "venue": "PFS Bourse Theater, 400 Ranstead St, Philadelphia, PA 19106",
+          "time": "3:20 PM, 6:00 PM, 8:40 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-bourse-theater-aadjc/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Rated R. 2 hr 6 min."
+        },
+        {
+          "title": "Queen at Sea (2026)",
+          "venue": "PFS Bourse Theater, 400 Ranstead St, Philadelphia, PA 19106",
+          "time": "3:25 PM, 6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-bourse-theater-aadjc/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Not Rated. 2 hr 1 min."
+        },
+        {
+          "title": "Paper Tiger (2026)",
+          "venue": "PFS East Theater, 125 S. 2nd Street, Philadelphia, PA 19106",
+          "time": "4:00 PM, 7:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-east-theater-aandq/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Rated R. 1 hr 55 min."
+        },
+        {
+          "title": "Wild Horse Nine (2026)",
+          "venue": "PFS East Theater, 125 S. 2nd Street, Philadelphia, PA 19106",
+          "time": "4:15 PM, 7:15 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-east-theater-aandq/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Rated R. 1 hr 58 min."
+        },
+        {
+          "title": "Pain and Its Killers: What a New Class of Non-Opioid Pain Medicine Could Mean for Society",
+          "venue": "Science History Institute",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/pain-and-its-killers-what-a-new-class-of-non-opioid-pain-medicine-could-mean-for-society-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "The First Amendment: Freedom of the Press",
+          "venue": "National Constitution Center",
+          "time": "6:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/the-first-amendment-freedom-of-the-press-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+          "venue": "Academy of Music",
+          "time": "11:00 AM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/philadelphia-ballet-w-george-balanchine-s-the-nutcracker-tickets-70oedb8",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "All is Bright / DIY Napkin Dyeing",
+          "venue": "The Fabric Workshop and Museum",
+          "time": "4:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/all-is-bright-diy-napkin-dyeing-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Miniature Ceramics on the Wheel w/Tuft the World",
+          "venue": "Bok Building",
+          "time": "5:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/miniature-ceramics-on-the-wheel-w-tuft-the-world-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "🐌 Slow Living Support Group",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNjBxajZiOWg2c3NqZWQxazZnbzMwYzFkNjRyamlkcGs2a29qNGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "🎨 Arts & Workshops",
+          "source": "Iffy Books",
+          "sold_out": false,
+          "note": "Screen-free gathering for writing, craft, and zine-making — bring projects, books, or CDs; snacks and zine supplies provided."
+        },
+        {
+          "title": "Pippin",
+          "venue": "Quintessence Theatre",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/pippin-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "Experiencing Esherick Tour",
+          "venue": "Wharton Esherick Museum",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/experiencing-esherick-tour-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "OG CODE Coding!",
+          "venue": "Blockspace Community Coworking!, 215 S Broad St, Philadelphia, PA 19107",
+          "time": "1:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/code-coffee-philly/events/317596936/",
+          "category": "💻 Tech & Maker",
+          "source": "Meetup: Code & Coffee",
+          "sold_out": false,
+          "note": "The original Code & Coffee meetup, now run with the Blockspace Community — open coding/building time, no talks or pitches."
+        },
+        {
+          "title": "📼 Analog A/V Session",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "2:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNnNxMzhiOWg2c3NqZWQxaTc0cjMwYzFkNjRyamlkcGs2Y3MzY2MxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "sold_out": false
+        },
+        {
+          "title": "The Weir",
+          "venue": "St Stephen's Theater",
+          "time": "2:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/the-weir-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 5,
+          "occurrences": [
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "Spellbound Studio - Witchy Workshop",
+          "venue": "Spellbound Studio",
+          "time": "6:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/16/spellbound-studio-witchy-workshop-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "day_name": "Thursday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "CREEPOID + MORE",
+          "venue": "Underground Arts (1200 Callowhill Street)",
+          "address": "1200 Callowhill Street",
+          "venue_address": "1200 Callowhill Street",
+          "selection_address": "1200 Callowhill St, Philadelphia, PA 19123",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://philly.askapunk.net/event/creepoid-more",
+          "category": "🎵 Music & Concerts",
+          "source": "Philly Ask A Punk",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Philly's own Creepoid — long-running purveyors of noise-soaked, shoegaze-tinged post-punk — headline a bill billed straight-up as 'experimental / noise rock / post-punk / punk,' no genre-washing required. Underground Arts is built for exactly this kind of volume and murk. It's in Callowhill just north of the Convention Center — the Broad Street Line's Spring Garden station is roughly a ten-minute walk."
+        },
+        {
+          "rank": 2,
+          "title": "Marta Sánchez",
+          "venue": "Solar Myth",
+          "venue_id": "489723",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/marta-sanchez-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "is_music": true,
+          "sold_out": false,
+          "why": "Marta Sánchez — a Spanish-American pianist and composer who's become one of the more consistently acclaimed voices in current jazz, with her own quartet records drawing serious critical attention — plays an intimate set at Solar Myth, a dedicated jazz room in East Passyunk. It's the kind of show that's easy to miss entirely if you're not already tracking the contemporary jazz circuit, and it's a short trip from Point Breeze."
+        },
+        {
+          "rank": 3,
+          "title": "🎶 Beginner Soldering: Modded Audio Aux Cable",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "address": "404 S 20th St, Philadelphia, PA 19146",
+          "time": "2:30 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNzRvamFiOWg2c3NqZWQ5aDZzczMwYzFkNjRyamlkcGw2OHBqNGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A genuinely beginner-friendly soldering workshop: build a 3.5mm audio aux cable with its own volume knob and a low-pass-filter capacitor port, no electronics background required. It's the kind of small, skill-building DIY electronics session Iffy Books runs constantly and that's easy to let slide past unnoticed."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "Musiq Soulchild",
+          "venue": "City Winery"
+        },
+        {
+          "title": "🤔 FAFIO Beginner Tech Meetup",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States"
+        }
+      ],
+      "events": [
+        {
+          "title": "Musiq Soulchild",
+          "venue": "City Winery",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/musiq-soulchild-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "The Glorious Sound of Christmas®",
+          "venue": "Marian Anderson Hall",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/the-glorious-sound-of-christmas-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 4,
+          "occurrences": [
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "CREEPOID + MORE",
+          "venue": "Underground Arts (1200 Callowhill Street)",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://philly.askapunk.net/event/creepoid-more",
+          "category": "🎵 Music & Concerts",
+          "source": "Philly Ask A Punk",
+          "sold_out": false
+        },
+        {
+          "title": "Robert Gee - A Soulful Holiday Celebration",
+          "venue": "City Winery",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/robert-gee-a-soulful-holiday-celebration-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Marta Sánchez",
+          "venue": "Solar Myth",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/marta-sanchez-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Miss Lisa Lisa's Drag Show",
+          "venue": "Bob & Barbara's Lounge",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/miss-lisa-lisa-s-drag-show-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Sofar Sounds - Old City",
+          "venue": "Sofar Sounds - Secret Location",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/sofar-sounds-old-city-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Digba Ogungiyi Trio",
+          "venue": "Cellar Dog",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/digba-ogungiyi-trio-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Jon Lampley + Corey Bernhard",
+          "venue": "MilkBoy",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/jon-lampley-corey-bernhard-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "in-person! Fire Museum Presents: Habibi Gün",
+          "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.therotunda.org/event/fire-museum-presents-habibi-gun",
+          "category": "🎵 Music & Concerts",
+          "source": "The Rotunda",
+          "sold_out": false
+        },
+        {
+          "title": "J. Sebastian Bongiovi & His Band",
+          "venue": "Chris' Jazz Cafe",
+          "time": "10:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/j-sebastian-bongiovi-his-band-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Anthony Green",
+          "venue": "The Colonial Theatre",
+          "time": "",
+          "cost": "Not listed",
+          "url": "https://xpn.org/event/anthony-green/",
+          "category": "🎵 Music & Concerts",
+          "source": "WXPN",
+          "sold_out": false
+        },
+        {
+          "title": "Sip City & Queer Talk: Dyke the Halls",
+          "venue": "Tattooed Moms",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/sip-city-queer-talk-dyke-the-halls-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Trans Rights and Bodily Autonomy Meeting",
+          "venue": "Philadelphia",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/trans-rights-and-bodily-autonomy-meeting-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false,
+          "note": "*(confirm details)* — no specific venue listed."
+        },
+        {
+          "title": "Historic Germantown Visitor Center Open",
+          "venue": "Historic Germantown",
+          "time": "12:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/historic-germantown-visitor-center-open-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 3,
+          "occurrences": [
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19"
+          ]
+        },
+        {
+          "title": "3 Stories in 30 Minutes Tour",
+          "venue": "Philadelphia Art Museum",
+          "time": "1:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/3-stories-in-30-minutes-tour-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 3,
+          "occurrences": [
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19"
+          ]
+        },
+        {
+          "title": "Disney's FROZEN The Broadway Musical",
+          "venue": "Walnut Street Theatre",
+          "time": "2:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/wst-show-2-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 4,
+          "occurrences": [
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "🎶 Beginner Soldering: Modded Audio Aux Cable",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "2:30 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNzRvamFiOWg2c3NqZWQ5aDZzczMwYzFkNjRyamlkcGw2OHBqNGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "sold_out": false
+        },
+        {
+          "title": "🤔 FAFIO Beginner Tech Meetup",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "6:30 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjBxMzhiOWg2c3NqZWQ5ajY4cDMwYzFkNjRyamlkcGw2Y3NqOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "sold_out": false,
+          "note": "No-instructor peer learning meetup — figure out new tech skills together through zines, trial and error, and shared knowledge, not lectures."
+        },
+        {
+          "title": "the Ritualists, Jesse Jordan, Flock of Indifference, theylovethem",
+          "venue": "Nikki Lopez",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/the-ritualists-jesse-jordan-flock-of-indifference-nite-music-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "'Twas the Night Before... by Cirque du Soleil",
+          "venue": "The Met",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/17/twas-the-night-before-by-cirque-du-soleil-tickets",
+          "category": "🎪 Festivals & Major Events",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 4,
+          "occurrences": [
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "day_name": "Friday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Movie Night at the Gallery: The Fullest Moon of Sonia Sanchez",
+          "venue": "The People’s Gallery",
+          "venue_id": "516135",
+          "time": "6:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/movie-night-at-the-gallery-tickets",
+          "category": "📚 Literary",
+          "source": "Do215",
+          "is_music": false,
+          "sold_out": false,
+          "why": "No synopsis is listed, but the title alone points straight at Sonia Sanchez — the Philadelphia-connected poet, playwright, and Black Arts Movement pioneer whose work fused literature directly with civil-rights and Black liberation politics. A small Center City gallery screening rather than a lecture hall is exactly the kind of easy-to-miss, politically engaged literary event worth catching. Washington Square West, well within Center City — no transit note needed."
+        },
+        {
+          "rank": 2,
+          "title": "Lockpick Night",
+          "venue": "Wooden Shoe Books, 704 South St, Philadelphia, PA 19147",
+          "address": "704 South St, Philadelphia, PA 19147",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=YzRyNjhkOWtjNWdtY2I5cDY0czNpYjlrNjFqNjhiOXBjNHI2MmJiMTY4cjMwZTFuNzFpNjRkOW42MF8yMDI2MTIxOFQyMzAwMDBaIHQ4cW1pdmU2M24yN21kajdndDAzbnRjMnU4QGc&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Wooden Shoe Books",
+          "is_music": false,
+          "sold_out": false,
+          "why": "The monthly Third Friday lockpicking night returns to Wooden Shoe Books — hands-on physical-security skill-building, not a lecture, in the back room of Philly's own anarchist bookstore, open to total beginners and seasoned safecrackers alike. It's a fitting literal complement to the shop's usual politics and zine programming: understanding how locks (and surveillance) actually work is its own kind of DIY literacy."
+        },
+        {
+          "rank": 3,
+          "title": "I Can’t Keep from Singing: The Music of Nina Simone",
+          "venue": "Woodmere Art Museum",
+          "address": "9201 Germantown Ave, Philadelphia, PA 19118",
+          "venue_id": "501957",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/i-can-t-keep-from-singing-the-music-of-nina-simone-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A tribute set built around Nina Simone — whose catalog treated soul, jazz, and the civil rights movement as inseparable, not a genre cleanly split from her politics. No specific performer is listed, so go in expecting a themed program rather than a single headliner. It's in Chestnut Hill, reachable via SEPTA's Chestnut Hill West Regional Rail line — a real trip from South Philly, but a fitting room for this material."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "Local Honeymoon / Gazee / Dear Season",
+          "venue": "PhilaMOCA"
+        },
+        {
+          "title": "Solo On Tour | A Special Seated Show with | Haley Heynderickx",
+          "venue": "The Sanctuary of the First Unitarian Church"
+        }
+      ],
+      "events": [
+        {
+          "title": "Musiq Soulchild",
+          "venue": "City Winery",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/musiq-soulchild-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Whip It - A New Wave & Post Punk Happy Hour Dance Party",
+          "venue": "The Trestle Inn",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/whip-it-a-new-wave-post-punk-happy-hour-dance-party-1796234406",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "I Can’t Keep from Singing: The Music of Nina Simone",
+          "venue": "Woodmere Art Museum",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/i-can-t-keep-from-singing-the-music-of-nina-simone-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Nazir Ebo, Tim Watson, Emmanuel Michael, Tone Whitfield, and Vittorio",
+          "venue": "Ortlieb's",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/nazir-ebo-tim-watson-emmanuel-michael-tone-whitfield-and-vittorio-night-1-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Jackie Johnson Quartet",
+          "venue": "Cellar Dog",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/jackie-johnson-quartet-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Goings, Carly Cosgrove, and Her Side of the Bed",
+          "venue": "Ruba Club",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/goings-carly-cosgrove-and-her-side-of-the-bed-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Jonnie Rockit, HENCH, Dead Wet Speaker, New Damage",
+          "venue": "Nikki Lopez",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/jonnie-rockit-hench-dead-wet-speaker-new-damage-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Kat Rivers & the Second Sight ~ Dreemy",
+          "venue": "Silk City",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/kat-rivers-the-second-sight-dreemy-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Joe Block’s Holiday Extravaganza featuring Vocalists Shabnam Abedi and Imani Rousselle",
+          "venue": "Chris' Jazz Cafe",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/joe-block-s-holiday-extravaganza-featuring-vocalists-shabnam-abedi-and-imani-rousselle-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Local Honeymoon / Gazee / Dear Season",
+          "venue": "PhilaMOCA",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/local-honeymoon-gazee-dear-season-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "The Banks Sapnar Quartet",
+          "venue": "Cellar Dog",
+          "time": "9:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/the-banks-sapnar-quartet-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Emo Night Philly",
+          "venue": "Kung Fu Necktie",
+          "time": "10:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/emo-night-philly-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Solo On Tour | A Special Seated Show with | Haley Heynderickx",
+          "venue": "The Sanctuary of the First Unitarian Church",
+          "time": "Doors: 7:30 pm | Show: 8 pm",
+          "cost": "Not listed",
+          "url": "https://r5productions.com/event/haley-heynderickx/the-sanctuary-of-the-first-unitarian-church/philadelphia-pennsylvania/",
+          "category": "🎵 Music & Concerts",
+          "source": "R5 Productions",
+          "sold_out": false
+        },
+        {
+          "title": "Movie Night at the Gallery: The Fullest Moon of Sonia Sanchez",
+          "venue": "The People’s Gallery",
+          "time": "6:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/movie-night-at-the-gallery-tickets",
+          "category": "📚 Literary",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Policy Lunch 12/18: Adam Krom, Amtrak",
+          "venue": "William H. Gray III 30th Street Station, 2955 Market St, Philadelphia, PA 19104, USA",
+          "time": "12:00 PM",
+          "cost": "Not listed",
+          "url": "",
+          "category": "🤝 Community & Politics",
+          "source": "Luma",
+          "sold_out": false,
+          "note": "A behind-the-scenes conversation with Amtrak's Adam Krom; meet at the Angel statue in 30th Street Station's main concourse before heading up to Amtrak's own office."
+        },
+        {
+          "title": "Choir! Choir! Choir!",
+          "venue": "Annenberg Center for the Performing Arts",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/choir-choir-choir-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Lockpick Night",
+          "venue": "Wooden Shoe Books, 704 South St, Philadelphia, PA 19147",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=YzRyNjhkOWtjNWdtY2I5cDY0czNpYjlrNjFqNjhiOXBjNHI2MmJiMTY4cjMwZTFuNzFpNjRkOW42MF8yMDI2MTIxOFQyMzAwMDBaIHQ4cW1pdmU2M24yN21kajdndDAzbnRjMnU4QGc&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Wooden Shoe Books",
+          "sold_out": false
+        },
+        {
+          "title": "Pop-Up Art Market",
+          "venue": "The Fabric Workshop and Museum",
+          "time": "12:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/pop-up-art-market-tickets",
+          "category": "🌿 Markets & Outdoors",
+          "source": "Do215",
+          "sold_out": false,
+          "recurrence_count": 3,
+          "occurrences": [
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        {
+          "title": "Philly Bound Vintage Market",
+          "venue": "Bok Building",
+          "time": "2:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/philly-bound-vintage-market-tickets",
+          "category": "🌿 Markets & Outdoors",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Tarot Happy Hour",
+          "venue": "Manzanita",
+          "time": "5:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/18/tarot-happy-hour-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "day_name": "Saturday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Philly Tenants Union training",
+          "venue": "Wooden Shoe Books, 704 South St, Philadelphia, PA 19147",
+          "address": "704 South St, Philadelphia, PA 19147",
+          "time": "2:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=NzFpajJkMWljY3NqYWI5bmNsaWphYjlrNmNxM2diOXA2ZGlqNmJiNjYwcm1hbzlnNmhpMzhjcGg2Z18yMDI2MTIxOVQxOTAwMDBaIHQ4cW1pdmU2M24yN21kajdndDAzbnRjMnU4QGc&ctz=America/New_York",
+          "category": "🤝 Community & Politics",
+          "source": "Wooden Shoe Books",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Hands-on training on tenants' legal rights and what to actually do when facing eviction in Philadelphia — direct, practical movement infrastructure rather than a rally or a teach-in. It's held in the back room of Wooden Shoe Books, the city's anarchist bookstore, which runs exactly this kind of unglamorous organizing support alongside its usual reading series."
+        },
+        {
+          "rank": 2,
+          "title": "Sarraounia",
+          "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+          "address": "1412 Chestnut St, Philadelphia, PA 19102",
+          "time": "4:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Sarraounia (1986) — Mauritanian director Med Hondo's anti-colonial epic about a Nigerien queen who organizes armed resistance against French colonial forces — gets a rare big-screen outing at the Film Society. It's the kind of politically direct, internationally significant African cinema that almost never plays Philadelphia theatrically. Center City, no transit note needed."
+        },
+        {
+          "rank": 3,
+          "title": "APTER MAG Launch Party and One-Man Show",
+          "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "time": "1:00 PM",
+          "cost": "$20–$30",
+          "url": "https://www.etix.com/ticket/p/93477788/",
+          "category": "🎨 Arts & Workshops",
+          "source": "PhilaMOCA",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Famed pro-wrestling journalist Bill Apter performs a one-man show built around the launch of the first-ever Apter Mag — admission includes a copy of the magazine — a deeply specific bit of pop-culture ephemera that could only really happen at PhilaMOCA. Doors around 1:00, show at 1:30, $20–$30. It's in Callowhill just north of Chinatown — the Broad Street Line's Spring Garden station is roughly a ten-minute walk."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "This is Hardcore Fest: 20th Anniversary",
+          "venue": "Nightclub Reverb"
+        },
+        {
+          "title": "💡 Beginner Soldering: USB Extension Cable",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States"
+        },
+        {
+          "title": "Slow Gherkin",
+          "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123"
+        }
+      ],
+      "events": [
+        {
+          "title": "This is Hardcore Fest: 20th Anniversary",
+          "venue": "Nightclub Reverb",
+          "time": "12:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/this-is-hardcore-fest-20th-anniversary-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false,
+          "note": "20th anniversary of the long-running, Philly-rooted hardcore festival; the venue name matches other listings tagged 'Lehigh Valley' today, so this is very likely in Reading, PA, not the city proper — worth it for hardcore loyalists, but confirm location before heading out."
+        },
+        {
+          "title": "Dice Raw: Live Performance + Q&A",
+          "venue": "Underground Arts",
+          "time": "4:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/dice-raw-q-a-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Nazir Ebo, Tim Watson, Emmanuel Michael, Tone Whitfield, and Vittorio",
+          "venue": "Ortlieb's",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/nazir-ebo-tim-watson-emmanuel-michael-tone-whitfield-and-vittorio-night-2-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Trace Mountains and Mallory Hawk",
+          "venue": "Ruba Club",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/trace-mountains-and-mallory-hawk-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Joe Block’s Holiday Extravaganza featuring Vocalists Shabnam Abedi and Imani Rousselle",
+          "venue": "Chris' Jazz Cafe",
+          "time": "7:30 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/joe-block-s-holiday-extravaganza-featuring-vocalists-shabnam-abedi-and-imani-rousselle-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Bitchfork, Famous & Fallen",
+          "venue": "Dawson Street Pub",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/bitchfork-famous-fallen-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Gutter Drunk",
+          "venue": "Anchor Rock Club",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/gutter-drunk-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "GangGreen w/ Worm",
+          "venue": "John and Peter's",
+          "time": "9:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/ganggreen-w-worm-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "James Santangelo & The Late Night Jam",
+          "venue": "Chris' Jazz Cafe",
+          "time": "11:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/james-santangelo-the-late-night-jam-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Slow Gherkin",
+          "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+          "time": "7:30, 8:00",
+          "cost": "$20–$25",
+          "url": "https://www.etix.com/ticket/p/65611426/",
+          "category": "🎵 Music & Concerts",
+          "source": "PhilaMOCA",
+          "sold_out": false
+        },
+        {
+          "title": "New Vision / Elephant Jake / King Rat",
+          "venue": "MilkBoy",
+          "time": "",
+          "cost": "Not listed",
+          "url": "https://xpn.org/event/new-vision/",
+          "category": "🎵 Music & Concerts",
+          "source": "WXPN",
+          "sold_out": false
+        },
+        {
+          "title": "A Benefit For Caring For Friends Fighting Hunger feat. Ashy Finn / Concourse / The Michigans / Jon Charles Dwyer",
+          "venue": "Ortlieb’s",
+          "time": "",
+          "cost": "Not listed",
+          "url": "https://xpn.org/event/a-benefit-for-caring-for-friends-fighting-hunger-feat-ashy-finn-concourse-the-michigans-jon-charles-dwyer/",
+          "category": "🎵 Music & Concerts",
+          "source": "WXPN",
+          "sold_out": false
+        },
+        {
+          "title": "Happy Hour",
+          "venue": "PFS East Theater, 125 S. 2nd Street, Philadelphia, PA 19106",
+          "time": "12:30 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-east-theater-aandq/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Not Rated. 1 hr 35 min."
+        },
+        {
+          "title": "Home Alone",
+          "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+          "time": "1:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Rated PG. 1 hr 42 min."
+        },
+        {
+          "title": "Sarraounia",
+          "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+          "time": "4:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false
+        },
+        {
+          "title": "Armageddon Time",
+          "venue": "PFS East Theater, 125 S. 2nd Street, Philadelphia, PA 19106",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-east-theater-aandq/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Rated R. 1 hr 55 min."
+        },
+        {
+          "title": "Krampus",
+          "venue": "PFS East Theater, 125 S. 2nd Street, Philadelphia, PA 19106",
+          "time": "9:30 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-east-theater-aandq/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Rated PG-13. 1 hr 38 min."
+        },
+        {
+          "title": "Dune (1984)",
+          "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+          "time": "11:00 AM, 6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Rated PG-13. 2 hr 17 min."
+        },
+        {
+          "title": "Dune: Part Two (2024)",
+          "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+          "time": "2:15 PM, 9:15 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Rated PG-13. 2 hr 46 min."
+        },
+        {
+          "title": "Gremlins",
+          "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+          "time": "7:00 PM, 9:30 PM",
+          "cost": "Not listed",
+          "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+          "category": "🎬 Film & Cinema",
+          "source": "Philadelphia Film Society",
+          "sold_out": false,
+          "note": "Rated PG. 1 hr 46 min."
+        },
+        {
+          "title": "Harriett's Deeply Seasoned Trolley Tour",
+          "venue": "Harriett's Bookshop",
+          "time": "10:00 AM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/harriett-s-deeply-seasoned-trolley-tour-tickets",
+          "category": "📚 Literary",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Stonewall Yoga",
+          "venue": "Philadelphia Ethical Society",
+          "time": "10:30 AM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/stonewall-yoga-tickets",
+          "category": "🤝 Community & Politics",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Philly Tenants Union training",
+          "venue": "Wooden Shoe Books, 704 South St, Philadelphia, PA 19147",
+          "time": "2:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=NzFpajJkMWljY3NqYWI5bmNsaWphYjlrNmNxM2diOXA2ZGlqNmJiNjYwcm1hbzlnNmhpMzhjcGg2Z18yMDI2MTIxOVQxOTAwMDBaIHQ4cW1pdmU2M24yN21kajdndDAzbnRjMnU4QGc&ctz=America/New_York",
+          "category": "🤝 Community & Politics",
+          "source": "Wooden Shoe Books",
+          "sold_out": false
+        },
+        {
+          "title": "DIY Stencil Screen Print",
+          "venue": "Stitch and Destroy",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/diy-stencil-screen-print-tickets",
+          "category": "🎨 Arts & Workshops",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "APTER MAG Launch Party and One-Man Show",
+          "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+          "time": "1:00, 1:30",
+          "cost": "$20–$30",
+          "url": "https://www.etix.com/ticket/p/93477788/",
+          "category": "🎨 Arts & Workshops",
+          "source": "PhilaMOCA",
+          "sold_out": false
+        },
+        {
+          "title": "💡 Beginner Soldering: USB Extension Cable",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "11:00 AM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjRwMzZiOWg2c3NqZWRobjcwbzMwYzFkNjRyamlkcG03MG9qY2MxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "sold_out": false,
+          "note": "Build a USB 2.0 extension cable from a $2.99 kit; $5–15 suggested donation for the instructor's time."
+        },
+        {
+          "title": "Claude Code Philly",
+          "venue": "Turkish Brew, 1444 N 7th St, Philadelphia, PA 19122",
+          "time": "1:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/code-coffee-philly/events/316048095/",
+          "category": "💻 Tech & Maker",
+          "source": "Meetup: Code & Coffee",
+          "sold_out": false
+        },
+        {
+          "title": "African American Market",
+          "venue": "FDR Park",
+          "time": "10:00 AM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/african-american-market-tickets",
+          "category": "🌿 Markets & Outdoors",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "48 Record Bar Pop-Up Vinyl Market!",
+          "venue": "48 Record Bar",
+          "time": "12:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/48-record-bar-pop-up-vinyl-market-tickets",
+          "category": "🌿 Markets & Outdoors",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Ceremony Goth Night",
+          "venue": "The Dolphin",
+          "time": "9:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/19/ceremony-goth-night-tickets",
+          "category": "👻 Horror & Occult",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "The Funeral",
+          "venue": "Ground Floor 915 N Delaware Ave",
+          "time": "",
+          "cost": "Not listed",
+          "url": "https://phillygoth.net/events/the-funeral/",
+          "category": "👻 Horror & Occult",
+          "source": "Phillygoth.net",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "day_name": "Sunday",
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Bobby Zankel's Wonderful Sound Cosmic Rhythm 8 - Winter Solstice Celebration feat. William Parker",
+          "venue": "Black Squirrel Club",
+          "venue_id": "500468",
+          "time": "3:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/20/bobby-zankel-s-wonderful-sound-cosmic-rhythm-8-winter-solstice-celebration-feat-william-parker-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "is_music": true,
+          "sold_out": false,
+          "why": "William Parker is one of the defining bassists of the AACM/free-jazz lineage — a genuine living link to Sun Ra-adjacent Philadelphia and New York avant-garde jazz — joining local saxophonist Bobby Zankel's long-running Wonderful Sound ensemble for a winter solstice edition. It's exactly the kind of rare, serious free-jazz booking that's easy to miss if you're not already tracking the scene. Black Squirrel Club is in Fishtown, north of Center City — plan for a bus or rideshare rather than a short walk."
+        },
+        {
+          "rank": 2,
+          "title": "📓 DIY Digital Notebook Workshop",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "address": "404 S 20th St, Philadelphia, PA 19146",
+          "time": "4:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNnNvM2diOWg2c3NqZWRwbzY4cTMwYzFkNjRyamlkcG43MHNqY2MxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "is_music": false,
+          "sold_out": false,
+          "why": "Build a pocket digital notebook — a tiny USB-keyboard note-taking device — from an ESP32-S3 microcontroller, a 1-inch OLED display, and a microSD reader on a solderless breadboard, no soldering required. It's a genuinely hands-on introduction to I2C and SPI protocols for anyone curious about embedded hardware, taught in Iffy Books' usual beginner-friendly, bring-a-laptop format."
+        },
+        {
+          "rank": 3,
+          "title": "In-person! George Shands Record Release Show with Jason Calhoun, Sean McGuiness, and Snowcaps",
+          "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+          "address": "4014 Walnut St, Philadelphia, PA 19104",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.therotunda.org/event/george-shands-record-release-show-with-jason-calhoun-sean-mcguiness-and-snowcaps",
+          "category": "🎵 Music & Concerts",
+          "source": "The Rotunda",
+          "is_music": true,
+          "sold_out": false,
+          "why": "A record release show with a full local bill — Jason Calhoun, Sean McGuiness, and Snowcaps opening — booked into The Rotunda's stage on a night its own standing weeklies (the Wednesday improv jam, the Tuesday Vogue practice) aren't running. That's exactly the kind of one-off programming that makes checking the Rotunda's calendar worth it beyond the regulars. Free or pay-what-you-can as usual, in University City — an easy trip from home base."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "title": "Still Searching",
+          "venue": "Theatre of Living Arts"
+        },
+        {
+          "title": "Holiday Edition Bizarre Bazaar",
+          "venue": "Doom, 421 N 7th St"
+        }
+      ],
+      "events": [
+        {
+          "title": "Bobby Zankel's Wonderful Sound Cosmic Rhythm 8 - Winter Solstice Celebration feat. William Parker",
+          "venue": "Black Squirrel Club",
+          "time": "3:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/20/bobby-zankel-s-wonderful-sound-cosmic-rhythm-8-winter-solstice-celebration-feat-william-parker-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Damien Escobar",
+          "venue": "City Winery",
+          "time": "4:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/20/damien-escobar-tickets-lwz6p0z",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Bedroom Floor ~ Youth Death Club ~ Still Sway ~ Messiahnide ~ Domepeace",
+          "venue": "Kung Fu Necktie",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/20/bedroom-floor-youth-death-club-still-sway-messiahnide-domepeace-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Tony Miceli and Dave Brodie",
+          "venue": "The Blue Warbler",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/20/tony-miceli-and-dave-brodie-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "In-person! George Shands Record Release Show with Jason Calhoun, Sean McGuiness, and Snowcaps",
+          "venue": "The Rotunda, 4014 Walnut St, Philadelphia, PA 19104",
+          "time": "6:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.therotunda.org/event/george-shands-record-release-show-with-jason-calhoun-sean-mcguiness-and-snowcaps",
+          "category": "🎵 Music & Concerts",
+          "source": "The Rotunda",
+          "sold_out": false
+        },
+        {
+          "title": "Still Searching",
+          "venue": "Theatre of Living Arts",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/20/still-searching-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Gang Green",
+          "venue": "Nikki Lopez",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/20/gang-green-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "Dark Side Burlesque's Retrospective: A Celebration of Nerds",
+          "venue": "Franky Bradley's",
+          "time": "8:00 PM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/2026/12/20/dark-side-burlesque-s-retrospective-a-celebration-of-nerds-tickets",
+          "category": "🎵 Music & Concerts",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "📓 DIY Digital Notebook Workshop",
+          "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+          "time": "4:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNnNvM2diOWg2c3NqZWRwbzY4cTMwYzFkNjRyamlkcG43MHNqY2MxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+          "category": "💻 Tech & Maker",
+          "source": "Iffy Books",
+          "sold_out": false
+        },
+        {
+          "title": "Headhouse Farmers Market",
+          "venue": "Headhouse Shambles",
+          "time": "10:00 AM",
+          "cost": "Not listed",
+          "url": "https://do215.com/events/weekly/sun/headhouse-farmers-market-hmgvjeqn",
+          "category": "🌿 Markets & Outdoors",
+          "source": "Do215",
+          "sold_out": false
+        },
+        {
+          "title": "AN AMERICAN WEREWOLF IN LONDON (1981)",
+          "venue": "(online)",
+          "time": "7:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/philadelphia-horror-meetup-group/events/317755627/",
+          "category": "👻 Horror & Occult",
+          "source": "Meetup: Philadelphia Horror",
+          "sold_out": false,
+          "note": "Online horror watch-along: 1981's An American Werewolf in London (1hr 37m) — two American students on a walking tour of Britain are attacked by a werewolf the locals refuse to acknowledge."
+        },
+        {
+          "title": "TV SHOW NIGHT: Dexter: Resurrection - Season 2",
+          "venue": "(online)",
+          "time": "9:00 PM",
+          "cost": "Not listed",
+          "url": "https://www.meetup.com/philadelphia-horror-meetup-group/events/317448401/",
+          "category": "👻 Horror & Occult",
+          "source": "Meetup: Philadelphia Horror",
+          "sold_out": false
+        },
+        {
+          "title": "Holiday Edition Bizarre Bazaar",
+          "venue": "Doom, 421 N 7th St",
+          "time": "",
+          "cost": "Not listed",
+          "url": "https://phillygoth.net/events/holiday-edition-bizarre-bazaar/",
+          "category": "👻 Horror & Occult",
+          "source": "Phillygoth.net",
+          "sold_out": false
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-13T23:19:29"
+}
