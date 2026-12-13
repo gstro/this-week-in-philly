@@ -1,0 +1,24 @@
+{
+  "source": "Lightbox Film Center",
+  "collected_at": "2026-12-13T22:59:46.079715+00:00",
+  "events": [
+    {
+      "title": "Nova '78",
+      "venue": "Bok Auditorium, 800 Mifflin St, Philadelphia, PA 19148, USA",
+      "date": "2026-12-16",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://www.lightboxfilmcenter.org/events/nova-78",
+      "description": "New Restoration"
+    },
+    {
+      "title": "Rex: A Dinosaur's Story",
+      "venue": "Bok Auditorium, 800 Mifflin St, Philadelphia, PA 19148, USA",
+      "date": "2026-12-20",
+      "time": "5:00 PM",
+      "cost": "",
+      "url": "https://www.lightboxfilmcenter.org/events/rex-a-dinosaurs-story",
+      "description": "New. Restoration"
+    }
+  ]
+}
