@@ -1,0 +1,24 @@
+{
+  "source": "PhilaMOCA",
+  "collected_at": "2026-12-20T13:37:28.532608+00:00",
+  "events": [
+    {
+      "title": "Philadelphia Psychotronic Film Society",
+      "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+      "date": "2026-12-21",
+      "time": "7:00, 7:30",
+      "cost": "$5 At Door",
+      "url": "https://psychotronicphilly.org/",
+      "description": "Warning: Psychotronic films may contain extreme subject matter, attend at your own risk."
+    },
+    {
+      "title": "SPIRIT TASTING",
+      "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+      "date": "2026-12-26",
+      "time": "7:00, 7:30",
+      "cost": "$12",
+      "url": "https://www.etix.com/ticket/p/53126404/",
+      "description": "Filmmaker Chris LaMartina (WNUF HALLOWEEN SPECIAL) in attendance for a Q&A moderated by Adam Cesare (CLOWN IN A CORNFIELD)!"
+    }
+  ]
+}

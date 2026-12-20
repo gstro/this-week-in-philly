@@ -1,0 +1,108 @@
+{
+  "week": "2026-12-21",
+  "date": "2026-12-25",
+  "collection_failures": [
+    "wxpn (ParseError: every request failed (1 attempted); first: https://xpn.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-21&end_date=2026-12-27 (fetch failed (HTTP/2: \"headers timeout after 20000\")))"
+  ],
+  "candidates": [
+    {
+      "title": "We Walk Philly",
+      "venue": "Clark Park",
+      "date": "2026-12-25",
+      "time": "8:30 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/25/we-walk-philly-tickets",
+      "description": "Outdoors · West Philly, University City",
+      "source": "Do215",
+      "id": "c0013"
+    },
+    {
+      "title": "Christmas Party with INTERES",
+      "venue": "Sweeneys Station Saloon",
+      "date": "2026-12-25",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/25/christmas-party-with-interes-tickets",
+      "description": "Music",
+      "source": "Do215",
+      "id": "c0107"
+    },
+    {
+      "title": "Christmas Day Signature Brunch Cruise",
+      "venue": "City Cruises",
+      "date": "2026-12-25",
+      "time": "1:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/25/christmas-day-signature-brunch-cruise-tickets",
+      "description": "Arts & Culture",
+      "source": "Do215",
+      "id": "c0108"
+    },
+    {
+      "title": "Courtside x Mo B Outside; Hoops, Holidays & Ugly Sweaters",
+      "venue": "Tailgate Sports Bar",
+      "date": "2026-12-25",
+      "time": "5:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/25/courtside-x-mo-b-outside-hoops-holidays-ugly-sweaters-tickets",
+      "description": "Trivia, Open Mics & Other",
+      "source": "Do215",
+      "id": "c0109"
+    },
+    {
+      "title": "Christmas Day Signature Dinner Cruise",
+      "venue": "City Cruises",
+      "date": "2026-12-25",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/25/christmas-day-signature-dinner-cruise-tickets",
+      "description": "Arts & Culture",
+      "source": "Do215",
+      "id": "c0110"
+    },
+    {
+      "title": "Saxophone – Mogi Taylor",
+      "venue": "Midnight & The Wicked",
+      "date": "2026-12-25",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/25/saxophone-mogi-taylor-tickets",
+      "description": "Arts & Culture · Center City, Rittenhouse Square",
+      "source": "Do215",
+      "id": "c0111"
+    },
+    {
+      "title": "Piano – Anthony Aldissi",
+      "venue": "Midnight & The Wicked",
+      "date": "2026-12-25",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/25/piano-anthony-aldissi-tickets",
+      "description": "Arts & Culture · Center City, Rittenhouse Square",
+      "source": "Do215",
+      "id": "c0112"
+    },
+    {
+      "title": "DJ SIX",
+      "venue": "Midnight & The Wicked",
+      "date": "2026-12-25",
+      "time": "10:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/25/dj-six-10-pm-to-2-am-tickets",
+      "description": "Arts & Culture · Center City, Rittenhouse Square",
+      "source": "Do215",
+      "id": "c0113"
+    },
+    {
+      "title": "LATE NIGHT CHRISTMAS MOVIE - Home Alone (1990)",
+      "venue": "(online)",
+      "date": "2026-12-25",
+      "time": "10:00 PM",
+      "cost": "",
+      "url": "https://www.meetup.com/philadelphia-horror-meetup-group/events/317882374/",
+      "description": "Philadelphia Area Horror Meetup Group\nTELL ME THIS ISN'T A HORROR MOVIE\n\n**HOME ALONE**\n1990 - 1hr 43mins\nFamily/Comedy\n\nAn eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve.",
+      "source": "Meetup: Philadelphia Horror",
+      "id": "c0212"
+    }
+  ]
+}

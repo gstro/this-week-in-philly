@@ -1,0 +1,352 @@
+{
+  "week": "2026-12-21",
+  "date": "2026-12-22",
+  "collection_failures": [
+    "wxpn (ParseError: every request failed (1 attempted); first: https://xpn.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-21&end_date=2026-12-27 (fetch failed (HTTP/2: \"headers timeout after 20000\")))"
+  ],
+  "candidates": [
+    {
+      "title": "Musiq Soulchild",
+      "venue": "City Winery",
+      "date": "2026-12-22",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/musiq-soulchild-tickets",
+      "description": "Music (R&B / Soul) · Center City, Chinatown",
+      "source": "Do215",
+      "id": "c0001"
+    },
+    {
+      "title": "ANDREA BOCELLI \"Romanza - 30th Anniversary World Tour\"",
+      "venue": "Xfinity Mobile Arena",
+      "date": "2026-12-22",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/andrea-bocelli-romanza-30th-anniversary-world-tour-tickets",
+      "description": "Music (Classical) · South Philly, Sports Complex",
+      "source": "Do215",
+      "id": "c0033"
+    },
+    {
+      "title": "Cirque Dreams Holidaze",
+      "venue": "Hershey Theatre",
+      "date": "2026-12-22",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/cirque-dreams-holidaze-tickets",
+      "description": "Theatre & Performing Arts (Electronic / Dance)",
+      "source": "Do215",
+      "id": "c0034"
+    },
+    {
+      "title": "Philly Jazz Voice Series",
+      "venue": "Cellar Dog",
+      "date": "2026-12-22",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/philly-jazz-voice-series-tickets",
+      "description": "Music",
+      "source": "Do215",
+      "id": "c0035"
+    },
+    {
+      "title": "Josh Lawrence & Holiday Soul",
+      "venue": "Chris' Jazz Cafe",
+      "date": "2026-12-22",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/josh-lawrence-call-time-tickets",
+      "description": "Music · Center City, Rittenhouse Square",
+      "source": "Do215",
+      "id": "c0036"
+    },
+    {
+      "title": "Trivia Night - Dublin",
+      "venue": "Neshaminy Creek Brewing Co",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/weekly/tue/trivia-night-dublin",
+      "description": "Food & Drink · Bucks County Suburbs, Doylestown",
+      "source": "Do215",
+      "id": "c0037"
+    },
+    {
+      "title": "Pop-Up Art Market",
+      "venue": "The Fabric Workshop and Museum",
+      "date": "2026-12-22",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/pop-up-art-market-tickets",
+      "description": "Arts & Culture · Center City, Chinatown",
+      "source": "Do215",
+      "id": "c0038"
+    },
+    {
+      "title": "Tommy Armstrong",
+      "venue": "Helium Comedy Club",
+      "date": "2026-12-22",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/tommy-armstrong-tickets",
+      "description": "Comedy · Center City, Rittenhouse Square",
+      "source": "Do215",
+      "id": "c0040"
+    },
+    {
+      "title": "Open Mic",
+      "venue": "Claude's Comedy Club & Bar",
+      "date": "2026-12-22",
+      "time": "9:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/open-mic-tickets",
+      "description": "Comedy · South Philly, East Passyunk",
+      "source": "Do215",
+      "id": "c0041"
+    },
+    {
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "venue": "Academy of Music",
+      "date": "2026-12-22",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/philadelphia-ballet-w-george-balanchine-s-the-nutcracker-tickets",
+      "description": "Theatre & Performing Arts (Classical) · Center City, Avenue of the Arts",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "recurrence_count": 5,
+      "id": "c0042"
+    },
+    {
+      "title": "Line Dancing with the Rowdy Cowboys!",
+      "venue": "Dock Street Brewery South",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/free-line-dancing-with-the-rowdy-cowboys-tickets",
+      "description": "Drag",
+      "source": "Do215",
+      "id": "c0043"
+    },
+    {
+      "title": "An Evening of Charlie Brown Jazz with the Eric Mintel Quartet",
+      "venue": "Sellersville Theater",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/an-evening-of-charlie-brown-jazz-with-the-eric-mintel-quartet-tickets",
+      "description": "Theatre & Performing Arts · Bucks County Suburbs, Doylestown",
+      "source": "Do215",
+      "id": "c0044"
+    },
+    {
+      "title": "Open Improvisation Lab: Will Fredendall, ????? & Nate Rappaport",
+      "venue": "The Living Signal",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/open-improvisation-lab-will-fredendall-nate-rappaport-tickets",
+      "description": "Music",
+      "source": "Do215",
+      "id": "c0045"
+    },
+    {
+      "title": "Roots of Happiness: Elders Health & Wellness Services",
+      "venue": "Bok Building",
+      "date": "2026-12-22",
+      "time": "8:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/roots-of-happiness-elders-health-wellness-services-tickets",
+      "description": "Arts & Culture · South Philly, East Passyunk",
+      "source": "Do215",
+      "id": "c0046"
+    },
+    {
+      "title": "Full Moon Sound Bath + Healing Circle",
+      "venue": "Bok Building",
+      "date": "2026-12-22",
+      "time": "8:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/full-moon-sound-bath-healing-circle-tickets",
+      "description": "Arts & Culture · South Philly, East Passyunk",
+      "source": "Do215",
+      "id": "c0047"
+    },
+    {
+      "title": "Tai Chi for Beginners",
+      "venue": "FDR Park",
+      "date": "2026-12-22",
+      "time": "10:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/tai-chi-for-beginners-tickets",
+      "description": "Outdoors · South Philly, Sports Complex",
+      "source": "Do215",
+      "id": "c0048"
+    },
+    {
+      "title": "Irving Berlin's Holiday Inn",
+      "venue": "Bucks County Playhouse",
+      "date": "2026-12-22",
+      "time": "1:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/irving-berlin-s-holiday-inn-tickets",
+      "description": "Theatre & Performing Arts · Bucks County Suburbs, New Hope",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "recurrence_count": 5,
+      "id": "c0049"
+    },
+    {
+      "title": "Tuesday Pasta Night",
+      "venue": "FRINGE BAR",
+      "date": "2026-12-22",
+      "time": "5:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/tuesday-pasta-night-tickets",
+      "description": "Food & Drink · Center City, Penn's Landing / Waterfront",
+      "source": "Do215",
+      "id": "c0050"
+    },
+    {
+      "title": "CAC Plenary Meeting",
+      "venue": "SEPTA Board Room",
+      "date": "2026-12-22",
+      "time": "5:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/cac-plenary-meeting-tickets",
+      "description": "Charity & Activism · Center City, Midtown Village / Gayborhood",
+      "source": "Do215",
+      "id": "c0051"
+    },
+    {
+      "title": "The Boulet Brothers Dragula Season 7 Viewing Party",
+      "venue": "Strangelove's",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/the-boulet-brothers-dragula-season-7-viewing-party-tickets",
+      "description": "DJ/Parties · Center City, Midtown Village / Gayborhood",
+      "source": "Do215",
+      "id": "c0052"
+    },
+    {
+      "title": "Pippin",
+      "venue": "Quintessence Theatre",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/pippin-tickets",
+      "description": "Theatre & Performing Arts",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "recurrence_count": 5,
+      "id": "c0053"
+    },
+    {
+      "title": "Holiday Decor Making, Movies & Cocktails!",
+      "venue": "The Velvet Whip",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/holiday-sip-and-decor-tickets",
+      "description": "DJ/Parties",
+      "source": "Do215",
+      "id": "c0054"
+    },
+    {
+      "title": "Tuesday Nite Music Club w/ Johan Tavarez",
+      "venue": "48 Record Bar",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/tuesday-nite-music-club-w-johan-tavarez-tickets",
+      "description": "Arts & Culture · Center City, Old City",
+      "source": "Do215",
+      "id": "c0055"
+    },
+    {
+      "title": "Open Mic - All Ages",
+      "venue": "Claude's Comedy Club & Bar",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/open-mic-all-ages-tickets",
+      "description": "Comedy · South Philly, East Passyunk",
+      "source": "Do215",
+      "id": "c0056"
+    },
+    {
+      "title": "Quizo",
+      "venue": "Fergie's Pub",
+      "date": "2026-12-22",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/quizo-tickets",
+      "description": "Trivia, Open Mics & Other",
+      "source": "Do215",
+      "id": "c0057"
+    },
+    {
+      "title": "Open Jam with Lexi Mangoni!",
+      "venue": "Sweeneys Station Saloon",
+      "date": "2026-12-22",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/open-jam-with-lexi-mangoni-tickets",
+      "description": "Music",
+      "source": "Do215",
+      "id": "c0059"
+    },
+    {
+      "title": "Open Mic - 21+",
+      "venue": "Claude's Comedy Club & Bar",
+      "date": "2026-12-22",
+      "time": "9:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/22/open-mic-21-tickets",
+      "description": "Comedy · South Philly, East Passyunk",
+      "source": "Do215",
+      "id": "c0060"
+    },
+    {
+      "title": "It's the Holiday Season <3",
+      "venue": "Indy Hall Clubhouse at 709 N 2nd St, 709 N 2nd St 3rd Floor, Philadelphia, PA 19123, USA",
+      "date": "2026-12-22",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "",
+      "description": "Get up-to-date information at: https://luma.com/zarn0boj\n\nAddress:\nIndy Hall Clubhouse at 709 N 2nd St\nPhiladelphia, PA\nUnited States\n\nHi friends,\n\nIt's that time of year again. Time to reflect on all the programming and shenanigans we got up to over the past 12 months! That also means it's time to party!\nWhat's Happening? \nWe're ending the year with a get together! A time for everyone staying in town to hang out with friends, eat, and play some games.\nWhat're we doing?\nCode club is all about community so this one is just for hanging out. Right now we have:\n-Food\n-Crafts (paper, accesories , o…",
+      "source": "Luma",
+      "id": "c0205"
+    },
+    {
+      "title": "C.O.D.E. with Rust Tuesdays! 🦀 @ Blockspace Community Space",
+      "venue": "Blockspace Philly, 215 S Broad St Suite 203, Philadelphia, PA 19107, USA",
+      "date": "2026-12-22",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://www.meetup.com/code-coffee-philly/events/317234655/",
+      "description": "C.O.D.E - Community of Developers & Engineers\n# C.O.D.E. with Rust Tuesdays! 🦀 @ Blockspace Community Space\n\nSpend your Tuesday evening writing Rust with Philadelphia’s developer community at **Blockspace Community Space**.\nWhether you’re learning ownership and borrowing, building your first CLI, or already shipping Rust at work, bring your laptop, questions, and something you want to build.\n**What to expect**\n\n* Hands-on coding and time to work on your projects\n* Help with Rust concepts, compiler errors, and debugging\n* Conversations about systems programming and tooling\n* Opportunities to me…",
+      "source": "Meetup: Code & Coffee",
+      "id": "c0207"
+    }
+  ]
+}
