@@ -1,0 +1,42 @@
+{
+  "source": "Iffy Books",
+  "collected_at": "2026-12-20T13:38:16.000405+00:00",
+  "events": [
+    {
+      "title": "\u2615\ufe0f Coffee Talk",
+      "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+      "date": "2026-12-21",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNjRwM2liOWg2c3NqZWUxbjZvbzMwYzFkNjRyamlkcG83MHBqNGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+      "description": "A social hangout every first and third Monday for trans and non-binary people, their significant others, and allies. We have snacks and coffee."
+    },
+    {
+      "title": "\ud83d\udcfc Analog A/V Session",
+      "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+      "date": "2026-12-23",
+      "time": "2:00 PM",
+      "cost": "",
+      "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNnNxM2FiOWg2c3NqZ2MxajZncTMwYzFkNjRyamllMWc2Z3BqOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+      "description": "Come experiment with VHS tapes and audio cassettes! We\u2019ll have equipment on hand for analog-to-digital and digital-to-analog transfers. \nRegister:\nPlease enable JavaScript in your browser to complete this form.\t\t\n\t\t\tinfo: Credit or\n\t\t\t\n\t\t\n\t\tName/pseudonym:Email address:EmailConfirm EmailInstructor donation:$0 / donate later$5$10$15$20$25$30(recommended $5\u2013$15, notaflof)Credit card info: *CardName on CardComments or questions?Submit"
+    },
+    {
+      "title": "\ud83d\udca1 Beginner Soldering: USB Extension Cable",
+      "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+      "date": "2026-12-26",
+      "time": "11:00 AM",
+      "cost": "",
+      "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjRwMzhiOWg2c3NqZ2NobzY4czMwYzFkNjRyamllMWk3MHIzOGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+      "description": "Come out and learn to solder! For this one we\u2019ll be making USB 2.0 extension cables, suitable for total beginners. \nTo complete this project you\u2019ll need to purchase a USB extension cable kit for $2.99. We\u2019re recommending a $5\u2013$15 donation for the instructor\u2019s time. \nRegister\nPlease enable JavaScript in your browser to complete this form.Name/pseudonym:Email address:EmailConfirm EmailPurchase a kit:USB Extension Cable Kit - $3.23(prices include sales tax)\t\t\n\t\t\ttitle kit: Date\n\t\t\t\n\t\t\n\t\tInstructor donation:$0 / donate later$5$10$15$20$25$30(recommended $5\u2013$15, notaflof)Credit card info: *CardName on CardComments or questions?Submit"
+    },
+    {
+      "title": "\u26a1\ufe0f Digital Notebook Workshop: Solder Version",
+      "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+      "date": "2026-12-27",
+      "time": "4:00 PM",
+      "cost": "",
+      "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjRvM2diOWg2c3NqZ2NwbzZzcDMwYzFkNjRyamllMWo3NHAzY2MxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+      "description": "In this workshop you\u2019ll build a digital notebook, a pocket-sized device for taking notes with a USB keyboard. We\u2019re using affordable, widely available components: a Seeed XIAO ESP32-S3 microcontroller, a 1-inch OLED display, and a microSD card reader, arranged on a solderless breadbVisit Storeoard. \nThis workshop includes soldering, suitable for total beginners. Please bring a laptop if you have one! If not, it\u2019s OK. \n\u27a1\ufe0f\u00a0Instructions (updated page coming soon) \nRegister\ncoming soon!"
+    }
+  ]
+}

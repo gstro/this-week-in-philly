@@ -1,0 +1,114 @@
+{
+  "source": "Philadelphia Film Society",
+  "collected_at": "2026-12-20T13:38:15.659391+00:00",
+  "events": [
+    {
+      "title": "Dune: Part Two (2024)",
+      "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+      "date": "2026-12-23",
+      "time": "7:15 PM, 4:00 PM, 7:00 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+      "description": "Rated PG-13. Runtime: 2 hr 46 min."
+    },
+    {
+      "title": "The Lord Of The Rings: The Return of the King - The Extended Edition (2003)",
+      "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+      "date": "2026-12-26",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+      "description": "Rated PG-13. Runtime: 4 hr 14 min."
+    },
+    {
+      "title": "The Lord Of The Rings: The Two Towers - The Extended Edition (2002)",
+      "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+      "date": "2026-12-26",
+      "time": "2:30 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+      "description": "Rated PG-13. Runtime: 3 hr 43 min."
+    },
+    {
+      "title": "The Lord Of The Rings: The Fellowship of the Ring - The Extended Edition (2001)",
+      "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+      "date": "2026-12-26",
+      "time": "10:00 AM, 6:30 PM, 9:15 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+      "description": "Rated PG-13. Runtime: 3 hr 28 min."
+    },
+    {
+      "title": "Dune: Part Three (2026)",
+      "venue": "PFS Bourse Theater, 400 Ranstead St, Philadelphia, PA 19106",
+      "date": "2026-12-23",
+      "time": "4:00 PM, 7:15 PM, 3:00 PM, 6:00 PM, 8:45 PM, 3:30 PM, 7:30 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-bourse-theater-aadjc/theater-page",
+      "description": "Rated PG-13. Runtime: 2 hr 30 min."
+    },
+    {
+      "title": "Elsinore (2026)",
+      "venue": "PFS Bourse Theater, 400 Ranstead St, Philadelphia, PA 19106",
+      "date": "2026-12-23",
+      "time": "3:45 PM, 6:20 PM, 8:50 PM, 3:15 PM, 6:00 PM, 8:40 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-bourse-theater-aadjc/theater-page",
+      "description": "Rated R. Runtime: 1 hr 51 min."
+    },
+    {
+      "title": "Dune: Part Three (2026)",
+      "venue": "PFS Bourse Theater, 400 Ranstead St, Philadelphia, PA 19106",
+      "date": "2026-12-26",
+      "time": "12:30 PM, 4:00 PM, 7:15 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-bourse-theater-aadjc/theater-page",
+      "description": "Rated PG-13. Runtime: 2 hr 30 min."
+    },
+    {
+      "title": "The Debut (2026)",
+      "venue": "PFS Bourse Theater, 400 Ranstead St, Philadelphia, PA 19106",
+      "date": "2026-12-26",
+      "time": "1:00 PM, 3:45 PM, 6:20 PM, 8:50 PM, 12:00 PM, 3:00 PM, 6:00 PM, 8:45 PM, 11:45 AM, 3:30 PM, 7:30 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-bourse-theater-aadjc/theater-page",
+      "description": "Rated R. Runtime: 1 hr 45 min."
+    },
+    {
+      "title": "Paper Tiger (2026)",
+      "venue": "PFS East Theater, 125 S. 2nd Street, Philadelphia, PA 19106",
+      "date": "2026-12-23",
+      "time": "4:15 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-east-theater-aandq/theater-page",
+      "description": "Rated R. Runtime: 1 hr 55 min."
+    },
+    {
+      "title": "Wild Horse Nine (2026)",
+      "venue": "PFS East Theater, 125 S. 2nd Street, Philadelphia, PA 19106",
+      "date": "2026-12-23",
+      "time": "7:15 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-east-theater-aandq/theater-page",
+      "description": "Rated R. Runtime: 1 hr 58 min."
+    },
+    {
+      "title": "Werwulf (2026)",
+      "venue": "PFS East Theater, 125 S. 2nd Street, Philadelphia, PA 19106",
+      "date": "2026-12-26",
+      "time": "12:30 PM, 3:30 PM, 6:30 PM, 9:15 PM, 1:00 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-east-theater-aandq/theater-page",
+      "description": "Rated R. Runtime: 2 hr."
+    },
+    {
+      "title": "The Shining (1980)",
+      "venue": "PFS East Theater, 125 S. 2nd Street, Philadelphia, PA 19106",
+      "date": "2026-12-26",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-east-theater-aandq/theater-page",
+      "description": "Rated R. Runtime: 2 hr 24 min."
+    }
+  ]
+}

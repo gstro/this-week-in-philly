@@ -1,0 +1,6 @@
+{
+  "source": "WXPN",
+  "status": "failed",
+  "reason": "ParseError: every request failed (1 attempted); first: https://xpn.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-21&end_date=2026-12-27 (fetch failed (HTTP/2: \"headers timeout after 20000\"))",
+  "collected_at": "2026-12-20T13:37:57.153518+00:00"
+}

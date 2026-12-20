@@ -1,0 +1,416 @@
+{
+  "week": "2026-12-21",
+  "date": "2026-12-21",
+  "collection_failures": [
+    "wxpn (ParseError: every request failed (1 attempted); first: https://xpn.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-21&end_date=2026-12-27 (fetch failed (HTTP/2: \"headers timeout after 20000\")))"
+  ],
+  "candidates": [
+    {
+      "title": "Musiq Soulchild",
+      "venue": "City Winery",
+      "date": "2026-12-21",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/musiq-soulchild-tickets",
+      "description": "Music (R&B / Soul) · Center City, Chinatown",
+      "source": "Do215",
+      "id": "c0000"
+    },
+    {
+      "title": "Post Game Slap Shot - MUST HAVE TICKET TO GAME",
+      "venue": "Xfinity Mobile Arena",
+      "date": "2026-12-21",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/post-game-slap-shot-must-have-ticket-to-game-tickets",
+      "description": "Music · South Philly, Sports Complex",
+      "source": "Do215",
+      "id": "c0002"
+    },
+    {
+      "title": "High 5 Tunnel - MUST HAVE TICKET TO GAME",
+      "venue": "Xfinity Mobile Arena",
+      "date": "2026-12-21",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/high-5-tunnel-must-have-ticket-to-game-tickets",
+      "description": "Music · South Philly, Sports Complex",
+      "source": "Do215",
+      "id": "c0003"
+    },
+    {
+      "title": "Primepoint Social Pass - MUST HAVE TICKET TO GAME",
+      "venue": "Xfinity Mobile Arena",
+      "date": "2026-12-21",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/primepoint-social-pass-must-have-ticket-to-game-tickets",
+      "description": "Music · South Philly, Sports Complex",
+      "source": "Do215",
+      "id": "c0004"
+    },
+    {
+      "title": "Carbon Copy Quizzo",
+      "venue": "Carbon Copy",
+      "date": "2026-12-21",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/weekly/mon/carbon-copy-quizzo",
+      "description": "Trivia, Open Mics & Other",
+      "source": "Do215",
+      "id": "c0005"
+    },
+    {
+      "title": "Murphys Law w/ guest The Outlaw Vinnie Stigma",
+      "venue": "John and Peter's",
+      "date": "2026-12-21",
+      "time": "9:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/murphys-law-w-guest-the-outlaw-vinnie-stigma-tickets",
+      "description": "Music",
+      "source": "Do215",
+      "id": "c0006"
+    },
+    {
+      "title": "Janine Harouni",
+      "venue": "Helium Comedy Club",
+      "date": "2026-12-21",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/janine-harouni-tickets",
+      "description": "Comedy (Classical) · Center City, Rittenhouse Square",
+      "source": "Do215",
+      "id": "c0007"
+    },
+    {
+      "title": "Free Movie: It's A Wonderful Life",
+      "venue": "Sellersville Theater",
+      "date": "2026-12-21",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/free-movie-it-s-a-wonderful-life-tickets",
+      "description": "Theatre & Performing Arts · Bucks County Suburbs, Doylestown",
+      "source": "Do215",
+      "id": "c0008"
+    },
+    {
+      "title": "Ginny Hogan",
+      "venue": "Claude's Comedy Club & Bar",
+      "date": "2026-12-21",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/ginny-hogan-tickets",
+      "description": "Comedy · South Philly, East Passyunk",
+      "source": "Do215",
+      "id": "c0009"
+    },
+    {
+      "title": "Wellness Walks",
+      "venue": "The Farm at Awbury",
+      "date": "2026-12-21",
+      "time": "7:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/wellness-walks-tickets",
+      "description": "Arts & Culture · Northwest Philly, Mt. Airy",
+      "source": "Do215",
+      "id": "c0010"
+    },
+    {
+      "title": "We Walk Philly",
+      "venue": "Clark Park",
+      "date": "2026-12-21",
+      "time": "8:30 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/we-walk-philly-tickets",
+      "description": "Outdoors · West Philly, University City",
+      "source": "Do215",
+      "id": "c0012"
+    },
+    {
+      "title": "2B | Drawing and Painting I and II (4/4)",
+      "venue": "Woodmere Art Museum",
+      "date": "2026-12-21",
+      "time": "9:30 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/2b-drawing-and-painting-i-and-ii-4-4-tickets",
+      "description": "Arts & Culture · Northwest Philly, Chestnut Hill",
+      "source": "Do215",
+      "id": "c0014"
+    },
+    {
+      "title": "Highlights of the Museum",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-21",
+      "time": "11:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/highlights-of-the-museum-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-21",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "recurrence_count": 4,
+      "id": "c0015"
+    },
+    {
+      "title": "A Nation of Artists: Members’ Closer Look",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-21",
+      "time": "11:30 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/a-nation-of-artists-members-closer-look-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "id": "c0016"
+    },
+    {
+      "title": "Mondays @ McCormick's - - 2000 Market St. Every Monday @ noon - Demand Dave McCormick meet with us!",
+      "venue": "Senator McCormicks Philly Ofc.",
+      "date": "2026-12-21",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/mondays-mccormick-s-2000-market-st-every-monday-noon-demand-dave-mccormick-meet-with-us-tickets",
+      "description": "Charity & Activism",
+      "source": "Do215",
+      "id": "c0018"
+    },
+    {
+      "title": "Exhibition Tour: Marcel Duchamp",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-21",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/exhibition-tour-marcel-duchamp-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-21",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "recurrence_count": 4,
+      "id": "c0019"
+    },
+    {
+      "title": "Impressionism & Beyond",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-21",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/impressionism-beyond-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-21",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "recurrence_count": 4,
+      "id": "c0020"
+    },
+    {
+      "title": "A Nation of Artists Tour",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-21",
+      "time": "1:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/a-nation-of-artists-tour-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-21",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "recurrence_count": 4,
+      "id": "c0021"
+    },
+    {
+      "title": "Public Portrait Session with Mark Loughney",
+      "venue": "Eastern State Penitentiary",
+      "date": "2026-12-21",
+      "time": "1:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/public-portrait-session-with-mark-loughney-tickets",
+      "description": "Arts & Family · North Philly, Spring Garden",
+      "source": "Do215",
+      "id": "c0022"
+    },
+    {
+      "title": "Exhibition Tour: Rodin’s Hands",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-21",
+      "time": "1:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/exhibition-tour-rodin-s-hands-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-21",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "recurrence_count": 3,
+      "id": "c0023"
+    },
+    {
+      "title": "3B | Introduction to Oil Painting & Beyond (4/4)",
+      "venue": "Woodmere Art Museum",
+      "date": "2026-12-21",
+      "time": "1:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/3b-introduction-to-oil-painting-beyond-4-4-tickets",
+      "description": "Arts & Culture · Northwest Philly, Chestnut Hill",
+      "source": "Do215",
+      "id": "c0024"
+    },
+    {
+      "title": "Titian to Turner",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-21",
+      "time": "2:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/titian-to-turner-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-21",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "recurrence_count": 4,
+      "id": "c0025"
+    },
+    {
+      "title": "Photos with Santa",
+      "venue": "Shady Brook Farm",
+      "date": "2026-12-21",
+      "time": "2:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/photos-with-santa-tickets",
+      "description": "Family & Kids · Bucks County Suburbs, New Hope",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "recurrence_count": 3,
+      "id": "c0026"
+    },
+    {
+      "title": "Philly Pet Group Munch",
+      "venue": "Tattooed Moms",
+      "date": "2026-12-21",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/philly-pet-group-munch-tickets",
+      "description": "Trivia, Open Mics & Other · South Philly, South Street",
+      "source": "Do215",
+      "id": "c0027"
+    },
+    {
+      "title": "Yoga",
+      "venue": "The People’s Gallery",
+      "date": "2026-12-21",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/yoga-tickets",
+      "description": "Arts & Culture · Center City, Washington Square West",
+      "source": "Do215",
+      "id": "c0028"
+    },
+    {
+      "title": "Disney's FROZEN The Broadway Musical",
+      "venue": "Walnut Street Theatre",
+      "date": "2026-12-21",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/frozen-the-broadway-musical-tickets",
+      "description": "Theatre & Performing Arts · Center City, Washington Square West",
+      "source": "Do215",
+      "occurrences": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "recurrence_count": 5,
+      "id": "c0029"
+    },
+    {
+      "title": "EF: Open Mic & Industry Night",
+      "venue": "Wissahickon Brewing Company",
+      "date": "2026-12-21",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/ef-open-mic-industry-night-tickets",
+      "description": "Food & Drink · Northwest Philly, Manayunk",
+      "source": "Do215",
+      "id": "c0030"
+    },
+    {
+      "title": "‘Sing Your Life’ Karaoke by Sara Sherr",
+      "venue": "The 700",
+      "date": "2026-12-21",
+      "time": "9:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/sing-your-life-karaoke-by-sara-sherr-tickets",
+      "description": "DJ/Parties · North Philly, Northern Liberties",
+      "source": "Do215",
+      "id": "c0031"
+    },
+    {
+      "title": "Open Mic Night",
+      "venue": "Fergie's Pub",
+      "date": "2026-12-21",
+      "time": "9:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/21/open-mic-night-tickets",
+      "description": "Trivia, Open Mics & Other",
+      "source": "Do215",
+      "id": "c0032"
+    },
+    {
+      "title": "☕️ Coffee Talk",
+      "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+      "date": "2026-12-21",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFrNjRwM2liOWg2c3NqZWUxbjZvbzMwYzFkNjRyamlkcG83MHBqNGMxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+      "description": "A social hangout every first and third Monday for trans and non-binary people, their significant others, and allies. We have snacks and coffee.",
+      "source": "Iffy Books",
+      "id": "c0200"
+    },
+    {
+      "title": "collage club: vision boards",
+      "venue": "915 Spring Garden St, Philadelphia, PA 19123, USA",
+      "date": "2026-12-21",
+      "time": "6:30 PM",
+      "cost": "",
+      "url": "",
+      "description": "Get up-to-date information at: https://luma.com/bdii77jc\n\nAddress:\n915 Spring Garden St\nthe entrance for club is on percy street located in the same building as triple bottom. there are 2 steps to enter the building, but once inside there is an elevator. we open doors for club 5 minutes prior to the start time and close the doors 15 minutes after. please allow time for parking and transportation!\nPhiladelphia, PA\nUnited States\n\njoin us on the winter solstice for a collage vision board session.\nstart with a light session to envision your dreams and wishes, then dig through our amazing collectio…",
+      "source": "Luma",
+      "id": "c0204"
+    },
+    {
+      "title": "Philadelphia Psychotronic Film Society",
+      "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+      "date": "2026-12-21",
+      "time": "7:00, 7:30",
+      "cost": "$5 At Door",
+      "url": "https://psychotronicphilly.org/",
+      "description": "Warning: Psychotronic films may contain extreme subject matter, attend at your own risk.",
+      "source": "PhilaMOCA",
+      "id": "c0227"
+    }
+  ]
+}

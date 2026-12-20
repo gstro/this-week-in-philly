@@ -1,0 +1,383 @@
+{
+  "week": "2026-12-21",
+  "date": "2026-12-27",
+  "collection_failures": [
+    "wxpn (ParseError: every request failed (1 attempted); first: https://xpn.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-21&end_date=2026-12-27 (fetch failed (HTTP/2: \"headers timeout after 20000\")))"
+  ],
+  "candidates": [
+    {
+      "title": "Spotlight Magic!",
+      "venue": "Xfinity Mobile Arena",
+      "date": "2026-12-27",
+      "time": "3:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/spotlight-magic-tickets",
+      "description": "Music · South Philly, Sports Complex",
+      "source": "Do215",
+      "id": "c0115"
+    },
+    {
+      "title": "Big Jay Oakerson",
+      "venue": "Helium Comedy Club",
+      "date": "2026-12-27",
+      "time": "9:15 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/big-jay-oakerson-tickets",
+      "description": "Comedy · Center City, Rittenhouse Square",
+      "source": "Do215",
+      "id": "c0120"
+    },
+    {
+      "title": "Disney On Ice presents Spotlight Magic",
+      "venue": "Xfinity Mobile Arena",
+      "date": "2026-12-27",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/disney-on-ice-presents-spotlight-magic-tickets",
+      "description": "Music · South Philly, Sports Complex",
+      "source": "Do215",
+      "id": "c0124"
+    },
+    {
+      "title": "Darren Fleet",
+      "venue": "Punch Line",
+      "date": "2026-12-27",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/darren-fleet-tickets",
+      "description": "Comedy (Rock) · North Philly, Fishtown",
+      "source": "Do215",
+      "id": "c0134"
+    },
+    {
+      "title": "Art Kids Studio",
+      "venue": "Philadelphia Art Museum",
+      "date": "2026-12-27",
+      "time": "10:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/art-kids-studio-tickets",
+      "description": "Arts & Culture · West Philly, Fairmount Park",
+      "source": "Do215",
+      "id": "c0153"
+    },
+    {
+      "title": "Start Making Sense: Talking Heads Tribute",
+      "venue": "Ardmore Music Hall",
+      "date": "2026-12-27",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/start-making-sense-talking-heads-tribute-tickets",
+      "description": "Music (Electronic / Dance, Rock) · Main Line Suburbs, Ardmore",
+      "source": "Do215",
+      "id": "c0173"
+    },
+    {
+      "title": "Bob & Barbara's Karaoke Night",
+      "venue": "Bob & Barbara's Lounge",
+      "date": "2026-12-27",
+      "time": "9:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/weekly/sun/bob-barbaras-karaoke-night-tickets",
+      "description": "Karaoke · South Philly, South Street",
+      "source": "Do215",
+      "id": "c0174"
+    },
+    {
+      "title": "Joe Matarese \"It’s In The Wooder Home For The Holidays\" (Special Taping)",
+      "venue": "Scottish Rite Auditorium",
+      "date": "2026-12-27",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/joe-matarese-it-s-in-the-wooder-home-for-the-holidays-special-taping-tickets",
+      "description": "Music",
+      "source": "Do215",
+      "id": "c0175"
+    },
+    {
+      "title": "Rift: Phish Tribute",
+      "venue": "118 North",
+      "date": "2026-12-27",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/rift-phish-tribute-tickets",
+      "description": "Food & Drink · Main Line Suburbs, Bryn Mawr",
+      "source": "Do215",
+      "id": "c0176"
+    },
+    {
+      "title": "Sunday Funday",
+      "venue": "Neshaminy Creek Brewing Co",
+      "date": "2026-12-27",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/weekly/sun/sunday-funday-tickets",
+      "description": "Food & Drink · Bucks County Suburbs, Doylestown",
+      "source": "Do215",
+      "id": "c0177"
+    },
+    {
+      "title": "Fantastic Cat",
+      "venue": "Johnny Brenda's",
+      "date": "2026-12-27",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/fantastic-cat-tickets",
+      "description": "Music (Folk & Blues) · North Philly, Fishtown",
+      "source": "Do215",
+      "id": "c0178"
+    },
+    {
+      "title": "Brunch of Both Worlds: A Miley Cyrus Drag Brunch",
+      "venue": "Evil Genius",
+      "date": "2026-12-27",
+      "time": "11:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/brunch-of-both-worlds-a-miley-cyrus-drag-brunch-tickets",
+      "description": "Food & Drink · North Philly, Fishtown",
+      "source": "Do215",
+      "id": "c0179"
+    },
+    {
+      "title": "The Music of Carlos Santana celebrated by Edgardo Cintron & The Inca Band",
+      "venue": "Sellersville Theater",
+      "date": "2026-12-27",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/edgardo-cintron-the-inca-band-a-celebration-of-the-music-of-carlos-santana-tickets",
+      "description": "Theatre & Performing Arts · Bucks County Suburbs, Doylestown",
+      "source": "Do215",
+      "id": "c0180"
+    },
+    {
+      "title": "Voices In Power: A Poetry Open Mic Experience featuring Dr. Cin",
+      "venue": "City Winery",
+      "date": "2026-12-27",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/voices-in-power-a-poetry-open-mic-experience-featuring-dr-cin-tickets",
+      "description": "Music (Classical) · Center City, Chinatown",
+      "source": "Do215",
+      "id": "c0181"
+    },
+    {
+      "title": "Showtime",
+      "venue": "Franky Bradley's",
+      "date": "2026-12-27",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/showtime-tickets",
+      "description": "DJ/Parties · Center City, Midtown Village / Gayborhood",
+      "source": "Do215",
+      "id": "c0182"
+    },
+    {
+      "title": "SOULPLAY: Sanctuary & 2-Year Anniversary",
+      "venue": "The Velvet Whip",
+      "date": "2026-12-27",
+      "time": "9:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/soulplay-sanctuary-2-year-anniversary-tickets",
+      "description": "DJ/Parties (Metal, Rock)",
+      "source": "Do215",
+      "id": "c0183"
+    },
+    {
+      "title": "Brunch of Both Worlds",
+      "venue": "Evil Genius",
+      "date": "2026-12-27",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/brunch-of-both-worlds-tickets",
+      "description": "Drag · North Philly, Fishtown",
+      "source": "Do215",
+      "id": "c0184"
+    },
+    {
+      "title": "Holiday Arts & Crafts",
+      "venue": "Tattooed Moms",
+      "date": "2026-12-27",
+      "time": "12:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/free-holiday-arts-crafts-sunday-december-27th-tickets",
+      "description": "Trivia, Open Mics & Other · South Philly, South Street",
+      "source": "Do215",
+      "id": "c0185"
+    },
+    {
+      "title": "Drag Brunch: Sunday's Most Spectacular Show in Philly",
+      "venue": "Fabrika",
+      "date": "2026-12-27",
+      "time": "1:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/drag-brunch-sunday-s-most-spectacular-show-in-philly-tickets",
+      "description": "Theatre & Performing Arts · North Philly, Fishtown",
+      "source": "Do215",
+      "id": "c0186"
+    },
+    {
+      "title": "Oyelo!",
+      "venue": "Club 624",
+      "date": "2026-12-27",
+      "time": "6:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/oyelo-tickets",
+      "description": "DJ/Parties · South Philly, South Street",
+      "source": "Do215",
+      "id": "c0187"
+    },
+    {
+      "title": "Burlesque Quizzo",
+      "venue": "MilkBoy South Street",
+      "date": "2026-12-27",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/burlesque-quizzo-tickets",
+      "description": "Drag",
+      "source": "Do215",
+      "id": "c0188"
+    },
+    {
+      "title": "PHILADELPHIA RNB AWARDS by RNB AFTER DARK & STUMBLE MUSIC GROUP",
+      "venue": "City Winery",
+      "date": "2026-12-27",
+      "time": "7:30 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/philadelphia-rnb-awards-by-rnb-after-dark-stumble-music-group-tickets",
+      "description": "Music · Center City, Chinatown",
+      "source": "Do215",
+      "id": "c0189"
+    },
+    {
+      "title": "Tommy Mitchell",
+      "venue": "Claude's Comedy Club & Bar",
+      "date": "2026-12-27",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/tommy-mitchell-tickets",
+      "description": "Comedy · South Philly, East Passyunk",
+      "source": "Do215",
+      "id": "c0190"
+    },
+    {
+      "title": "Alex Jean",
+      "venue": "Underground Arts",
+      "date": "2026-12-27",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/alex-jean-tickets",
+      "description": "Music (Hip Hop, R&B / Soul, Pop) · North Philly, Callowhill / Loft District",
+      "source": "Do215",
+      "id": "c0191"
+    },
+    {
+      "title": "Multi-Instrumentalist Robert Mouland",
+      "venue": "Museum of the American Revolution",
+      "date": "2026-12-27",
+      "time": "10:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/multi-instrumentalist-robert-mouland-tickets",
+      "description": "Arts & Family · Center City, Old City",
+      "source": "Do215",
+      "id": "c0192"
+    },
+    {
+      "title": "December 2026: ASL Guide-Led Tour and Discussion",
+      "venue": "Eastern State Penitentiary",
+      "date": "2026-12-27",
+      "time": "11:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/december-2026-asl-guide-led-tour-and-discussion-tickets",
+      "description": "Arts & Family · North Philly, Spring Garden",
+      "source": "Do215",
+      "id": "c0193"
+    },
+    {
+      "title": "EF: YOGA - Wissahickon Warriors",
+      "venue": "Wissahickon Brewing Company",
+      "date": "2026-12-27",
+      "time": "11:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/ef-yoga-wissahickon-warriors-tickets",
+      "description": "Food & Drink · Northwest Philly, Manayunk",
+      "source": "Do215",
+      "id": "c0194"
+    },
+    {
+      "title": "Kwanzaa Celebration",
+      "venue": "Penn Museum",
+      "date": "2026-12-27",
+      "time": "11:00 AM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/kwanzaa-celebration-tickets",
+      "description": "Arts & Culture · West Philly, University City",
+      "source": "Do215",
+      "id": "c0195"
+    },
+    {
+      "title": "Champagne Wishes” New Year’s Paint & Sip",
+      "venue": "Tapster Philly",
+      "date": "2026-12-27",
+      "time": "1:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/champagne-wishes-new-year-s-paint-sip-tickets",
+      "description": "Arts & Culture · Center City, Rittenhouse Square",
+      "source": "Do215",
+      "id": "c0196"
+    },
+    {
+      "title": "Holiday Week | December 27",
+      "venue": "Pennsylvania Academy of the Fine Arts Museum",
+      "date": "2026-12-27",
+      "time": "1:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/holiday-week-december-27-tickets",
+      "description": "Arts & Culture · Center City, Avenue of the Arts",
+      "source": "Do215",
+      "id": "c0197"
+    },
+    {
+      "title": "Excalibur Poetry",
+      "venue": "Tattooed Moms",
+      "date": "2026-12-27",
+      "time": "7:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/excalibur-poetry-tickets",
+      "description": "Trivia, Open Mics & Other · South Philly, South Street",
+      "source": "Do215",
+      "id": "c0198"
+    },
+    {
+      "title": "Legends Only Concert",
+      "venue": "World Stage Live",
+      "date": "2026-12-27",
+      "time": "8:00 PM",
+      "cost": "",
+      "url": "https://do215.com/events/2026/12/27/legends-only-concert-tickets",
+      "description": "Music · West Philly, University City",
+      "source": "Do215",
+      "id": "c0199"
+    },
+    {
+      "title": "⚡️ Digital Notebook Workshop: Solder Version",
+      "venue": "Iffy Books, 404 S. 20th St., Philadelphia, 19146, United States",
+      "date": "2026-12-27",
+      "time": "4:00 PM",
+      "cost": "",
+      "url": "https://www.google.com/calendar/event?eid=XzY0bzMwYzFsNjRvM2diOWg2c3NqZ2NwbzZzcDMwYzFkNjRyamllMWo3NHAzY2MxZzgxa21jcGpwYzlubXVxcmo1cG42YXQwIHVpbTg0bmtxMjI2aW5oaHFhNDR2OThmb2lnamFrOXVzQGk&ctz=America/New_York",
+      "description": "In this workshop you’ll build a digital notebook, a pocket-sized device for taking notes with a USB keyboard. We’re using affordable, widely available components: a Seeed XIAO ESP32-S3 microcontroller, a 1-inch OLED display, and a microSD card reader, arranged on a solderless breadbVisit Storeoard. \nThis workshop includes soldering, suitable for total beginners. Please bring a laptop if you have one! If not, it’s OK. \n➡️ Instructions (updated page coming soon) \nRegister\ncoming soon!",
+      "source": "Iffy Books",
+      "id": "c0203"
+    },
+    {
+      "title": "TV SHOW NIGHT: Dexter: Resurrection - Season 2",
+      "venue": "(online)",
+      "date": "2026-12-27",
+      "time": "9:00 PM",
+      "cost": "",
+      "url": "https://www.meetup.com/philadelphia-horror-meetup-group/events/317682922/",
+      "description": "Philadelphia Area Horror Meetup Group\nCome watch the new Dexter season! We'll join together every Sunday at 9pm to stream!\n\n**DEXTER: RESURRECTION: Season 2**\n\n* **November 1 - Episode 1**\n* **November 8 - Episode 2**\n* **November 15 - Episode 3**\n* **November 22 - Episode 4**\n* **November 29 - Episode 5**\n* **December 6 - Episode 6**\n* **December 13 - Episode 7**\n* **December 20 - Episode 8**\n* **December 27 - Episode 9**\n* **January 3 - Episode 10**",
+      "source": "Meetup: Philadelphia Horror",
+      "id": "c0214"
+    }
+  ]
+}
