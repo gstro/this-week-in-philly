@@ -1,0 +1,611 @@
+{
+  "week": "2026-12-21",
+  "collection_failures": [
+    "wxpn (ParseError: every request failed (1 attempted); first: https://xpn.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-21&end_date=2026-12-27 (fetch failed (HTTP/2: \"headers timeout after 20000\")))"
+  ],
+  "days": [
+    {
+      "date": "2026-12-21",
+      "day_name": "Monday",
+      "top3": [
+        {
+          "id": "c0000",
+          "rank": 1,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "address": "990 Filbert St, Philadelphia, PA 19107",
+          "why": "R&B mainstay Musiq Soulchild opens a four-night City Winery residency tonight — a genuine neo-soul legacy act (\"Just Friends,\" \"Love\") playing an intimate room rather than an arena. Center City, Chinatown, an easy walk from any Market-Frankford or Broad Street Line stop downtown."
+        },
+        {
+          "id": "c0006",
+          "rank": 2,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "address": "96 South Main Street, New Hope, PA 18938",
+          "why": "Murphys Law — the NYC hardcore/street-punk institution Jimmy Gestapo has fronted since 1982 — plays John & Peter's, a tiny room that's booked real touring acts since 1972, with The Outlaw Vinnie Stigma (Agnostic Front's founding guitarist) sitting in as a guest. It's about 35 miles from Center City in New Hope, Bucks County, with no direct transit — this one is a drive, but it's a rare shot at two genuine hardcore-lineage figures sharing a stage in a room that small."
+        },
+        {
+          "id": "c0022",
+          "rank": 3,
+          "category": "🎨 Arts & Workshops",
+          "is_music": false,
+          "sold_out": false,
+          "address": "2027 Fairmount Ave, Philadelphia, PA 19130",
+          "why": "Artist Mark Loughney, who spent a decade incarcerated and has since drawn hundreds of portraits of people inside the carceral system for his project \"Pyrrhic Defeat: A Visual Study of Mass Incarceration,\" invites visitors to sit for a portrait with him at Eastern State Penitentiary — a quiet, personal way into a project about the human cost of prison. In Fairmount, a short ride on the 48 bus or a walk from the Girard Broad Street Line stop."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0227"
+        },
+        {
+          "id": "c0200"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0000",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0006",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0022",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0227",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Weekly psychotronic/cult film night at PhilaMOCA — expect extreme or taboo subject matter by design."
+        },
+        {
+          "id": "c0200",
+          "category": "🤝 Community & Politics",
+          "sold_out": false,
+          "note": "Monthly hangout (first and third Monday) for trans and non-binary people, their significant others, and allies, with snacks and coffee."
+        },
+        {
+          "id": "c0015",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0019",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0020",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0021",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0023",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0025",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0016",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0018",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0204",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0008",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0029",
+          "category": "🎪 Festivals & Major Events",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "day_name": "Tuesday",
+      "top3": [
+        {
+          "id": "c0036",
+          "rank": 1,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "address": "1421 Sansom St, Philadelphia, PA 19102",
+          "why": "Trumpeter Josh Lawrence leads \"Holiday Soul,\" his annual December residency at Chris' Jazz Café, with a rotating cast of Philly's top jazz players and surprise guests joining the second set. It's become one of the city's steadiest holiday-season jazz traditions rather than a one-off — the room is tiny and the sets run late, a genuinely intimate way to spend a Tuesday night in Rittenhouse."
+        },
+        {
+          "id": "c0045",
+          "rank": 2,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "address": "4311 Lancaster Ave, Philadelphia, PA 19104",
+          "why": "A night of fully improvised, unrehearsed music from Will Fredendall and Nate Rappaport (plus a mystery third performer billed only as \"?????\") at The Living Signal, a small space built for exactly this kind of risk-everything performance. Nothing here is rehearsed, so nothing will sound the same way twice. In Powelton Village, a short walk from the 40th Street stop on the Market-Frankford Line."
+        },
+        {
+          "id": "c0051",
+          "rank": 3,
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "address": "1234 Market St, Philadelphia, PA 19107",
+          "why": "SEPTA's Citizens Advisory Committee holds its plenary meeting at the agency's Center City headquarters — one of the few standing chances for riders to raise service, accessibility, and funding concerns directly with the people who help shape SEPTA's policy. Open to the public and genuinely consequential for anyone who depends on the system, which in a car-optional city is most of us."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0035"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0036",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0045",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0051",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0035",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0001",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false,
+          "note": "Second date of Musiq Soulchild's City Winery residency this week (also playing Monday)."
+        },
+        {
+          "id": "c0033",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0038",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0042",
+          "category": "🎪 Festivals & Major Events",
+          "sold_out": false
+        },
+        {
+          "id": "c0044",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0049",
+          "category": "🎪 Festivals & Major Events",
+          "sold_out": false
+        },
+        {
+          "id": "c0052",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0053",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0055",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0207",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Weekly hands-on Rust meetup for Philly developers — bring a laptop and a project; help available with ownership/borrowing and compiler errors."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "day_name": "Wednesday",
+      "top3": [
+        {
+          "id": "c0067",
+          "rank": 1,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "address": "1421 Sansom St, Philadelphia, PA 19102",
+          "why": "Vocalist Laura Orzehoski brings her quintet back to Chris' Jazz Café for a holiday show, part of the club's packed December lineup of seasonal jazz residencies. A warmer, more personal alternative to the big holiday-pop touring shows filling arenas this week, in the same small Rittenhouse room all week's jazz regulars know."
+        },
+        {
+          "id": "c0070",
+          "rank": 2,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "address": "304 South St, Philadelphia, PA 19147",
+          "why": "A three-band indie/alternative bill — The Wrong Band, Cellulose, and Dashcam Footage — at Nikki Lopez, the scrappy DIY room on South Street that's quietly become one of the city's most reliable spots for exactly this kind of unglamorous local bill. Easy to miss entirely if you're not already watching the venue."
+        },
+        {
+          "id": "c0208",
+          "rank": 3,
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "address": "215 S Broad St, Philadelphia, PA 19107",
+          "why": "\"The OG CODE\" — billed as the meetup that started Philly's Code & Coffee scene, back for a one-off collaboration with Blockspace Community — strips away panels and pitches for unstructured time to build, debug, and connect with other coders. No formal curriculum, just laptops and good coffee in a Center City coworking space."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0063"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0067",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0070",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0208",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0063",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0039",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0074",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0069",
+          "category": "🎪 Festivals & Major Events",
+          "sold_out": false
+        },
+        {
+          "id": "c0085",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0211",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "After an exotic pet turns out to be trouble, a boy's Christmas gift unleashes a horde of mischievous creatures on his town — streamed online with the Philadelphia horror meetup group."
+        },
+        {
+          "id": "c0215",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rewatch of the 2024 predecessor ahead of Dune: Part Three's run at PFS this week."
+        },
+        {
+          "id": "c0219",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0221",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0223",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0224",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "day_name": "Thursday",
+      "top3": [],
+      "annotations": [
+        {
+          "id": "c0090",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0100",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "day_name": "Friday",
+      "top3": [],
+      "annotations": [
+        {
+          "id": "c0212",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Philly horror meetup jokingly frames Home Alone as a horror movie for an online Christmas-night watch."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "day_name": "Saturday",
+      "top3": [
+        {
+          "id": "c0228",
+          "rank": 1,
+          "category": "👻 Horror & Occult",
+          "is_music": false,
+          "sold_out": false,
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "time": "7:00 PM",
+          "why": "PhilaMOCA hosts filmmaker Chris LaMartina (WNUF Halloween Special) for a Q&A moderated by horror novelist Adam Cesare (Clown in a Cornfield) — a rare chance to hear two sharp, working voices in contemporary low-budget horror talk shop in person. $12, doors at 7, second screening at 7:30, in the Callowhill/Loft District a few blocks from the Race-Vine Broad Street Line stop."
+        },
+        {
+          "id": "c0131",
+          "rank": 2,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "address": "304 South St, Philadelphia, PA 19147",
+          "why": "A metal and punk bill at Nikki Lopez, the scrappy DIY room on South Street that keeps booking heavier, louder nights without going corporate. Little beyond the \"Doomsday\" billing is confirmed about this specific lineup, so it's worth a closer look before you go — but the venue alone is a good bet for something loud the day after Christmas."
+        },
+        {
+          "id": "c0202",
+          "rank": 3,
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "address": "404 S. 20th St., Philadelphia, PA 19146",
+          "why": "Iffy Books' ongoing soldering series turns to USB 2.0 extension cables this round — a true-beginner project with a $2.99 cable kit and a pay-what-you-can $5–$15 instructor donation (nothing taken for granted). A good entry point into Iffy's whole DIY-electronics ecosystem if you haven't been, and one of the most accessible hands-on events in the city all week."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0142"
+        },
+        {
+          "id": "c0209"
+        },
+        {
+          "id": "c0226"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0228",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0131",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0202",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0142",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0209",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Casual pair-programming meetup for people experimenting with Claude Code, Codex, and other agentic coding workflows — bring a laptop and a project to test ideas on."
+        },
+        {
+          "id": "c0226",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0220",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0222",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0213",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Horror meetup group screening a 35mm print of Werwulf, with an optional group dinner after (RSVP via Discord)."
+        },
+        {
+          "id": "c0218",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Opens a full extended-edition Lord of the Rings trilogy marathon at PFS Film Society Center -- The Two Towers and The Return of the King follow later the same day."
+        },
+        {
+          "id": "c0122",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0130",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0118",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0210",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "DC215's regular work session: get together and work on or discuss this cycle's capture-the-flag challenge."
+        },
+        {
+          "id": "c0155",
+          "category": "🌿 Markets & Outdoors",
+          "sold_out": false
+        },
+        {
+          "id": "c0165",
+          "category": "🤝 Community & Politics",
+          "sold_out": false,
+          "note": "A comedy tour built around landlords and the housing crisis; at Sellersville Theater in Doylestown, about 30 miles from Philadelphia."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "day_name": "Sunday",
+      "top3": [
+        {
+          "id": "c0195",
+          "rank": 1,
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "address": "3260 South St, Philadelphia, PA 19104",
+          "why": "Penn Museum's free annual Kwanzaa Celebration fills the day with music, dance, and community programming marking the holiday's second principle, Kujichagulia (self-determination) — genuinely free and open, 11am to 4pm, not a ticketed museum add-on. University City, easily reached by trolley or the 30s/40s bus routes."
+        },
+        {
+          "id": "c0181",
+          "rank": 2,
+          "category": "📚 Literary",
+          "is_music": false,
+          "sold_out": false,
+          "address": "990 Filbert St, Philadelphia, PA 19107",
+          "why": "Voices In Power is a strictly poetry-only open mic — no music, comedy, or singing allowed — hosted in the Loft at City Winery, with Dr. Cin featured this round. A rare space built specifically for spoken word rather than one slot on a bar's generic open-mic night, which is usually where poetry gets short-changed."
+        },
+        {
+          "id": "c0203",
+          "rank": 3,
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "address": "404 S. 20th St., Philadelphia, PA 19146",
+          "why": "Iffy Books' digital-notebook build returns, this time adding real soldering to the mix — a Seeed XIAO ESP32-S3 microcontroller, a tiny OLED screen, and a microSD reader, assembled into a pocket note-taker. Total beginners welcome, no laptop strictly required, and it's the same pay-what-you-can ethos running through all of Iffy's workshops."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0178"
+        },
+        {
+          "id": "c0198"
+        },
+        {
+          "id": "c0193"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0195",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0181",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0203",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0178",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0198",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0193",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0191",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0199",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0214",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "Weekly online watch-along for Dexter: Resurrection Season 2 -- this is episode 9 of 10."
+        }
+      ]
+    }
+  ]
+}
