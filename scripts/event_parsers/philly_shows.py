@@ -61,7 +61,8 @@ def parse(html: str, week_start: datetime.date, week_end: datetime.date, **_kwar
             continue
 
         title_el = container.select_one("h3, h1")
-        if (text(title_el), str(event_date)) in seen:
+        # Only heroes are checked: two showblocks can be an early and a late show.
+        if "herotext" in (container.get("class") or []) and (text(title_el), str(event_date)) in seen:
             continue
         seen.add((text(title_el), str(event_date)))
         cost_el = container.select_one(".showprice")

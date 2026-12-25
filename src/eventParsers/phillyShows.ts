@@ -46,8 +46,9 @@ export const parse: EventParser = (html, weekStart, weekEnd) => {
     if (date === null || !inWeek(date, weekStart, weekEnd)) return [];
 
     const title = text(card.find("h3, h1"));
+    // Only heroes are checked: two showblocks can be an early and a late show.
     const key = JSON.stringify([title, date]);
-    if (seen.has(key)) return [];
+    if (card.is(".herotext") && seen.has(key)) return [];
     seen.add(key);
     return [
       makeEvent({

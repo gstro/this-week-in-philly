@@ -267,6 +267,13 @@ def test_philly_shows_drops_a_hero_that_repeats_a_showblock() -> None:
     assert events[0]["cost"] == "$20"
 
 
+def test_philly_shows_keeps_an_early_and_a_late_show() -> None:
+    show = '<div class="showblock"><h3>Same Band</h3><p class="showdatevenue">July 21, 2026 {}</p><p class="showdatevenue">Bonks Bar</p></div>'
+    hero = '<div class="herotext"><div class="datevenue"><div>July 21, 2026 6:00 PM</div><div>|</div><div>Bonks Bar</div></div><h1>Same Band</h1></div>'
+    events = philly_shows_parser.parse(show.format("6:00 PM") + show.format("9:30 PM") + hero, WEEK_START, WEEK_END)
+    assert [e["time"] for e in events] == ["6:00 PM", "9:30 PM"]
+
+
 # ---------------------------------------------------------------------------
 # the-rotunda
 # ---------------------------------------------------------------------------

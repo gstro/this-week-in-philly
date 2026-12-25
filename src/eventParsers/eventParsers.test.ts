@@ -222,6 +222,14 @@ describe("philly-shows", () => {
     expect(events).toHaveLength(1);
     expect(events[0]?.cost).toBe("$20");
   });
+  it("keeps an early and a late show", () => {
+    const show = (time: string): string =>
+      `<div class="showblock"><h3>Same Band</h3><p class="showdatevenue">July 21, 2026 ${time}</p><p class="showdatevenue">Bonks Bar</p></div>`;
+    const hero =
+      '<div class="herotext"><div class="datevenue"><div>July 21, 2026 6:00 PM</div><div>|</div><div>Bonks Bar</div></div><h1>Same Band</h1></div>';
+    const events = phillyShows(show("6:00 PM") + show("9:30 PM") + hero, WEEK_START, WEEK_END);
+    expect(events.map((e) => e.time)).toEqual(["6:00 PM", "9:30 PM"]);
+  });
 });
 
 describe("the-rotunda", () => {
