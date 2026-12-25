@@ -25,26 +25,37 @@
   <style>
     /* ── Palette ──
        Every colour in this stylesheet is a token so the dark block below can
-       restate the palette and nothing else. The light values are the report's
-       original ones, unchanged -- with one exception noted at --feature-meta.
+       restate the palette and nothing else.
 
        Dark is not a mechanical inversion. In light the Top 3 card is the
        darkest thing on a pale page; inverting that would sink it into the
        background, so in dark it becomes the most *elevated* surface instead
        (page < card < feature), keeping "raised means important" true in both
-       themes. Every dark pair clears WCAG AA (4.5:1) -- measured, not
-       eyeballed; the light theme does not, and fixing that is its own slice. */
+       themes. Every text pair in both themes clears WCAG AA (4.5:1), and the
+       focus ring 3:1 -- measured, not eyeballed. The paper (#f0ede8) is what
+       binds the light greys: the lightest that clears 4.5:1 on it is ~#726b62,
+       so the three muted tiers below are close together on purpose. Gold on
+       the paper is the one knowing exception (see Week in Numbers). */
     :root {
       --page-bg: #f0ede8;
       --page-fg: #1c1c1c;
       --rule: #d8d4ce;
       --rule-soft: #eee;
-      --muted: #999;
-      --muted-strong: #888;
-      --muted-faint: #bbb;
+      /* Warm greys on the paper's own hue, as the dark block does. Were
+         #999 / #888 / #bbb: 2.4, 3.0 and 1.6:1 on the paper. */
+      --muted: #696259;
+      --muted-strong: #5c564e;
+      --muted-faint: #716a61;
       --gold: #c9a84c;
+      /* Not --gold: gold is 1.96:1 on the paper, under the 3:1 a focus
+         indicator needs. This one clears 3:1 on the paper (4.2), the Top 3
+         card (3.5) and the header (3.9), the three surfaces a link sits on. */
+      --focus-ring: #8a6d1f;
       --header-bg: #111;
       --header-fg: #fff;
+      /* The subtitle sits on --header-bg, which stays near-black in both
+         themes, so it can't share --muted-strong, which sits on the paper. */
+      --header-muted: #888;
       --card-bg: #fff;
       --card-fg: #1c1c1c;
       --card-venue: #444;
@@ -53,17 +64,17 @@
       --feature-fg: #fff;
       --feature-why: #999;
       --feature-venue: #bbb;
-      /* Was #666, the one light value this change moves: 2.97:1 on the Top 3
-         card, the only outright unreadable pair in the light theme. #848484
-         clears AA at 4.56:1 and stays dimmer than --feature-why, so the
-         card's hierarchy is unchanged. */
+      /* Was #666: 2.97:1 on the Top 3 card. #848484 clears AA at 4.56:1 and
+         stays dimmer than --feature-why, so the card's hierarchy is unchanged. */
       --feature-meta: #848484;
       --free: #2d7a3a;
       --sold-out: #c0392b;
       /* The card red, lightened for the dark Top 3 card where #c0392b muddies. */
       --sold-out-feature: #e06a5c;
       --table-fg: #555;
-      --source-silent: #c3bfb8;
+      /* Was #c3bfb8 (1.6:1). Now level with --muted-faint: a silent source
+         still reads as one by having no count beside it. */
+      --source-silent: #716a61;
       /* The de-emphasis neutral for chart fills: everything that isn't a
          Top 3 pick. Re-stepped from a paler grey, which sat 14.0 ΔE from
          --gold -- under the 15 normal-vision floor, i.e. hard to tell apart
@@ -81,8 +92,13 @@
         --muted-strong: #b5afa6;
         --muted-faint: #918a80;
         --gold: #d7b75f;
+        --focus-ring: #d7b75f;
         --header-bg: #100f0d;
         --header-fg: #f3efe8;
+        /* #b5afa6 is what dark has always rendered: the old dark-only
+           .subtitle { color: #9b948b } rule never applied, because the
+           unconditional .subtitle rule further down beat it on source order. */
+        --header-muted: #b5afa6;
         --card-bg: #26231f;
         --card-fg: #ece8e1;
         --card-venue: #cfc8bd;
@@ -99,9 +115,6 @@
         --source-silent: #8a8279;
         --stat-bar: #8a8279;
       }
-      /* The subtitle sits on --header-bg, which stays near-black in both
-         themes, so it needs its own value rather than --muted-strong. */
-      .subtitle { color: #9b948b; }
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -119,7 +132,7 @@
        leave a ring behind it. */
     .skip-link { position: absolute; left: -9999px; top: 0; background: var(--header-bg); color: var(--header-fg); padding: 0.6rem 1rem; font-size: 0.8rem; z-index: 1; }
     .skip-link:focus { left: 0; }
-    a:focus-visible, .skip-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 2px; }
+    a:focus-visible, .skip-link:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; border-radius: 2px; }
 
     /* ── Heading resets ──
        The day/category/section labels became real h2/h3 elements for the
@@ -136,7 +149,7 @@
     .eyebrow { font-size: 0.62rem; text-transform: uppercase; color: var(--gold); letter-spacing: 0.12em; margin-bottom: 0.45rem; }
     h1 { color: var(--header-fg); font-size: 1.9rem; font-weight: 700; margin-bottom: 0.35rem; }
     h1 span { color: var(--gold); }
-    .subtitle { color: var(--muted-strong); font-size: 0.82rem; }
+    .subtitle { color: var(--header-muted); font-size: 0.82rem; }
     .header-playlist { margin-top: 0.6rem; font-size: 0.75rem; }
     .header-playlist a { color: var(--gold); text-decoration: none; }
     .header-playlist a:hover { text-decoration: underline; }
