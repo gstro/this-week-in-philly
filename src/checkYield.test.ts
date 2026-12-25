@@ -382,7 +382,7 @@ describe("history-relative drop warning (warn-only)", () => {
   it("warns on a small source low four weeks running", () => {
     // philly-ask-a-punk from 2026-11-23: ~6 a week, then 1, 1, 2, 1.
     expect(dropWarnings({ punk: [5, 8, 6, 10, 7, 2, 6, 5, 1, 1, 2, 1] })).toEqual({
-      punk: "wrote 1, 1, 2, 1 events over the last 4 weeks; its usual is 6 a week (median of 8 earlier weeks)",
+      punk: "wrote 1, 1, 2, 1 events in its last 4 ok weeks; its usual was 6 a week (from 8 earlier weeks)",
     });
   });
 
@@ -398,7 +398,7 @@ describe("history-relative drop warning (warn-only)", () => {
   });
 
   it("matches Python's median (mean of the middle two) in the message", () => {
-    expect(dropWarnings({ src: [5, 6, 5, 6, 5, 6, 5, 6, 0, 0, 0, 0] }).src).toContain("its usual is 5.5 a week");
+    expect(dropWarnings({ src: [5, 6, 5, 6, 5, 6, 5, 6, 0, 0, 0, 0] }).src).toContain("its usual was 5.5 a week");
   });
 
   it("skips a source whose usual is zero (philly-shows, a known limitation)", () => {
@@ -410,8 +410,20 @@ describe("history-relative drop warning (warn-only)", () => {
     expect(Object.keys(dropWarnings({ src: ["x", "x", "x", "x", 6, 6, 6, 6, 0, 0, 0, 0] }))).toEqual(["src"]);
   });
 
-  it("needs every run week ok, and ignores a failed current week", () => {
-    expect(dropWarnings({ src: [6, 6, 6, 6, 6, 6, 6, 6, 0, "x", 0, 0] })).toEqual({});
+  it("isn't hidden by a failed week in the run", () => {
+    const usual = Array<number>(8).fill(6);
+    expect(Object.keys(dropWarnings({ src: [...usual, 0, 0, "x", 0, 0] }))).toEqual(["src"]);
+    // A failed week isn't a zero: only two low ok weeks so far.
+    expect(dropWarnings({ src: [...usual, 0, "x", 0] })).toEqual({});
+  });
+
+  it("keeps warning while the source stays dead", () => {
+    // 20 weeks on, the zeros outnumber the good weeks but still aren't its usual.
+    const warnings = dropWarnings({ src: [...Array<number>(8).fill(6), ...Array<number>(20).fill(0)] });
+    expect(warnings.src).toMatch(/its usual was 6 a week \(from 23 earlier weeks\)$/);
+  });
+
+  it("ignores a failed current week", () => {
     expect(dropWarnings({ src: [6, 6, 6, 6, 6, 6, 6, 6, 0, 0, 0, "x"] })).toEqual({});
   });
 

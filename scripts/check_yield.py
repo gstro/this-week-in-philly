@@ -258,13 +258,14 @@ def check_non_destructive(
 # (2026-12-25) so cinespeak and philly-ask-a-punk's real drops warn while
 # Thanksgiving, Christmas and PFS's October dip stay quiet; see the PR that
 # added it for the table.
-LOOKBACK_WEEKS = 8  # "usual" = median of the source's ok weeks in this window...
-RUN_WEEKS = 4  # ...which ends just before the last RUN_WEEKS weeks (this one included)
-MIN_HISTORY_WEEKS = 4  # fewer ok weeks than this in the window: no opinion
+LOOKBACK_WEEKS = 26  # how far back "usual" may come from...
+USUAL_WEEKS = 8  # ...it is the highest median of this many ok weeks in a row there...
+RUN_WEEKS = 4  # ...not counting the latest RUN_WEEKS ok weeks (this one included)
+MIN_HISTORY_WEEKS = 4  # fewer ok weeks than this before the run: no opinion
 MIN_USUAL = 1  # a source whose usual is ~0 has nothing to fall from
 BIG_USUAL = 20  # sources this big are steady enough to judge on one week...
 BIG_DIVISOR = 3  # ...and warn at a third of usual or less (Do215 Christmas week was 0.44)
-RUN_DIVISOR = 4  # smaller sources warn when RUN_WEEKS weeks average a quarter of usual or less
+RUN_DIVISOR = 4  # smaller sources warn when RUN_WEEKS ok weeks average a quarter of usual or less
 WEEK_DIR_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
 
 
@@ -280,53 +281,46 @@ def _num(value: float) -> str:
     return str(int(value)) if float(value).is_integer() else str(value)
 
 
+def _usual(counts: list[int]) -> float:
+    """The highest median of USUAL_WEEKS counts in a row. The highest, not the
+    latest: a source that has died would otherwise turn its own zeros into its
+    usual within weeks, and the warning would stop."""
+    windows = max(1, len(counts) - USUAL_WEEKS + 1)
+    return max(statistics.median(counts[i : i + USUAL_WEEKS]) for i in range(windows))
+
+
 def check_history_drop(manifest: dict, history: list[dict]) -> list[Issue]:
     """Warn-only: ok sources far below their own recent history.
 
     `history` is the manifests of the weeks before this one, oldest first
-    (only the last LOOKBACK_WEEKS + RUN_WEEKS - 1 are used). Weeks where a
-    source failed or is missing don't count toward its usual. A small
-    source has to stay low for RUN_WEEKS weeks running, because one holiday
-    week legitimately empties small calendars (Thanksgiving: luma 1, r5 0;
-    Christmas: the-rotunda 0). The usual is taken from before that run, so
-    the run itself doesn't drag the usual down.
+    (only the last LOOKBACK_WEEKS are used). Weeks where a source failed or
+    is missing are left out throughout, so an odd failure can't hide a source
+    that is otherwise empty. A small source has to stay low for RUN_WEEKS ok
+    weeks, because one holiday week legitimately empties small calendars
+    (Thanksgiving: luma 1, r5 0; Christmas: the-rotunda 0).
     """
     warnings: list[Issue] = []
-    previous = history[-(RUN_WEEKS - 1) :]
-    baseline_weeks = history[: -(RUN_WEEKS - 1)][-LOOKBACK_WEEKS:]
     for source, result in manifest.get("sources", {}).items():
         if result.get("status") != "ok":
             continue
         events = result.get("events") or 0
-        counts = [c for m in baseline_weeks if (c := _ok_events(m, source)) is not None]
-        if len(counts) < MIN_HISTORY_WEEKS:
+        counts = [c for m in history[-LOOKBACK_WEEKS:] if (c := _ok_events(m, source)) is not None]
+        run = [*counts[-(RUN_WEEKS - 1) :], events]
+        before = counts[: -(RUN_WEEKS - 1)]
+        if len(before) < MIN_HISTORY_WEEKS:
             continue
-        usual = statistics.median(counts)
+        usual = _usual(before)
         if usual < MIN_USUAL:
             continue
         if usual >= BIG_USUAL and events * BIG_DIVISOR <= usual:
-            warnings.append(
-                Issue(
-                    "history_drop",
-                    source,
-                    f"wrote {events} events; its usual is {_num(usual)} a week "
-                    f"(median of {len(counts)} earlier weeks)",
-                )
-            )
+            wrote = f"wrote {events} events"
+        elif sum(run) * RUN_DIVISOR <= usual * RUN_WEEKS:
+            wrote = f"wrote {', '.join(map(str, run))} events in its last {RUN_WEEKS} ok weeks"
+        else:
             continue
-        run = [_ok_events(m, source) for m in previous] + [events]
-        if len(run) < RUN_WEEKS or None in run:
-            continue
-        counts_run = [c for c in run if c is not None]
-        if sum(counts_run) * RUN_DIVISOR <= usual * RUN_WEEKS:
-            warnings.append(
-                Issue(
-                    "history_drop",
-                    source,
-                    f"wrote {', '.join(map(str, counts_run))} events over the last {RUN_WEEKS} weeks; "
-                    f"its usual is {_num(usual)} a week (median of {len(counts)} earlier weeks)",
-                )
-            )
+        warnings.append(
+            Issue("history_drop", source, f"{wrote}; its usual was {_num(usual)} a week (from {len(before)} earlier weeks)")
+        )
     return warnings
 
 
@@ -339,7 +333,7 @@ def load_history(week_dir: Path) -> list[dict]:
         if WEEK_DIR_RE.fullmatch(p.name) and p.name < week_dir.name and (p / "_manifest.json").is_file()
     )
     history = []
-    for path in weeks[-(LOOKBACK_WEEKS + RUN_WEEKS - 1) :]:
+    for path in weeks[-LOOKBACK_WEEKS:]:
         with open(path / "_manifest.json") as f:
             history.append(json.load(f))
     return history

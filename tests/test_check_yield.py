@@ -274,7 +274,7 @@ def _drop_warnings(**series: list[int | str]) -> dict[str, str]:
 def test_history_drop_warns_on_small_source_low_four_weeks_running() -> None:
     # philly-ask-a-punk from 2026-11-23: ~6 a week, then 1, 1, 2, 1.
     warnings = _drop_warnings(punk=[5, 8, 6, 10, 7, 2, 6, 5, 1, 1, 2, 1])
-    assert warnings == {"punk": "wrote 1, 1, 2, 1 events over the last 4 weeks; its usual is 6 a week (median of 8 earlier weeks)"}
+    assert warnings == {"punk": "wrote 1, 1, 2, 1 events in its last 4 ok weeks; its usual was 6 a week (from 8 earlier weeks)"}
 
 
 def test_history_drop_ignores_one_holiday_week_for_small_source() -> None:
@@ -299,8 +299,16 @@ def test_history_drop_needs_enough_ok_history_and_leaves_out_failed_weeks() -> N
     assert _drop_warnings(src=["x", "x", "x", "x", 6, 6, 6, 6, 0, 0, 0, 0]).keys() == {"src"}
 
 
-def test_history_drop_needs_every_run_week_ok() -> None:
-    assert _drop_warnings(src=[6, 6, 6, 6, 6, 6, 6, 6, 0, "x", 0, 0]) == {}
+def test_history_drop_is_not_hidden_by_a_failed_week_in_the_run() -> None:
+    usual = [6] * 8
+    assert _drop_warnings(src=[*usual, 0, 0, "x", 0, 0]).keys() == {"src"}
+    # A failed week isn't a zero: only two low ok weeks so far.
+    assert _drop_warnings(src=[*usual, 0, "x", 0]) == {}
+
+
+def test_history_drop_keeps_warning_while_the_source_stays_dead() -> None:
+    # 20 weeks on, the zeros outnumber the good weeks but still aren't its usual.
+    assert _drop_warnings(src=[6] * 8 + [0] * 20)["src"].endswith("its usual was 6 a week (from 23 earlier weeks)")
 
 
 def test_history_drop_ignores_failed_current_week() -> None:

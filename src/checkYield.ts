@@ -296,7 +296,8 @@ export function checkNonDestructive(
 }
 
 // History-relative drop warning; see check_yield.py for why each value is what it is.
-export const LOOKBACK_WEEKS = 8;
+export const LOOKBACK_WEEKS = 26;
+export const USUAL_WEEKS = 8;
 export const RUN_WEEKS = 4;
 const MIN_HISTORY_WEEKS = 4;
 const MIN_USUAL = 1;
@@ -318,40 +319,48 @@ function median(values: number[]): number {
 }
 
 /**
+ * The highest median of USUAL_WEEKS counts in a row. The highest, not the
+ * latest: a source that has died would otherwise turn its own zeros into its
+ * usual within weeks, and the warning would stop.
+ */
+function usualOf(counts: number[]): number {
+  const windows = Math.max(1, counts.length - USUAL_WEEKS + 1);
+  return Math.max(...Array.from({ length: windows }, (_, i) => median(counts.slice(i, i + USUAL_WEEKS))));
+}
+
+/**
  * Warn-only: ok sources far below their own recent history. `history` is the
  * manifests of the weeks before this one, oldest first. Same rule as
  * check_yield.py's check_history_drop: a big source (usual >= 20) warns at a
- * third of usual in one week; a smaller one when RUN_WEEKS weeks running
- * average a quarter of usual, the usual taken from the LOOKBACK_WEEKS before
- * that run.
+ * third of usual in one week; a smaller one when its last RUN_WEEKS ok weeks
+ * average a quarter of usual, the usual taken from before that run. Failed
+ * weeks are left out throughout, so an odd failure can't hide a source that
+ * is otherwise empty.
  */
 export function checkHistoryDrop(manifest: Manifest, history: Manifest[]): Issue[] {
   const warnings: Issue[] = [];
-  const split = Math.max(0, history.length - (RUN_WEEKS - 1));
-  const previous = history.slice(split);
-  const baselineWeeks = history.slice(0, split).slice(-LOOKBACK_WEEKS);
   for (const [source, result] of Object.entries(manifest.sources ?? {})) {
     if (result.status !== "ok") continue;
     const events = result.events ?? 0;
-    const counts = baselineWeeks.map((m) => okEvents(m, source)).filter((c) => c !== null);
-    if (counts.length < MIN_HISTORY_WEEKS) continue;
-    const usual = median(counts);
+    const counts = history
+      .slice(-LOOKBACK_WEEKS)
+      .map((m) => okEvents(m, source))
+      .filter((c) => c !== null);
+    const run = [...counts.slice(-(RUN_WEEKS - 1)), events];
+    const before = counts.slice(0, -(RUN_WEEKS - 1));
+    if (before.length < MIN_HISTORY_WEEKS) continue;
+    const usual = usualOf(before);
     if (usual < MIN_USUAL) continue;
-    const basis = `its usual is ${String(usual)} a week (median of ${String(counts.length)} earlier weeks)`;
-    if (usual >= BIG_USUAL && events * BIG_DIVISOR <= usual) {
-      warnings.push({ check: "history_drop", source, message: `wrote ${String(events)} events; ${basis}` });
-      continue;
-    }
-    const run = [...previous.map((m) => okEvents(m, source)), events];
-    if (run.length < RUN_WEEKS || run.includes(null)) continue;
-    const runCounts = run as number[];
-    if (runCounts.reduce((a, b) => a + b, 0) * RUN_DIVISOR <= usual * RUN_WEEKS) {
-      warnings.push({
-        check: "history_drop",
-        source,
-        message: `wrote ${runCounts.join(", ")} events over the last ${String(RUN_WEEKS)} weeks; ${basis}`,
-      });
-    }
+    let wrote: string;
+    if (usual >= BIG_USUAL && events * BIG_DIVISOR <= usual) wrote = `wrote ${String(events)} events`;
+    else if (run.reduce((a, b) => a + b, 0) * RUN_DIVISOR <= usual * RUN_WEEKS) {
+      wrote = `wrote ${run.join(", ")} events in its last ${String(RUN_WEEKS)} ok weeks`;
+    } else continue;
+    warnings.push({
+      check: "history_drop",
+      source,
+      message: `${wrote}; its usual was ${String(usual)} a week (from ${String(before.length)} earlier weeks)`,
+    });
   }
   return warnings;
 }
@@ -364,7 +373,7 @@ export function loadHistory(weekDir: string): Manifest[] {
   return readdirSync(parent)
     .filter((w) => WEEK_DIR_RE.test(w) && w < name && existsSync(join(parent, w, "_manifest.json")))
     .sort()
-    .slice(-(LOOKBACK_WEEKS + RUN_WEEKS - 1))
+    .slice(-LOOKBACK_WEEKS)
     .map((w) => loadJson(join(parent, w, "_manifest.json")) as Manifest);
 }
 
