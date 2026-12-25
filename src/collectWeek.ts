@@ -26,12 +26,6 @@
  *   only printed a warning, and its parsers failed the whole source instead.
  * - `--week-start` must be a real date and a Monday (the week-window
  *   convention); the Python accepted any date, or crashed on a bad one.
- * - Pages are parsed whole (up to a 5 MB runaway guard). The Python capped
- *   each fetch at 200,000 characters. cinéSPEAK's page grew past that
- *   between 2026-10-07 (~200,000 characters, all events inside the cap) and
- *   2026-10-09 (~368,000, first event ~270,000 in), so under the cap it now
- *   fails as "markup may have changed". The cap also hides r5's and
- *   phillygoth's later listings.
  * - A failure reason carries the underlying cause (undici reports a DNS or
  *   TLS failure as a bare "fetch failed"), and error class names are the TS
  *   ones (`HttpError`, not requests' `HTTPError`).

@@ -14,6 +14,7 @@
 
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { gunzipSync } from "node:zlib";
 import { type MockInstance, afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { writeJsonAsciiEscaped } from "../lib/json.js";
 import { type Event, ParseError, resolveYear } from "./base.js";
@@ -199,6 +200,28 @@ describe("philly-shows", () => {
     // div.showblock -- the site confirming its list is empty, not unknown markup.
     expect(phillyShows(read("philly-shows-empty-collection.html"), WEEK_START, WEEK_END)).toEqual([]);
   });
+  it("reads the hero slider (real page, published 2026-09-07 and unchanged on 2026-12-25)", () => {
+    // Its October 10 show was only in the hero, so the 2026-10-05 week collected 0.
+    const html = gunzipSync(readFileSync(join(FIXTURES, "real", "philly-shows.html.gz"))).toString("utf8");
+    const events = phillyShows(html, "2026-10-05", "2026-10-11");
+    expect(events.map((e) => [e.date, e.time, e.title])).toEqual([
+      ["2026-10-10", "1:00 PM", "Missing Link, King Nine, Criminal Instinct, Morning Again and more!"],
+    ]);
+    expect(events[0]?.venue).toMatch(/^Warehouse on Watts - The Loft/);
+    expect(events[0]?.url).toMatch(/^https:\/\/www\.tixr\.com\//);
+    expect(phillyShows(html, "2026-12-28", "2027-01-03")).toEqual([]);
+  });
+  it("reads the hero when the main list is empty", () => {
+    const events = phillyShows(read("philly-shows-empty-collection.html"), "2026-10-12", "2026-10-18");
+    expect(events.map((e) => [e.date, e.title])).toEqual([["2026-10-15", "Bayway at Upper Darby American Legion Post 214"]]);
+  });
+  it("drops a hero that repeats a showblock", () => {
+    const hero =
+      '<div class="herotext"><div class="datevenue"><div>July 21, 2026 7:00 PM</div><div>|</div><div>Bonks Bar</div></div><h1>Liberty &amp; Justice, XL Bully, The Uprise</h1></div>';
+    const events = phillyShows(hero + read("philly-shows.html"), WEEK_START, WEEK_END);
+    expect(events).toHaveLength(1);
+    expect(events[0]?.cost).toBe("$20");
+  });
 });
 
 describe("the-rotunda", () => {
@@ -217,6 +240,18 @@ describe("the-rotunda", () => {
 });
 
 describe("philly-ask-a-punk", () => {
+  it("live capture 2026-12-25: three events in New Year's week, none the week before", () => {
+    const raw = read("philly-ask-a-punk-2026-12-25.json");
+    const events = askAPunk(raw, "2026-12-28", "2027-01-03");
+    expect(events.map((e) => [e.date, e.time])).toEqual([
+      ["2026-12-31", "6:00 PM"],
+      ["2026-12-31", "7:00 PM"],
+      ["2027-01-02", "6:30 PM"],
+    ]);
+    expect(events[0]?.title).toBe("MUTATED MESS - 3 Days of Punk, Peace & Parties");
+    expect(askAPunk(raw, "2026-12-21", "2026-12-27")).toEqual([]);
+    expect(askAPunk(raw, "2026-12-21", "2027-12-31")).toHaveLength(6);
+  });
   it("filters and handles multidate", () => {
     const events = askAPunk(read("philly-ask-a-punk.json"), WEEK_START, WEEK_END);
     expect(titles(events)).toEqual(new Set(["BLEEDER (BMG), LOVERGIRL (MPLS), MYSTERY DUNGEONS, B00B", "Multi-day Festival"]));
@@ -375,6 +410,14 @@ describe("wxpn", () => {
 });
 
 describe("cinespeak", () => {
+  it("live capture 2026-12-25: seven screenings from 2027-01-12, none in New Year's week", () => {
+    const html = read("cinespeak-2026-12-25.html");
+    expect(cinespeak(html, "2026-12-28", "2027-01-03")).toEqual([]);
+    const events = cinespeak(html, "2026-12-21", "2027-12-31");
+    expect(events).toHaveLength(7);
+    expect([events[0]?.date, events[0]?.time, events[0]?.title]).toEqual(["2027-01-12", "7:00 PM", "A City in the Forest *Philadelphia Premiere*"]);
+    expect(events[0]?.venue).not.toBe("");
+  });
   const fixture = (start = "2026-08-03", end = "2026-08-09"): Event[] => cinespeak(read("cinespeak.html"), start, end);
 
   it("filters to the target week", () => {

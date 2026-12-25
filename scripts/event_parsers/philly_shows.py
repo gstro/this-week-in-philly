@@ -1,4 +1,13 @@
-"""philly-shows.com -- Webflow CMS list."""
+"""philly-shows.com -- Webflow CMS list.
+
+Shows come from two Webflow lists: the main `div.showblock` list and the
+featured-show hero slider (`div.herotext`, date and venue in `.datevenue`'s
+child divs). The hero is not always repeated in the main list: the page
+published 2026-09-07 featured "Missing Link, King Nine..." (October 10) only
+there, so the 2026-10-05 week collected 0. A hero that repeats a showblock
+(same title and date) is dropped in favour of the showblock, which has the
+price.
+"""
 
 from __future__ import annotations
 
@@ -13,28 +22,27 @@ from .base import Event, ParseError, attr, parse_month, text, write_event
 
 def parse(html: str, week_start: datetime.date, week_end: datetime.date, **_kwargs: Any) -> list[Event]:  # noqa: ANN401
     soup = BeautifulSoup(html, "html.parser")
-    containers = soup.select("div.showblock")
-    if not containers:
-        # As of 2026-08-30 the site's Webflow CMS collection renders zero
-        # items with its own confirmed-empty marker (`<div class="w-dyn-empty">
-        # <div>No items found.</div></div>`) rather than any `div.showblock`
-        # -- a real change from the markup this parser was written against
-        # (div.showblock/p.showdatevenue are absent from the page entirely
-        # now, not just empty). Treated as a genuine zero, matching this
-        # source's documented min_expected of 0, rather than raised as a
-        # structural break -- the site is telling us its own list is empty,
-        # which is different from "we don't recognize this page at all."
-        # NOTE: no populated example of the new markup has been observed
-        # since this change. If items ever appear again, confirm the new
-        # item-template selector before trusting this parser's output --
-        # it currently only knows how to recognize "empty."
-        if soup.select_one("div.w-dyn-empty"):
-            return []
+    showblocks = soup.select("div.showblock")
+    # As of 2026-08-30 the site's Webflow CMS collection renders zero
+    # items with its own confirmed-empty marker (`<div class="w-dyn-empty">
+    # <div>No items found.</div></div>`) rather than any `div.showblock`
+    # -- a real change from the markup this parser was written against
+    # (div.showblock/p.showdatevenue are absent from the page entirely
+    # now, not just empty). Treated as a genuine zero, matching this
+    # source's documented min_expected of 0, rather than raised as a
+    # structural break -- the site is telling us its own list is empty,
+    # which is different from "we don't recognize this page at all."
+    # Populated showblocks came back with the 2026-09-07 publish. The
+    # hero slider is still read when the main list is empty.
+    if not showblocks and not soup.select_one("div.w-dyn-empty"):
         raise ParseError("no showblock elements found -- markup may have changed")
 
     events: list[Event] = []
-    for container in containers:
-        fields = container.select("p.showdatevenue")
+    seen: set[tuple[str, str]] = set()
+    for container in showblocks + soup.select("div.herotext"):
+        fields = container.select("p.showdatevenue") or [
+            div for div in container.select(".datevenue > div") if div.get_text(strip=True) != "|"
+        ]
         if len(fields) < 2:
             continue
         date_time_text = fields[0].get_text(strip=True)
@@ -52,7 +60,10 @@ def parse(html: str, week_start: datetime.date, week_end: datetime.date, **_kwar
         if not (week_start <= event_date <= week_end):
             continue
 
-        title_el = container.select_one("h3")
+        title_el = container.select_one("h3, h1")
+        if (text(title_el), str(event_date)) in seen:
+            continue
+        seen.add((text(title_el), str(event_date)))
         cost_el = container.select_one(".showprice")
         link_el = container.select_one("a.btn")
         time_match = re.search(r"\d{1,2}:\d{2}\s*[AP]M", date_time_text)
