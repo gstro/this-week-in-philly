@@ -185,6 +185,43 @@ def test_clear_target_week_returns_zero_when_nothing_to_clear() -> None:
     assert cc.clear_target_week(service, "cal-id", date(2026, 6, 22)) == 0  # type: ignore[arg-type]
 
 
+class _PagingEventsResource:
+    """Pages like events.list (page token = offset into the *current* list),
+    so a delete shifts what later pages return, as the real API does."""
+
+    def __init__(self, ids: list[str], page_size: int) -> None:
+        self.remaining = list(ids)
+        self._page_size = page_size
+        self._result: dict = {}
+
+    def list(self, calendarId: str, timeMin: str, timeMax: str, singleEvents: bool, pageToken: str | None = None) -> "_PagingEventsResource":
+        del calendarId, timeMin, timeMax, singleEvents
+        offset = int(pageToken or 0)
+        end = offset + self._page_size
+        self._result = {"items": [{"id": i} for i in self.remaining[offset:end]]}
+        if end < len(self.remaining):
+            self._result["nextPageToken"] = str(end)
+        return self
+
+    def delete(self, calendarId: str, eventId: str) -> "_PagingEventsResource":
+        del calendarId
+        self.remaining.remove(eventId)
+        self._result = {}
+        return self
+
+    def execute(self) -> dict:
+        return self._result
+
+
+def test_clear_target_week_deletes_every_event_across_pages() -> None:
+    """Deleting while paging skips events: page 1 deletes a, b; page 2
+    (offset 2) then starts at e, leaving c and d behind."""
+    events = _PagingEventsResource(["a", "b", "c", "d", "e"], page_size=2)
+    service = type("_Service", (), {"events": lambda self: events})()
+    assert cc.clear_target_week(service, "cal-id", date(2026, 6, 22)) == 5
+    assert events.remaining == []
+
+
 # --- past-week guard ---
 #
 # Regression tests for the 2026-08-23 incident: merging PR #26 pushed a

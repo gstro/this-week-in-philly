@@ -121,7 +121,7 @@ affect the published report today. Each fix is listed in the TS parser's
 
 ### `calendar_create` — ported (Tier C)
 
-- **Clearing could skip events (production).** `clear_target_week` deletes each page's events while still following `nextPageToken`; deleting shifts what the next page returns, so a week with more than one page of events can leave some behind. A normal week is 21 events (one page), so it hasn't bitten. The TS lists every id across all pages first, then deletes. **Python fix:** the same.
+- **Clearing could skip events — fixed in Python 2026-12-25.** `clear_target_week` deleted each page's events while still following `nextPageToken`; deleting shifts what the next page returns, so a week with more than one page of events could leave some behind. A normal week is 21 events (one page), so it never bit. The TS never reproduced this: it lists every id across all pages first, then deletes, and the Python now does the same (test: a fake whose pages shift on delete).
 - **Clearing deleted last week's late events (production, inherited).** `events.list` returns every event overlapping the window, so a Sunday-night event running past midnight into Monday is deleted by the on-schedule run, taking its attendance signal with it. The TS skips events that started before the week. **Python fix:** the same.
 - A delete answered 404/410 (already gone, or a retried delete whose first attempt landed) counts as deleted; the Python crashed mid-clear.
 - **Retries:** googleapis retries list and delete on 5xx/429 (gaxios defaults, verified in `retry.js`) and never retries `events.insert` (POST), so a timeout can't create a duplicate entry. googleapiclient retried nothing.
