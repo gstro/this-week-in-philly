@@ -30,7 +30,9 @@
  * Retry-After is honoured up to 30s; past that the request fails at once with
  * {@link RateLimitedError}. Each attempt is bounded by the 20s connect and
  * 20s headers timeouts below, so one URL costs at most 3 x 40s + 2 x 30s.
- * The body is read after `get` returns and is not retried.
+ * The body is read after `get` returns and is not retried. Unlike urllib3,
+ * anything `request` throws is retried, a malformed URL included; every
+ * source URL is a constant.
  */
 
 import { setTimeout as sleep } from "node:timers/promises";
@@ -87,9 +89,9 @@ export class HttpError extends Error {
 
 /**
  * A server asked for a longer wait than a run will spend. The caller decides
- * what that costs: spotifyLookup stops the whole lookup; in Collection it is
- * one more failed request, so a one-fetch source fails and a multi-fetch one
- * is partial -- as a plain 429 was before retries.
+ * what that costs: spotifyLookup stops the whole lookup; a Collection source
+ * gives up -- a one-fetch source fails, and a multi-fetch collector stops
+ * asking that host and keeps what it has (partial, or failed if nothing).
  */
 export class RateLimitedError extends Error {
   override name = "RateLimitedError";

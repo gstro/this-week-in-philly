@@ -49,7 +49,7 @@ from event_parsers import (
     wxpn,
 )
 from fetch_page_text import fetch_text
-from proxy_session import build_session
+from proxy_session import RateLimitedError, build_session
 
 _USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -94,6 +94,8 @@ def _fetch_do215_day(session, day: datetime.date) -> tuple[list[dict], list[str]
             response = session.get(url, headers={"User-Agent": _USER_AGENT}, timeout=20)
             response.raise_for_status()
             payload = response.json()
+        except RateLimitedError:
+            raise  # collect_do215 stops asking do215 altogether
         except Exception as exc:  # noqa: BLE001 -- any failure here just means "skip this page", not crash the run
             failed.append(f"{url} ({exc})")
             page += 1
@@ -110,7 +112,14 @@ def collect_do215(week_start: datetime.date, week_end: datetime.date) -> FetchRe
     all_failed: list[str] = []
     day = week_start
     while day <= week_end:
-        day_events, day_failed = _fetch_do215_day(session, day)
+        try:
+            day_events, day_failed = _fetch_do215_day(session, day)
+        except RateLimitedError as exc:
+            # The host asked for a longer wait than a run spends: stop asking,
+            # keep the days we have. (Unlike collectSource.ts, this day's
+            # earlier pages are dropped.)
+            all_failed.append(f"do215 {day} ({exc})")
+            break
         all_events.extend(day_events)
         all_failed.extend(day_failed)
         day += datetime.timedelta(days=1)
@@ -136,6 +145,8 @@ def collect_wxpn(week_start: datetime.date, week_end: datetime.date) -> FetchRes
                 raise TypeError("expected a JSON object with an 'events' array")
         except Exception as exc:  # noqa: BLE001 -- any failure here just means "skip this page", not crash the run
             failed.append(f"{url} ({exc})")
+            if isinstance(exc, RateLimitedError):
+                break
             page += 1
             continue
         events.extend(payload["events"])
@@ -168,15 +179,19 @@ def collect_lightbox(_week_start: datetime.date, _week_end: datetime.date) -> Fe
 
     events: list[dict] = []
     failed: list[str] = []
+    rate_limited = False
     for candidate in candidates:
         url = candidate["href"]
-        try:
-            detail_response = session.get(url, headers={"User-Agent": _USER_AGENT}, timeout=20)
-            detail_response.raise_for_status()
-            detail_html = detail_response.text
-        except Exception as exc:  # noqa: BLE001 -- one candidate's detail fetch failing shouldn't kill the others
-            failed.append(f"{url} ({exc})")
-            detail_html = None
+        detail_html = None
+        # Once rate-limited, the remaining pages aren't asked for; their events keep the index's title.
+        if not rate_limited:
+            try:
+                detail_response = session.get(url, headers={"User-Agent": _USER_AGENT}, timeout=20)
+                detail_response.raise_for_status()
+                detail_html = detail_response.text
+            except Exception as exc:  # noqa: BLE001 -- one candidate's detail fetch failing shouldn't kill the others
+                failed.append(f"{url} ({exc})")
+                rate_limited = isinstance(exc, RateLimitedError)
         events.append({"title": candidate["title"], "href": url, "detail_html": detail_html})
 
     return FetchResult(raw_events=events, failed_requests=failed)

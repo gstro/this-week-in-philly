@@ -42,6 +42,7 @@ from event_parsers import r5_productions as r5_productions_parser
 from event_parsers import the_rotunda as the_rotunda_parser
 from event_parsers import wxpn as wxpn_parser
 from event_parsers.base import resolve_year
+from proxy_session import RateLimitedError
 
 FIXTURES_DIR = Path(__file__).resolve().parent / "fixtures" / "parse_events"
 WEEK_START = datetime.date(2026, 7, 20)
@@ -436,6 +437,19 @@ def test_meetup_enrich_venues_fills_unknowns_and_reports_failures() -> None:
     assert events[1]["venue"] == "(venue not listed)"
     assert events[2]["venue"] == "PhilaMOCA"
     assert failed == [f"{bad} (OSError)"]
+
+
+def test_meetup_enrich_venues_stops_after_a_retry_after_over_the_cap() -> None:
+    urls = [f"https://www.meetup.com/g/events/{n}/" for n in (1, 2, 3)]
+    events = [{"venue": "(venue not listed)", "url": url} for url in urls]
+    asked: list[str] = []
+
+    def fetch(url: str) -> str:
+        asked.append(url)
+        raise RateLimitedError("wait 120")
+
+    assert meetup_parser.enrich_venues(events, fetch) == [f"{urls[0]} (RateLimitedError)"]
+    assert asked == [urls[0]]
 
 
 def test_meetup_unescapes_ical_commas_in_location() -> None:

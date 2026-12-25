@@ -17,6 +17,8 @@ import re
 from collections.abc import Callable
 from typing import Any
 
+from proxy_session import RateLimitedError
+
 from . import _ical
 from .base import Event, ParseError, write_event
 
@@ -110,6 +112,8 @@ def enrich_venues(events: list[Event], fetch_page: Callable[[str], str]) -> list
             found = venue_from_event_page(fetch_page(event["url"]), event["url"])
         except Exception as exc:  # noqa: BLE001 -- one bad page must not lose the source
             failed.append(f"{event['url']} ({type(exc).__name__})")
+            if isinstance(exc, RateLimitedError):
+                break  # stop asking Meetup; the rest stay NO_VENUE
             continue
         if found:
             event["venue"], address = found
