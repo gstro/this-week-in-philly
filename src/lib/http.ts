@@ -30,14 +30,16 @@
  * Retry-After is honoured up to 30s; past that the request fails at once with
  * {@link RateLimitedError}. Each attempt is bounded by the 20s connect and
  * 20s headers timeouts below, so one URL costs at most 3 x 40s + 2 x 30s.
- * The body is read after `get` returns and is not retried. Unlike urllib3,
- * anything `request` throws is retried, a malformed URL included; every
- * source URL is a constant.
+ * The body is read inside the attempt, so a connection dropped halfway is
+ * retried too. {@link withTimeBudget} caps what all of a source's requests
+ * together may take. Unlike urllib3, anything `request` throws is retried, a
+ * malformed URL included; every source URL is a constant.
  */
 
+import { AsyncLocalStorage } from "node:async_hooks";
 import { setTimeout as sleep } from "node:timers/promises";
 
-import { EnvHttpProxyAgent, type RequestInit, type Response, fetch } from "undici";
+import { EnvHttpProxyAgent, type RequestInit, Response, fetch } from "undici";
 
 // A realistic desktop-Chrome UA: playwright's default headless UA gets
 // flagged by some sites' bot detection (confirmed: libwww.freelibrary.org's
@@ -97,10 +99,31 @@ export class RateLimitedError extends Error {
   override name = "RateLimitedError";
 }
 
+/**
+ * The source has used up its {@link withTimeBudget}. A RateLimitedError, so
+ * every collector already does the right thing: stop asking, keep what it has.
+ */
+export class TimeBudgetError extends RateLimitedError {
+  override name = "TimeBudgetError";
+}
+
+const deadline = new AsyncLocalStorage<number>();
+
+/**
+ * Runs `fn` with `ms` for all its {@link get} calls together; past that they
+ * throw {@link TimeBudgetError}. collectWeek writes the manifest last, so one
+ * slow site running into the job's time limit would lose every source.
+ */
+export function withTimeBudget<T>(ms: number, fn: () => Promise<T>): Promise<T> {
+  return deadline.run(Date.now() + ms, fn);
+}
+
 export const MAX_ATTEMPTS = 3;
 const BACKOFF_BASE_MS = 1_000;
 // A Retry-After past this is a ban, not a blip (cinéSPEAK has sent 429s).
 export const MAX_RETRY_AFTER_S = 30;
+// get() holds the whole body in memory. Real pages run to ~450 KB.
+const MAX_BUFFERED_BYTES = 20_000_000;
 
 /** One request through the environment's proxy (if any), redirects not followed unless `init` says so. */
 export function request(url: string, init: RequestInit = {}): Promise<Response> {
@@ -121,20 +144,33 @@ function retryAfterSeconds(header: string | null): number {
 
 /**
  * GET `url` with the Collection user agent, retrying as the header describes;
- * throws {@link HttpError} on a non-2xx status once retries are spent.
+ * throws {@link HttpError} on a non-2xx status once retries are spent. The
+ * response returned already has its whole body.
  */
 export async function get(url: string, { request: send = request, sleep: wait = sleep }: GetDeps = {}): Promise<Response> {
   for (let attempt = 1; ; attempt++) {
     const backoff = BACKOFF_BASE_MS * 2 ** (attempt - 1);
+    const until = deadline.getStore();
+    const left = until === undefined ? undefined : until - Date.now();
+    if (left !== undefined && left <= 0) throw new TimeBudgetError(`this source's time budget ran out before ${url}`);
     let response: Response;
     try {
-      response = await send(url, { headers: { "User-Agent": USER_AGENT } });
+      // The signal also cuts off a body that trickles in too slowly to time out.
+      response = await send(url, {
+        headers: { "User-Agent": USER_AGENT },
+        ...(left !== undefined && { signal: AbortSignal.timeout(left) }),
+      });
+      if (response.ok) {
+        const { status, statusText, headers } = response;
+        const body = await readBytes(response, MAX_BUFFERED_BYTES);
+        // A 204 may not be given a body, not even an empty one.
+        return new Response(body.length > 0 ? body : null, { status, statusText, headers });
+      }
     } catch (err) {
-      if (attempt >= MAX_ATTEMPTS) throw err;
+      if (attempt >= MAX_ATTEMPTS || err instanceof BodyTooLargeError) throw err;
       await wait(backoff);
       continue;
     }
-    if (response.ok) return response;
     await response.body?.cancel();
     const { status } = response;
     if (!(status === 429 || status >= 500) || attempt >= MAX_ATTEMPTS) throw new HttpError(status, url, response.statusText);
@@ -149,23 +185,31 @@ export async function get(url: string, { request: send = request, sleep: wait = 
   }
 }
 
-/**
- * The body as text, decoded with the charset its Content-Type names (UTF-8
- * if none or unknown). Throws once the body passes `maxBytes`, so a runaway
- * response can't exhaust memory.
- */
-export async function readText(response: Response, maxBytes = Number.POSITIVE_INFINITY): Promise<string> {
+class BodyTooLargeError extends Error {
+  override name = "BodyTooLargeError";
+}
+
+async function readBytes(response: Response, maxBytes: number): Promise<Buffer> {
   const chunks: Uint8Array[] = [];
   let size = 0;
   for await (const chunk of (response.body ?? []) as AsyncIterable<Uint8Array>) {
     size += chunk.byteLength;
     if (size > maxBytes) {
       await response.body?.cancel();
-      throw new Error(`response body exceeds ${String(maxBytes)} bytes`);
+      throw new BodyTooLargeError(`response body exceeds ${String(maxBytes)} bytes`);
     }
     chunks.push(chunk);
   }
-  const bytes = Buffer.concat(chunks);
+  return Buffer.concat(chunks);
+}
+
+/**
+ * The body as text, decoded with the charset its Content-Type names (UTF-8
+ * if none or unknown). Throws once the body passes `maxBytes`, so a runaway
+ * response can't exhaust memory.
+ */
+export async function readText(response: Response, maxBytes = Number.POSITIVE_INFINITY): Promise<string> {
+  const bytes = await readBytes(response, maxBytes);
   const charset = /charset\s*=\s*"?([^";\s]+)/i.exec(response.headers.get("content-type") ?? "")?.[1];
   let decoder: TextDecoder;
   try {

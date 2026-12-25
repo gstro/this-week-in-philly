@@ -59,7 +59,7 @@ def sleeps(monkeypatch: pytest.MonkeyPatch) -> list[float]:
 @pytest.fixture
 def server() -> Iterator[tuple[str, list[dict[str, str]]]]:
     """Plays a script of responses given in the X-Script header: one entry per
-    attempt, `stall`, `ok`, or `<status>[:<Retry-After>]`; past the end, 200."""
+    attempt, `stall`, `cut`, `ok`, or `<status>[:<Retry-After>]`; past the end, 200."""
     hits: list[dict[str, str]] = []
 
     class Handler(BaseHTTPRequestHandler):
@@ -69,6 +69,12 @@ def server() -> Iterator[tuple[str, list[dict[str, str]]]]:
             step = script[len(hits) - 1] if len(hits) <= len(script) else "ok"
             if step == "stall":
                 time.sleep(0.3)  # longer than the test's read timeout
+                return
+            if step == "cut":
+                self.send_response(200)
+                self.send_header("Content-Length", "10")
+                self.end_headers()
+                self.wfile.write(b"half")
                 return
             status, _, retry_after = ("200" if step == "ok" else step).partition(":")
             self.send_response(int(status))
@@ -134,6 +140,29 @@ def test_retry_after_over_the_cap_fails_at_once(
         ps.build_session().get(url, headers={"X-Script": "429:120"})
     assert len(hits) == 1
     assert sleeps == []
+
+
+def test_retries_a_body_that_breaks_off(
+    server: tuple[str, list], monkeypatch: pytest.MonkeyPatch
+) -> None:
+    waits: list[float] = []
+    monkeypatch.setattr(ps, "time", SimpleNamespace(sleep=waits.append, monotonic=time.monotonic))
+    url, hits = server
+    assert ps.build_session().get(url, headers={"X-Script": "cut,cut"}).text == "ok"
+    assert len(hits) == 3
+    assert waits == [1, 2]
+
+
+def test_stops_asking_once_the_time_budget_is_spent(server: tuple[str, list]) -> None:
+    url, hits = server
+    session = ps.build_session()
+    headers = {"X-Script": "ok"}
+    with ps.time_budget(60):
+        session.get(url, headers=headers)
+    with ps.time_budget(0), pytest.raises(ps.RateLimitedError, match="time budget"):
+        session.get(url, headers=headers)
+    session.get(url, headers=headers)  # no budget outside the block
+    assert len(hits) == 2
 
 
 def test_retry_false_makes_one_attempt(server: tuple[str, list], sleeps: list[float]) -> None:

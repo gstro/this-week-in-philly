@@ -4,7 +4,7 @@ import { Response, errors } from "undici";
 import { afterAll, afterEach, beforeAll, describe, expect, it } from "vitest";
 
 import { fetchRaw } from "./fetchRaw.js";
-import { type GetDeps, HttpError, RateLimitedError, configuredProxy, get, truncate } from "./lib/http.js";
+import { type GetDeps, HttpError, RateLimitedError, TimeBudgetError, configuredProxy, get, readText, truncate, withTimeBudget } from "./lib/http.js";
 import { type ProxyServer, type StaticServer, setProxyEnv, startProxy, startStaticServer } from "./lib/testServers.js";
 
 const SAMPLE = JSON.stringify({ events: [{ title: "Sample Event" }] }, null, 2);
@@ -159,6 +159,45 @@ describe("get's retries", () => {
   it("reads an HTTP-date Retry-After", async () => {
     const later = new Date(Date.now() + 3600_000).toUTCString();
     await expect(get("https://x/", scripted(status(503, { "Retry-After": later })).deps)).rejects.toThrow(RateLimitedError);
+  });
+
+  it("retries a body that breaks off halfway", async () => {
+    const broken = new Response(
+      new ReadableStream({
+        start(controller): void {
+          controller.enqueue(new TextEncoder().encode("half"));
+          controller.error(new TypeError("terminated"));
+        },
+      }),
+    );
+    const whole = new Response("whole ✓", { headers: { "Content-Type": "text/plain; charset=utf-8" } });
+    const { calls, sleeps, deps } = scripted(broken, whole);
+    expect(await readText(await get("https://x/", deps))).toBe("whole ✓");
+    expect(calls).toHaveLength(2);
+    expect(sleeps).toEqual([1000]);
+  });
+
+  it("stops asking once the source's time budget is spent", async () => {
+    const { calls, deps } = scripted();
+    await withTimeBudget(60_000, () => get("https://x/", deps));
+    await expect(withTimeBudget(0, () => get("https://x/", deps))).rejects.toThrow(TimeBudgetError);
+    expect(calls).toHaveLength(1);
+  });
+
+  it("cuts off a request still running when the budget ends, without another attempt", async () => {
+    let calls = 0;
+    const request: GetDeps["request"] = (_url, init) => {
+      calls++;
+      return new Promise((_resolve, reject) => {
+        init.signal?.addEventListener("abort", () => {
+          reject(new Error("aborted"));
+        });
+      });
+    };
+    const keepAlive = setTimeout(() => undefined, 5_000); // AbortSignal.timeout doesn't hold the loop open
+    await expect(withTimeBudget(20, () => get("https://x/", { request, sleep: () => Promise.resolve() }))).rejects.toThrow(TimeBudgetError);
+    clearTimeout(keepAlive);
+    expect(calls).toBe(1);
   });
 
   it("throws for an unreachable host once retries are spent", async () => {
