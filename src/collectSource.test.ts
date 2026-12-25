@@ -108,6 +108,15 @@ describe("do215", () => {
     expect(failed).toEqual([]);
   });
 
+  it("zero-pads a single-digit month (Do215 redirects 2027/1/1) but not the day", async () => {
+    const jan1 = "https://do215.com/events/2027/01/1/__data.json";
+    const requested = serve({ [jan1]: dayPagePayload([do215Event(1, "2027-01-01")], 1, "2027-01-01") });
+    const { events, failed } = await collectDo215("2027-01-01", "2027-01-01");
+    expect(requested).toEqual([jan1]);
+    expect(events).toHaveLength(1);
+    expect(failed).toEqual([]);
+  });
+
   it(`stops at ${String(MAX_PAGES_PER_DAY)} pages a day and records the truncation`, async () => {
     const routes: Record<string, Canned> = {};
     for (let page = 1; page <= MAX_PAGES_PER_DAY + 2; page++) {
