@@ -18,8 +18,8 @@ This is a checklist, not a design doc — for *why* things are shaped this way, 
 | `SPOTIFY_REDIRECT_URI` | Actions secret, local `.env` | same as above — **optional** | must byte-match what's registered on the Spotify app |
 | `SELECTION_ROUTINE_ID` | Actions **variable** (not secret) | `collection.yml`'s "Trigger Selection routine" step | the Selection Routine's API trigger — [Selection Routine](#4-selection-routine-claudeaicoderoutines) |
 | `SELECTION_ROUTINE_TOKEN` | Actions secret | same step | same |
-| `COLLECTION_ENGINE` | Actions **variable**, optional | `collection.yml` and `collection-check.yml`: `python` (default) or `ts`, which implementation runs | you set it — [Pipeline engine](DEV_ENVIRONMENT.md#pipeline-engine-python-or-typescript) |
-| `PRESENTATION_ENGINE` | Actions **variable**, optional | `presentation.yml`: `python` (default) or `ts` | same |
+| `COLLECTION_ENGINE` | Actions **variable**, optional | `collection.yml` and `collection-check.yml`: `python` (default when unset) or `ts`, which implementation runs; set to `ts` | you set it — [Pipeline engine](DEV_ENVIRONMENT.md#pipeline-engine-python-or-typescript) |
+| `PRESENTATION_ENGINE` | Actions **variable**, optional | `presentation.yml`: `python` (default when unset) or `ts`; set to `ts` | same |
 | `PICKS_LOG_PATH` | local `.env` only, optional | `csv_log.py` (currently inert, see below) | n/a — defaults to `data/event-picks-log.csv` |
 | `HTTP_PROXY` / `HTTPS_PROXY` | set automatically | `fetch_page_text.py` | nothing to configure — set by the runner/Routine environment |
 
