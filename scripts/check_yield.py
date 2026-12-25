@@ -40,12 +40,22 @@ against a prior git ref's committed version of the same week and flags any
 source that regressed from a real event count to zero -- the guard for the
 71c6645 incident, where a re-collection overwrote 31 real, already-committed
 events with empty arrays.
+
+A fifth check only warns, and never changes the exit code: a source far below
+its own recent history in the earlier weeks' manifests (check_history_drop).
+A parser that silently stops matching its page writes 0 at `status: ok`,
+which looks exactly like a quiet week -- cinespeak and philly-ask-a-punk did
+this from 2026-11-23 with no signal. The warnings print as `::warning::`
+lines and, on GitHub Actions, go into the run summary ($GITHUB_STEP_SUMMARY).
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import os
+import re
+import statistics
 import subprocess
 import sys
 from dataclasses import dataclass
@@ -244,6 +254,122 @@ def check_non_destructive(
     return issues
 
 
+# History-relative drop warning. Tuned by replaying every committed week
+# (2026-12-25) so cinespeak and philly-ask-a-punk's real drops warn while
+# Thanksgiving, Christmas and PFS's October dip stay quiet; see the PR that
+# added it for the table.
+LOOKBACK_WEEKS = 8  # "usual" = median of the source's ok weeks in this window...
+RUN_WEEKS = 4  # ...which ends just before the last RUN_WEEKS weeks (this one included)
+MIN_HISTORY_WEEKS = 4  # fewer ok weeks than this in the window: no opinion
+MIN_USUAL = 1  # a source whose usual is ~0 has nothing to fall from
+BIG_USUAL = 20  # sources this big are steady enough to judge on one week...
+BIG_DIVISOR = 3  # ...and warn at a third of usual or less (Do215 Christmas week was 0.44)
+RUN_DIVISOR = 4  # smaller sources warn when RUN_WEEKS weeks average a quarter of usual or less
+WEEK_DIR_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
+
+
+def _ok_events(manifest: dict, source: str) -> int | None:
+    result = manifest.get("sources", {}).get(source)
+    if not result or result.get("status") != "ok":
+        return None
+    return result.get("events") or 0
+
+
+def _num(value: float) -> str:
+    """5.5 -> '5.5', 6.0 -> '6' (a median is a whole number or a half), same as the TS."""
+    return str(int(value)) if float(value).is_integer() else str(value)
+
+
+def check_history_drop(manifest: dict, history: list[dict]) -> list[Issue]:
+    """Warn-only: ok sources far below their own recent history.
+
+    `history` is the manifests of the weeks before this one, oldest first
+    (only the last LOOKBACK_WEEKS + RUN_WEEKS - 1 are used). Weeks where a
+    source failed or is missing don't count toward its usual. A small
+    source has to stay low for RUN_WEEKS weeks running, because one holiday
+    week legitimately empties small calendars (Thanksgiving: luma 1, r5 0;
+    Christmas: the-rotunda 0). The usual is taken from before that run, so
+    the run itself doesn't drag the usual down.
+    """
+    warnings: list[Issue] = []
+    previous = history[-(RUN_WEEKS - 1) :]
+    baseline_weeks = history[: -(RUN_WEEKS - 1)][-LOOKBACK_WEEKS:]
+    for source, result in manifest.get("sources", {}).items():
+        if result.get("status") != "ok":
+            continue
+        events = result.get("events") or 0
+        counts = [c for m in baseline_weeks if (c := _ok_events(m, source)) is not None]
+        if len(counts) < MIN_HISTORY_WEEKS:
+            continue
+        usual = statistics.median(counts)
+        if usual < MIN_USUAL:
+            continue
+        if usual >= BIG_USUAL and events * BIG_DIVISOR <= usual:
+            warnings.append(
+                Issue(
+                    "history_drop",
+                    source,
+                    f"wrote {events} events; its usual is {_num(usual)} a week "
+                    f"(median of {len(counts)} earlier weeks)",
+                )
+            )
+            continue
+        run = [_ok_events(m, source) for m in previous] + [events]
+        if len(run) < RUN_WEEKS or None in run:
+            continue
+        counts_run = [c for c in run if c is not None]
+        if sum(counts_run) * RUN_DIVISOR <= usual * RUN_WEEKS:
+            warnings.append(
+                Issue(
+                    "history_drop",
+                    source,
+                    f"wrote {', '.join(map(str, counts_run))} events over the last {RUN_WEEKS} weeks; "
+                    f"its usual is {_num(usual)} a week (median of {len(counts)} earlier weeks)",
+                )
+            )
+    return warnings
+
+
+def load_history(week_dir: Path) -> list[dict]:
+    """Manifests of the date-named sibling weeks before `week_dir`, oldest first."""
+    week_dir = week_dir.resolve()
+    weeks = sorted(
+        p
+        for p in week_dir.parent.iterdir()
+        if WEEK_DIR_RE.fullmatch(p.name) and p.name < week_dir.name and (p / "_manifest.json").is_file()
+    )
+    history = []
+    for path in weeks[-(LOOKBACK_WEEKS + RUN_WEEKS - 1) :]:
+        with open(path / "_manifest.json") as f:
+            history.append(json.load(f))
+    return history
+
+
+def report_history_warnings(warnings: list[Issue], week: str) -> None:
+    """::warning:: lines for the log and annotations, plus a run-summary section on Actions."""
+    for w in warnings:
+        print(f"::warning::check_yield: {week} [{w.source}] {w.message}")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if not warnings or not summary:
+        return
+    lines = [
+        f"### Collection {week}: sources far below their recent history",
+        "",
+        (
+            "Warning only; the run continues. A parser that stops matching its page looks like a quiet "
+            "week, so check these against the live page."
+        ),
+        "",
+        *(f"- **{w.source}** {w.message}" for w in warnings),
+        "",
+    ]
+    try:
+        with open(summary, "a") as f:
+            f.write("\n".join(lines) + "\n")
+    except OSError as e:
+        print(f"::warning::check_yield: could not write the run summary ({e})")
+
+
 def collect_issues(
     manifest: dict,
     source_files: dict[str, dict],
@@ -363,8 +489,14 @@ def main() -> None:
         )
 
     issues = collect_issues(manifest, source_files, files_on_disk, expected, prior_source_files)
+    week = manifest.get("week", week_dir.name)
 
-    print(format_report(issues, manifest.get("week", week_dir.name)))
+    print(format_report(issues, week))
+    # Warn-only, so nothing in it may fail the run -- not even a malformed old manifest.
+    try:
+        report_history_warnings(check_history_drop(manifest, load_history(week_dir)), week)
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::check_yield: history check skipped ({type(e).__name__}: {e})")
     if issues:
         sys.exit(1)
 

@@ -17,7 +17,10 @@
  * source has a file, every file's event count matches, no orphaned files).
  * A fourth, optional check (--check-against-ref) compares this run's files
  * against a prior git ref's committed version and flags a regression from
- * real events to zero -- the guard for the 71c6645 incident.
+ * real events to zero -- the guard for the 71c6645 incident. A fifth check
+ * (checkHistoryDrop) only warns and never changes the exit code: an ok source
+ * far below its own recent history in the earlier weeks' manifests, printed
+ * as `::warning::` lines and appended to $GITHUB_STEP_SUMMARY on Actions.
  *
  * Divergences from the Python, all intentional:
  *
@@ -47,8 +50,8 @@
  */
 
 import { execFileSync } from "node:child_process";
-import { existsSync, readdirSync } from "node:fs";
-import { basename, join, relative, sep } from "node:path";
+import { appendFileSync, existsSync, readdirSync } from "node:fs";
+import { basename, dirname, join, relative, resolve, sep } from "node:path";
 import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 import { DATA_DIR, REPO_ROOT, loadJson } from "./common.js";
@@ -292,6 +295,100 @@ export function checkNonDestructive(
   return issues;
 }
 
+// History-relative drop warning; see check_yield.py for why each value is what it is.
+export const LOOKBACK_WEEKS = 8;
+export const RUN_WEEKS = 4;
+const MIN_HISTORY_WEEKS = 4;
+const MIN_USUAL = 1;
+const BIG_USUAL = 20;
+const BIG_DIVISOR = 3;
+const RUN_DIVISOR = 4;
+const WEEK_DIR_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+function okEvents(manifest: Manifest, source: string): number | null {
+  const result = manifest.sources?.[source];
+  return result?.status === "ok" ? (result.events ?? 0) : null;
+}
+
+/** Python's statistics.median: the mean of the two middle values for an even count. */
+function median(values: number[]): number {
+  const sorted = [...values].sort((a, b) => a - b);
+  const mid = Math.floor(sorted.length / 2);
+  return sorted.length % 2 ? sorted[mid]! : (sorted[mid - 1]! + sorted[mid]!) / 2;
+}
+
+/**
+ * Warn-only: ok sources far below their own recent history. `history` is the
+ * manifests of the weeks before this one, oldest first. Same rule as
+ * check_yield.py's check_history_drop: a big source (usual >= 20) warns at a
+ * third of usual in one week; a smaller one when RUN_WEEKS weeks running
+ * average a quarter of usual, the usual taken from the LOOKBACK_WEEKS before
+ * that run.
+ */
+export function checkHistoryDrop(manifest: Manifest, history: Manifest[]): Issue[] {
+  const warnings: Issue[] = [];
+  const split = Math.max(0, history.length - (RUN_WEEKS - 1));
+  const previous = history.slice(split);
+  const baselineWeeks = history.slice(0, split).slice(-LOOKBACK_WEEKS);
+  for (const [source, result] of Object.entries(manifest.sources ?? {})) {
+    if (result.status !== "ok") continue;
+    const events = result.events ?? 0;
+    const counts = baselineWeeks.map((m) => okEvents(m, source)).filter((c) => c !== null);
+    if (counts.length < MIN_HISTORY_WEEKS) continue;
+    const usual = median(counts);
+    if (usual < MIN_USUAL) continue;
+    const basis = `its usual is ${String(usual)} a week (median of ${String(counts.length)} earlier weeks)`;
+    if (usual >= BIG_USUAL && events * BIG_DIVISOR <= usual) {
+      warnings.push({ check: "history_drop", source, message: `wrote ${String(events)} events; ${basis}` });
+      continue;
+    }
+    const run = [...previous.map((m) => okEvents(m, source)), events];
+    if (run.length < RUN_WEEKS || run.includes(null)) continue;
+    const runCounts = run as number[];
+    if (runCounts.reduce((a, b) => a + b, 0) * RUN_DIVISOR <= usual * RUN_WEEKS) {
+      warnings.push({
+        check: "history_drop",
+        source,
+        message: `wrote ${runCounts.join(", ")} events over the last ${String(RUN_WEEKS)} weeks; ${basis}`,
+      });
+    }
+  }
+  return warnings;
+}
+
+/** Manifests of the date-named sibling weeks before `weekDir`, oldest first. */
+export function loadHistory(weekDir: string): Manifest[] {
+  const dir = resolve(weekDir);
+  const name = basename(dir);
+  const parent = dirname(dir);
+  return readdirSync(parent)
+    .filter((w) => WEEK_DIR_RE.test(w) && w < name && existsSync(join(parent, w, "_manifest.json")))
+    .sort()
+    .slice(-(LOOKBACK_WEEKS + RUN_WEEKS - 1))
+    .map((w) => loadJson(join(parent, w, "_manifest.json")) as Manifest);
+}
+
+/** ::warning:: lines for the log and annotations, plus a run-summary section on Actions. */
+export function reportHistoryWarnings(warnings: Issue[], week: string): void {
+  for (const w of warnings) console.log(`::warning::check_yield: ${week} [${w.source ?? ""}] ${w.message}`);
+  const summary = process.env.GITHUB_STEP_SUMMARY;
+  if (warnings.length === 0 || !summary) return;
+  const lines = [
+    `### Collection ${week}: sources far below their recent history`,
+    "",
+    "Warning only; the run continues. A parser that stops matching its page looks like a quiet " +
+      "week, so check these against the live page.",
+    "",
+    ...warnings.map((w) => `- **${w.source ?? ""}** ${w.message}`),
+    "",
+  ];
+  try {
+    appendFileSync(summary, lines.join("\n") + "\n");
+  } catch (e) {
+    console.log(`::warning::check_yield: could not write the run summary (${String(e)})`);
+  }
+}
+
 /**
  * `priorSourceFiles` is optional so every existing caller keeps working; the
  * non-destructive-recollection check simply doesn't run without it.
@@ -403,9 +500,9 @@ export function formatReport(issues: Issue[], week: string): string {
   return lines.join("\n");
 }
 
-function main(): void {
+export function main(argv: string[]): number {
   const { positionals, values } = parseArgs({
-    args: process.argv.slice(2),
+    args: argv,
     allowPositionals: true,
     options: {
       expected: { type: "string" },
@@ -415,7 +512,7 @@ function main(): void {
   const weekDir = positionals[0];
   if (!weekDir) {
     console.error("usage: check_yield.js <week_dir> [--expected PATH] [--check-against-ref REF]");
-    process.exit(2);
+    return 2;
   }
 
   const { manifest, sourceFiles, filesOnDisk } = loadWeekDir(weekDir);
@@ -430,10 +527,17 @@ function main(): void {
 
   const issues = collectIssues(manifest, sourceFiles, filesOnDisk, expected, priorSourceFiles);
 
-  console.log(formatReport(issues, manifest.week ?? basename(weekDir)));
-  if (issues.length > 0) process.exit(1);
+  const week = manifest.week ?? basename(weekDir);
+  console.log(formatReport(issues, week));
+  // Warn-only, so nothing in it may fail the run -- not even a malformed old manifest.
+  try {
+    reportHistoryWarnings(checkHistoryDrop(manifest, loadHistory(weekDir)), week);
+  } catch (e) {
+    console.log(`::warning::check_yield: history check skipped (${String(e)})`);
+  }
+  return issues.length > 0 ? 1 : 0;
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
-  main();
+  process.exitCode = main(process.argv.slice(2));
 }
