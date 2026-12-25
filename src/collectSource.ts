@@ -107,7 +107,9 @@ export async function collectDo215(weekStart: string, weekEnd: string): Promise<
   const failed: string[] = [];
   for (const day of datesBetween(weekStart, weekEnd)) {
     const [year, month, dayOfMonth] = day.split("-").map(Number) as [number, number, number];
-    const base = `https://do215.com/events/${String(year)}/${String(month)}/${String(dayOfMonth)}/__data.json`;
+    // Month is zero-padded: an unpadded one (2027/1/1) answers 200 with a SvelteKit
+    // {"type":"redirect"} payload instead of data (seen 2026-12-25). The day stays unpadded.
+    const base = `https://do215.com/events/${String(year)}/${String(month).padStart(2, "0")}/${String(dayOfMonth)}/__data.json`;
     let totalPages = 1;
     for (let page = 1; page <= Math.min(totalPages, MAX_PAGES_PER_DAY); page++) {
       const url = page === 1 ? base : `${base}?page=${String(page)}`;
