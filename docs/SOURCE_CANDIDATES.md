@@ -10,29 +10,12 @@ sources that add events Greg would pick
 (`.claude/skills/personal-interests`, `event-selection-philosophy`) and that Do215 does **not**
 already carry.
 
-## Found along the way: Do215 January URLs redirect (affects the 2026-12-27 run)
-
-`collectDo215` (`src/collectSource.ts`) builds `https://do215.com/events/${year}/${month}/${day}/__data.json`
-with an **unpadded** month. For January the site no longer serves that path. It answers
-`/events/2027/1/1/__data.json` with HTTP 200 and the body
-`{"type":"redirect","location":"/events/2027/01/1"}`. `decodeDayPage` then throws "response isn't a
-SvelteKit data payload". The zero-padded `/events/2027/01/1/__data.json` works. The day is not padded.
-
-- **Sunday 2026-12-27's run** covers 12-28..01-03. Jan 1–3 would be recorded as failed requests,
-  and Do215 would still report `ok`.
-- **The run after that** (01-04..01-10) would fail every day, so the source fails outright.
-- `scripts/collect_source.py` (the rollback path) also uses an unpadded month, on the old `.json`
-  endpoint. That endpoint was not tested here.
-- The TS collector has only ever run in two-digit months (Oct–Dec), and the tests use only `2026/10/...` URLs.
-
-This doc does not fix it. It is flagged for the collector threads.
-
 ## How overlap was measured
 
 - **Target week (2026-12-28..2027-01-03).** I fetched Do215's day pages the way
   `collectDo215` does, with 12 requests in total:
   - page 1 of all seven days;
-  - the three unpadded January URLs that returned the redirect above;
+  - three January URLs with an unpadded month, which return a redirect (fixed since, #142);
   - pages 2–3 of Dec 29.
 
   That is 161 of roughly 490 listed events. Only Dec 29 is fully paged. The one candidate event that
@@ -44,7 +27,8 @@ This doc does not fix it. It is flagged for the collector threads.
   `[SOLD OUT]`-style brackets and stopwords, then comparing as token sets. The overlap is
   |A∩B| / min(|A|,|B|). I spot-checked the hits. A few are loose: DSA's
   "Electoral Committee Potluck" matched Do215's "Electoral Committee Meeting" on the same day. Treat
-  the history figures as ±2.
+  the history figures as ±2, and use them to rank candidates, not as "adds X% new": some rest on
+  fewer than ten events.
 - **Week of 2026-12-28.** It is a holiday week, so most candidates list nothing in it (0 of 0).
   Each section therefore also gives the nearest week the source does list.
 
