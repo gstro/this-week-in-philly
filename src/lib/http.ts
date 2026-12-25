@@ -23,7 +23,17 @@
  *   surrogate pair; text with emoji is cut slightly earlier.
  * - NO_PROXY entries are host names/suffixes only; undici ignores CIDR
  *   ranges, which `requests` honoured.
+ *
+ * {@link get} retries a failed source fetch, with the same policy as
+ * proxy_session.py's `_SourceRetry`: 3 attempts in all, 1s then 2s apart, on
+ * a network error or timeout, a 429 or any 5xx -- never another 4xx. A
+ * Retry-After is honoured up to 30s; past that the request fails at once with
+ * {@link RateLimitedError}. Each attempt is bounded by the 20s connect and
+ * 20s headers timeouts below, so one URL costs at most 3 x 40s + 2 x 30s.
+ * The body is read after `get` returns and is not retried.
  */
+
+import { setTimeout as sleep } from "node:timers/promises";
 
 import { EnvHttpProxyAgent, type RequestInit, type Response, fetch } from "undici";
 
@@ -75,19 +85,66 @@ export class HttpError extends Error {
   }
 }
 
+/**
+ * A server asked for a longer wait than a run will spend. The caller decides
+ * what that costs: spotifyLookup stops the whole lookup; in Collection it is
+ * one more failed request, so a one-fetch source fails and a multi-fetch one
+ * is partial -- as a plain 429 was before retries.
+ */
+export class RateLimitedError extends Error {
+  override name = "RateLimitedError";
+}
+
+export const MAX_ATTEMPTS = 3;
+const BACKOFF_BASE_MS = 1_000;
+// A Retry-After past this is a ban, not a blip (cinéSPEAK has sent 429s).
+export const MAX_RETRY_AFTER_S = 30;
+
 /** One request through the environment's proxy (if any), redirects not followed unless `init` says so. */
 export function request(url: string, init: RequestInit = {}): Promise<Response> {
   return fetch(url, { ...init, dispatcher: dispatcher() });
 }
 
-/** GET `url` with the Collection user agent; throws {@link HttpError} on a non-2xx status. */
-export async function get(url: string): Promise<Response> {
-  const response = await request(url, { headers: { "User-Agent": USER_AGENT } });
-  if (!response.ok) {
+export interface GetDeps {
+  request?: (url: string, init: RequestInit) => Promise<Response>;
+  sleep?: (ms: number) => Promise<unknown>;
+}
+
+/** Retry-After in seconds (delta or HTTP-date); NaN or 0 when absent or unreadable. */
+function retryAfterSeconds(header: string | null): number {
+  if (!header) return 0;
+  const seconds = Number(header);
+  return Number.isNaN(seconds) ? (Date.parse(header) - Date.now()) / 1000 : seconds;
+}
+
+/**
+ * GET `url` with the Collection user agent, retrying as the header describes;
+ * throws {@link HttpError} on a non-2xx status once retries are spent.
+ */
+export async function get(url: string, { request: send = request, sleep: wait = sleep }: GetDeps = {}): Promise<Response> {
+  for (let attempt = 1; ; attempt++) {
+    const backoff = BACKOFF_BASE_MS * 2 ** (attempt - 1);
+    let response: Response;
+    try {
+      response = await send(url, { headers: { "User-Agent": USER_AGENT } });
+    } catch (err) {
+      if (attempt >= MAX_ATTEMPTS) throw err;
+      await wait(backoff);
+      continue;
+    }
+    if (response.ok) return response;
     await response.body?.cancel();
-    throw new HttpError(response.status, url, response.statusText);
+    const { status } = response;
+    if (!(status === 429 || status >= 500) || attempt >= MAX_ATTEMPTS) throw new HttpError(status, url, response.statusText);
+    const retryAfter = retryAfterSeconds(response.headers.get("retry-after"));
+    if (retryAfter > MAX_RETRY_AFTER_S) {
+      throw new RateLimitedError(
+        `HTTP ${String(status)} for ${url} asked to retry after ${response.headers.get("retry-after") ?? ""}, ` +
+          `more than the ${String(MAX_RETRY_AFTER_S)}s a run will wait`,
+      );
+    }
+    await wait(retryAfter > 0 ? retryAfter * 1000 : backoff);
   }
-  return response;
 }
 
 /**

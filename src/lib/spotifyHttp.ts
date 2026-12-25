@@ -6,6 +6,10 @@
 import { setTimeout as sleep } from "node:timers/promises";
 
 import { getSpotifyUserClient } from "../common.js";
+import { RateLimitedError } from "./http.js";
+
+// Shared with Collection's fetches; a ban stops the whole Spotify run.
+export { RateLimitedError };
 
 const RETRY_STATUSES = new Set([429, 500, 502, 503, 504]);
 const MAX_RETRIES = 3;
@@ -15,11 +19,6 @@ const REQUEST_TIMEOUT_MS = 10_000;
 // rather than waiting it out -- spotipy sleeps through any Retry-After, so
 // the Python would hang until the job timed out.
 const MAX_RETRY_AFTER_S = 60;
-
-/** Spotify has banned this app for longer than a run should wait; the whole run stops. */
-export class RateLimitedError extends Error {
-  override name = "RateLimitedError";
-}
 
 export interface HttpDeps {
   fetch?: typeof fetch;
