@@ -14,8 +14,10 @@ import functools
 import http.server
 import sys
 import threading
+import time
 from collections.abc import Iterator
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -55,6 +57,13 @@ def test_fetch_raw_truncates_over_limit(local_server: str) -> None:
     assert "[... truncated at 20 chars ...]" in text
 
 
+@pytest.fixture
+def _no_retry_waits(monkeypatch: pytest.MonkeyPatch) -> None:
+    """An unreachable host is retried; skip the real 1s + 2s backoff."""
+    monkeypatch.setattr("urllib3.util.retry.time", SimpleNamespace(sleep=lambda _s: None, time=time.time))
+
+
+@pytest.mark.usefixtures("_no_retry_waits")
 def test_fetch_raw_raises_for_unreachable_url() -> None:
     with pytest.raises(Exception):
         fr.fetch_raw("https://this-domain-should-not-resolve.invalid/", max_chars=1000)
@@ -65,6 +74,7 @@ def test_fetch_raw_raises_for_http_error(local_server: str) -> None:
         fr.fetch_raw(f"{local_server}/does-not-exist.json", max_chars=1000)
 
 
+@pytest.mark.usefixtures("_no_retry_waits")
 def test_main_exits_nonzero_and_reports_failure_on_stderr(capsys: pytest.CaptureFixture) -> None:
     sys.argv = ["fetch_raw.py", "https://this-domain-should-not-resolve.invalid/"]
     with pytest.raises(SystemExit) as exc_info:

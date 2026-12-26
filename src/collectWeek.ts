@@ -59,7 +59,7 @@ import { COLLECTORS, type Collected, addDays, utcTimestamp } from "./collectSour
 import { DATA_DIR, targetWeekMonday } from "./common.js";
 import { type Event, PARSERS, skippedRecords } from "./eventParsers/index.js";
 import { enrichVenues } from "./eventParsers/meetup.js";
-import { errorMessage, get, readText } from "./lib/http.js";
+import { errorMessage, get, readText, withTimeBudget } from "./lib/http.js";
 import { writeJsonAsciiEscaped } from "./lib/json.js";
 
 export interface Source {
@@ -72,6 +72,11 @@ export interface Source {
 
 // Real pages run to ~450 KB; anything past this is a runaway response.
 const MAX_BODY_BYTES = 5_000_000;
+
+// A source normally takes seconds, the slowest a minute or two. Retries can
+// stretch a site that times out on every request to hours, and GitHub kills a
+// job at 6 hours, before the manifest is written. 21 sources x 10 min fits.
+const SOURCE_BUDGET_MS = 10 * 60_000;
 
 /**
  * The whole response body. Deliberately not fetchRaw's 200,000-character cap:
@@ -237,7 +242,9 @@ export async function collectWeek({ weekStart, outRoot = DATA_DIR, only, merge =
     if (only && !only.has(source.stem)) continue;
     const skipped: string[] = [];
     try {
-      const { events, failed } = await skippedRecords.run(skipped, () => source.collect(weekStart, weekEnd));
+      const { events, failed } = await withTimeBudget(SOURCE_BUDGET_MS, () =>
+        skippedRecords.run(skipped, () => source.collect(weekStart, weekEnd)),
+      );
       writeJson(join(outDir, `${source.stem}.json`), { source: source.name, collected_at: utcTimestamp(), events });
       const note = partialNote(failed, skipped);
       entries[source.stem] = { status: "ok", events: events.length, ...(note !== undefined && { note }) };

@@ -29,6 +29,7 @@ from collect_source import (
     collect_wxpn,
 )
 from event_parsers import ParseError
+from proxy_session import RateLimitedError
 
 
 class _FakeResponse:
@@ -161,6 +162,30 @@ def test_collect_do215_aggregates_failures_across_days(monkeypatch: pytest.Monke
     assert result.failed_requests == ["some-url (error)"]
 
 
+def test_collect_do215_stops_after_a_retry_after_over_the_cap(monkeypatch: pytest.MonkeyPatch) -> None:
+    seen_days: list[datetime.date] = []
+
+    def fake_fetch_day(_session: object, day: datetime.date) -> tuple[list[dict], list[str]]:
+        seen_days.append(day)
+        if day.day == 5:
+            raise RateLimitedError("wait 120")
+        return [_event(day.day)], []
+
+    monkeypatch.setattr("collect_source._fetch_do215_day", fake_fetch_day)
+    monkeypatch.setattr("collect_source.build_session", lambda: object())
+
+    result = collect_do215(datetime.date(2026, 8, 3), datetime.date(2026, 8, 9))
+    assert [d.day for d in seen_days] == [3, 4, 5]
+    assert [e["id"] for e in result.raw_events] == [3, 4]
+    assert result.failed_requests == ["do215 2026-08-05 (wait 120)"]
+
+
+def test_fetch_day_lets_a_rate_limit_through() -> None:
+    base = "https://do215.com/events/2026/8/5.json"
+    with pytest.raises(RateLimitedError):
+        _fetch_do215_day(_FakeSession({base: RateLimitedError("wait 120")}), datetime.date(2026, 8, 5))
+
+
 # --- build_output ---
 
 
@@ -216,6 +241,16 @@ def test_collect_wxpn_garbage_page_count_means_no_further_pages(monkeypatch: pyt
     assert [e["id"] for e in result.raw_events] == [1]
 
 
+def test_collect_wxpn_stops_paging_after_a_retry_after_over_the_cap(monkeypatch: pytest.MonkeyPatch) -> None:
+    session = _FakeSession({_wxpn_url(1): _wxpn_page([_event(1)], 3), _wxpn_url(2): RateLimitedError("wait 120")})
+    monkeypatch.setattr("collect_source.build_session", lambda: session)
+
+    result = collect_wxpn(datetime.date(2026, 10, 19), datetime.date(2026, 10, 25))
+    assert session.requested_urls == [_wxpn_url(1), _wxpn_url(2)]
+    assert [e["id"] for e in result.raw_events] == [1]
+    assert result.failed_requests == [f"{_wxpn_url(2)} (wait 120)"]
+
+
 def test_collect_wxpn_records_failure_when_response_has_no_events_array(monkeypatch: pytest.MonkeyPatch) -> None:
     session = _FakeSession({_wxpn_url(1): _FakeResponse({"code": "rest_no_route"})})
     monkeypatch.setattr("collect_source.build_session", lambda: session)
@@ -269,6 +304,23 @@ def test_collect_lightbox_fetches_index_then_every_detail_page(monkeypatch: pyte
         "detail_html": "<html>A detail</html>",
     }
     assert result.failed_requests == []
+
+
+def test_collect_lightbox_stops_fetching_details_after_a_retry_after_over_the_cap(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    session = _FakeSession(
+        {
+            _LIGHTBOX_HOME: _FakeResponse(text=_LIGHTBOX_INDEX_HTML),
+            "https://www.lightboxfilmcenter.org/events/movie-a": RateLimitedError("wait 120"),
+        }
+    )
+    monkeypatch.setattr("collect_source.build_session", lambda: session)
+
+    result = collect_lightbox(datetime.date(2026, 8, 3), datetime.date(2026, 8, 9))
+    assert session.requested_urls == [_LIGHTBOX_HOME, "https://www.lightboxfilmcenter.org/events/movie-a"]
+    assert [e["detail_html"] for e in result.raw_events] == [None, None]  # both films kept
+    assert result.failed_requests == ["https://www.lightboxfilmcenter.org/events/movie-a (wait 120)"]
 
 
 def test_collect_lightbox_raises_parse_error_when_index_structurally_broken(monkeypatch: pytest.MonkeyPatch) -> None:

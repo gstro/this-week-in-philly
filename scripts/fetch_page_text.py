@@ -184,7 +184,7 @@ def fetch_text(url: str, wait_ms: int, max_chars: int) -> str:
             # the egress proxy, so every request is fulfilled via `requests`
             # instead -- see the module comment above and
             # docs/COLLECTION_PROXY_ISSUE.md.
-            page.route("**/*", _make_route_handler(build_session()))
+            page.route("**/*", _make_route_handler(build_session(retry=False)))
         else:
             # Direct-internet (GitHub Actions, dev laptop): let Chromium do its
             # own networking -- HTTP/2, connection reuse, parallelism -- and use

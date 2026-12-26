@@ -16,6 +16,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { gunzipSync } from "node:zlib";
 import { type MockInstance, afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { RateLimitedError } from "../lib/http.js";
 import { writeJsonAsciiEscaped } from "../lib/json.js";
 import { type Event, ParseError, resolveYear } from "./base.js";
 import { parse as cinespeak } from "./cinespeak.js";
@@ -313,6 +314,17 @@ describe("luma-ical", () => {
     expect(events[1]?.venue).toBe("(venue not listed)");
     expect(events[2]?.venue).toBe("PhilaMOCA");
     expect(failed).toEqual([`${bad} (TypeError)`]);
+  });
+  it("enrichVenues stops asking Meetup after a Retry-After over the cap", async () => {
+    const urls = [1, 2, 3].map((n) => `https://www.meetup.com/g/events/${String(n)}/`);
+    const events = urls.map((url) => ({ venue: "(venue not listed)", url })) as Event[];
+    const asked: string[] = [];
+    const failed = await enrichVenues(events, (url) => {
+      asked.push(url);
+      return Promise.reject(new RateLimitedError("wait 120"));
+    });
+    expect(asked).toEqual([urls[0]]);
+    expect(failed).toEqual([`${urls[0]!} (RateLimitedError)`]);
   });
   it("unescapes iCal commas in LOCATION", () => {
     const happyHour = find(luma(read("luma.ics"), WEEK_START, WEEK_END), (e) => e.title.includes("Happy Hour"));
