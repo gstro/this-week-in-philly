@@ -1,8 +1,10 @@
 # TypeScript port: tiers and known reproduced bugs
 
-Living notes for the Python → TypeScript rewrite (`scripts/` → `src/`). The
-Python stays the production path until each tier is parity-verified and the
-workflows are cut over. Ports follow `.claude/agents/ts-port-parity.md`.
+Living notes for the Python → TypeScript rewrite (`scripts/` → `src/`).
+**Production runs the TypeScript for both stages** (Collection since
+2026-10-18, Presentation since 2026-10-25; see "Tier D status" below). The
+Python is kept only as the rollback path. Ports follow
+`.claude/agents/ts-port-parity.md`.
 
 **Approach from Tier B on: idiomatic over faithful.** Tier A ports reproduced
 the Python byte-for-byte, bugs and all, which in places meant emulating Python
@@ -30,17 +32,83 @@ is the working definition from Tier B on.
 | A | Pure data transforms on committed files: `common`, `prepare_selection_input`, `merge_selections`, `check_selection`, `check_yield`, `html_render`, `csv_log`, `attendance_check` | Done (PRs #36–#75) |
 | B | Collection — reads the web, writes only inside the repo: `event_parsers/*` (pure; fixture-tested), then `fetch_raw`, `proxy_session`, `fetch_page_text` (Playwright), `collect_source`, `collect_week` | Done: `event_parsers` → `src/eventParsers/`, `fetch_raw`/`proxy_session`/`fetch_page_text` → `fetchRaw`/`lib/http.ts`/`fetchPageText`, `collect_source` → `collectSource`, `collect_week` → `collectWeek` (PRs #76–#81) |
 | C | Presentation's external steps: `spotify_lookup`, `spotify_playlist`, `calendar_create`, `oauth_bootstrap`, `spotify_oauth_bootstrap`. Mutating steps are tested in `--dry-run` only | Done: `spotify_lookup` → `spotifyLookup`, `spotify_playlist` → `spotifyPlaylist`, `calendar_create` → `calendarCreate`, `oauth_bootstrap` → `oauthBootstrap`, `spotify_oauth_bootstrap` → `spotifyOauthBootstrap` (PRs #82, #84, #86, #92) |
-| D | Cut `collection.yml` / `presentation.yml` / `collection-check.yml` / `runner.sh` over to `src/`, then delete `scripts/` and the Python toolchain | In progress: per-stage engine switches (`scripts/ci/pipeline.sh`, `runPresentation`, `targetWeek`; see `docs/DEV_ENVIRONMENT.md`). Planned (not yet done; no `ts` run has been verified on a runner): Collection on `ts` from Sun 2026-10-18, Presentation from Sun 2026-10-25, then delete the Python after two clean weeks of both |
+| D | Cut `collection.yml` / `presentation.yml` / `collection-check.yml` / `runner.sh` over to `src/`, then delete `scripts/` and the Python toolchain | Cut over: per-stage engine switches (`scripts/ci/pipeline.sh`, `runPresentation`, `targetWeek`; see `docs/DEV_ENVIRONMENT.md`). Collection runs `ts` from 2026-10-18 and Presentation from 2026-10-25. The planned exit, deleting the Python after two clean weeks of both, was met by 2026-11-15 but is not done: the Python has fallen behind and is the only rollback (see "Tier D status") |
 
 `token_report.py` is a local dev tool (Selection token accounting from session
 transcripts), not a pipeline stage; port it whenever convenient or drop it.
 
+## Tier D status (checked 2026-12-25)
+
+### Current state: production runs TypeScript
+
+Both stages were switched with repo variables, not a PR (`gh variable list`):
+
+| Stage | Variable | Set (UTC) | First `ts` run | Weeks on `ts` (to 2026-12-21) |
+|---|---|---|---|---|
+| Collection (`collection.yml`, `collection-check.yml`) | `COLLECTION_ENGINE=ts` | 2026-10-18 00:37 | scheduled run 2026-10-18 (week of 2026-10-19) | 10 |
+| Presentation (`presentation.yml`) | `PRESENTATION_ENGINE=ts` | 2026-10-24 20:48 | 2026-10-25 (week of 2026-10-26). The 2026-10-18 dispatch still ran `python` | 9 |
+
+- Every run log checked shows `ENGINE: ts` in the step env (`gh run view <id> --log`).
+- The live writes that Tier C could only check in `--dry-run` now run every week. The 2026-12-20 Presentation log shows "Playlist synced. 40 tracks from 16 artists" and "Calendar sync complete. Cleared 0 stale events, created 15 events".
+- Two scheduled Collection runs failed on `ts`, both at the yield floor: r5-productions wrote 0 on 2026-10-18 and wooden-shoe-books wrote 0 on 2026-11-22. Each was re-dispatched the same day and succeeded.
+- The one real outage on `ts`: Do215 changed platform before the 2026-11-01 run, so the week of 2026-11-02 was first collected without it. It was re-collected the same day with `collectWeek --merge` after 06ef763, and e846cbd added the required-source gate. Its manifest now reads 21/21, like every week from 2026-10-19 to 2026-12-14. The week of 2026-12-21 is 20/21: WXPN failed with undici's `HTTP/2: "headers timeout after 20000"`, which is the TS fetch layer.
+
+### What is left before the Python can be deleted
+
+The planned exit criterion ("two clean weeks of both") was first met by the weeks of 2026-11-09 and 2026-11-16, so by 2026-11-15. What actually blocks deleting `scripts/` is that the Python is still the only rollback, and it has fallen behind the TS. Only three commits since the cutover changed one stack and not the other, all TS-only: e846cbd, 06ef763 and e1f5195 (#142, the month padding in item 1). Every other `src/`/`scripts/` commit since 2026-10-18 changed both (a4537bb, 6f082fd, 095cc05, e55581f). Items 1–4 come from those commits.
+
+**Python behind the TS. Each of these bites a rollback:**
+
+1. **Do215 collector.** `collect_do215` in `scripts/collect_source.py` still reads `/events/YYYY/M/D.json`, which has returned 404 since 2026-11-01. The TS moved to `/events/YYYY/MM/D/__data.json` (month zero-padded, day not: an unpadded January answers with a redirect instead of data, #142; 06ef763, `src/collectSource.ts` + `src/eventParsers/do215.ts` + `src/lib/devalue.ts`) and left `scripts/event_parsers/do215.py` untouched. A Python Collection loses Do215, which is most of the week (the week of 2026-11-02 was first collected with 178 events instead of ~500–680).
+2. **Required-source gate.** `scripts/check_yield.py` has no `check_required_sources` (TS: `checkRequiredSources`, e846cbd), so `"required": true` in `data/expected_yield.json` is ignored. Combined with item 1, a Python run stays green with Do215 failed. That is the 2026-11-01 incident.
+3. **`_playlist.json` orphan.** `NON_SOURCE_FILES` in `scripts/check_yield.py` lacks `_playlist.json` (added to `src/checkYield.ts` in e846cbd). Python `check_yield` therefore reports an orphan file on every published week. A new week has no playlist yet, so this only bites when a published week's manifest is re-checked, for example when `collection-check.yml` runs after a re-collect.
+4. **`collectWeek --merge`** (06ef763), which re-collects named sources into an existing week, has no Python equivalent. It is a local CLI flag; `collection.yml` has no input for it.
+5. **Calendar clear deletes while paging** (`clear_target_week` in `scripts/calendar_create.py`, see `calendar_create` below). #138 fixed it in both stacks; the late-event deletion below is still open.
+
+The older "still present in Python" bugs in the sections below also return on a rollback. The ones most likely to show:
+- the dead Ask A Punk links and Meetup mojibake (Collection);
+- the calendar clear deleting the previous week's late Sunday-night events;
+- `html_render`'s dropped categories and missing `+`;
+- the cross-month playlist description. The next run's week, 2026-12-28 → 2027-01-03, crosses both a month and a year.
+
+**Making TS the only engine:**
+
+7. **Defaults still say `python`.** See `inputs.engine || vars.<STAGE>_ENGINE || 'python'` in `.github/workflows/collection.yml`, `presentation.yml` and `collection-check.yml`, and `${ENGINE:-python}` in `scripts/ci/pipeline.sh`. Today, deleting a variable silently puts that stage back on Python, and for Collection that means item 1. Flip the defaults to `ts`, or remove the switch together with the Python.
+8. **Delete the Python:**
+   - code: `scripts/*.py`, `scripts/event_parsers/`, `scripts/runner.sh`, `scripts/requirements*.txt`, `scripts/dev/py.sh`;
+   - Python tests: `tests/test_*.py`. `tests/fixtures/` and `tests/golden/` stay, because the vitest suite reads them;
+   - toolchain: `pyproject.toml`, `.python-version`, the Python job in `.github/workflows/lint.yml`, and the `check:py`/`lint:py`/`typecheck:py`/`test:py`/`setup:py` scripts in `package.json`;
+   - Claude Code config: the pytest permissions in `.claude/settings.json`, the `scripts/*.py` branch of `.claude/hooks/lint-edited.sh`, and the venv check in `.claude/hooks/session-start.sh`;
+   - the wiring: `scripts/ci/pipeline.sh` itself, with the workflows calling `node dist/…` directly, as its header says.
+9. **Port before deleting:**
+   - `tests/test_selection_merge_guard.py` is a pytest test of `scripts/ci/selection_merge_guard.sh`, which stays. Move it to vitest.
+   - `scripts/token_report.py` is a dev tool. Port it or drop it.
+10. **Docs and skill text:**
+    - `docs/SETUP.md` still names `scripts/oauth_bootstrap.py` / `spotify_oauth_bootstrap.py` as the consent route. The TS ports have never run a real consent.
+    - `.claude/skills/philly-events-selection/SKILL.md` names the `*.py` modules throughout. The Selection Routine loads it, so change it in its own PR (`docs/DEV_ENVIRONMENT.md`, "Routine safety").
+    - Update `CLAUDE.md`'s "Where things are" and "Commands".
+
+### How to switch back
+
+Each stage switches on its own and needs no PR (`docs/DEV_ENVIRONMENT.md`, "Pipeline engine"; `scripts/ci/pipeline.sh`):
+
+1. Optional rehearsal, which writes nothing to `main`: `gh workflow run presentation.yml -f engine=python -f dry_run=true -f week_dir=data/<week>`. Use `collection.yml -f engine=python -f dry_run=true -f week_start=<monday>` for Collection.
+2. **One run only:** dispatch with `-f engine=python`. The variable stays `ts`. `collection-check.yml` has no `engine` input and always follows `COLLECTION_ENGINE`.
+3. **The whole stage:** `gh variable set PRESENTATION_ENGINE --body python` (or `COLLECTION_ENGINE`). Deleting the variable does the same thing, because unset means `python`, but setting it keeps the switch visible.
+4. If the affected week has already run, re-dispatch it. A Presentation re-run before the week's Monday clears and rewrites that week's calendar and reuses the playlist by id. From Monday on, the past-week guard skips the calendar write.
+5. To return: `gh variable set <VAR> --body ts`.
+
+What a rollback leaves behind:
+- **Presentation → `python`: should work, with the known bugs.** This rests on the commit audit above (every post-cutover Presentation change landed in both stacks), plus one offline check: on 2026-12-25 the Python `merge_selections.py` wrote a `_selections.json` for the week of 2026-12-21 identical to the committed TS one, and `check_selection.py` passed it. Nothing has re-run the whole Python Presentation since 2026-10-18. It reads the same `data/<week>/` files the TS wrote, and `_playlist.json` is reused by id. Expect item 5, the Python-only bugs listed above (the coming week's playlist description will be wrong), and a byte-level diff in `docs/weeks/<week>.html` that still parses to the same page (`node dist/compareHtml.js`).
+- **Collection → `python`: not usable today.** Do215 fails and the run stays green (items 1 and 2). `collection-check.yml` switches to the Python `check_yield` along with it (item 3). Until items 1–3 are fixed in Python, fix a broken TS Collection forward (a PR, then re-dispatch on `ts`; one failed source can be re-collected into the week locally with `node dist/collectWeek.js --week-start <monday> --only <source> --merge`) rather than rolling back.
+
 ## Known bugs reproduced by the port
 
-Ports reproduce Python behaviour byte-for-byte, bugs included, so parity can
-be proven. These are the bugs that were found and deliberately kept. Fix them
-in a dedicated PR (Python and TS together while both exist, or TS-only with a
-"Divergences" entry, as PR #73 did for `htmlRender`).
+Tier A ports reproduced Python behaviour byte-for-byte, bugs included, so
+parity could be proven; from Tier B on, ports fixed known bugs instead (see the
+top of this file). Each section lists what was found and where it still
+stands. "Still present in Python" now means it comes back on a rollback (see
+"Tier D status"). Fix a bug in both stacks while both exist.
 
 ### `html_render` — fixed in TS by #73, still present in Python
 
@@ -67,10 +135,10 @@ in a dedicated PR (Python and TS together while both exist, or TS-only with a
 - A blank first line in the log gives `KeyError 'city'` instead of a clear error.
 - **Data quirk, not a bug:** the v1 picks log uses each event's date as `week_of` for 2026-06-08 through 06-21, so attendance can't match those rows by week in either implementation. Matters only if the loop is run over that history.
 
-### `event_parsers` — fixed in TS, still present in Python (production: Collection)
+### `event_parsers` — fixed in TS, still present in Python (rollback path: Collection)
 
-These parsers run every Sunday, so unlike the shelved modules above they
-affect the published report today. Each fix is listed in the TS parser's
+These parsers run every Sunday, so unlike the shelved modules above the
+Python bugs would reach the published report on a Collection rollback. Each fix is listed in the TS parser's
 "Divergences from the Python".
 
 - **Broken links (confirmed live):** `philly_ask_a_punk` builds `https://philly.askapunk.net/<slug>`, which returns 404; the real page is `/event/<slug>` (checked 2026-10-07). Every Ask A Punk link in published reports is dead.
@@ -85,19 +153,19 @@ affect the published report today. Each fix is listed in the TS parser's
 - **Unpinned Python patch level:** CPython's `html.parser` changed across 2025's 3.12.x security releases, and `.python-version` / `collection-check.yml` pin only `3.12`; `beautifulsoup4` is unpinned too. Collection's output can shift with the runner image.
 - **Unverified:** `luma` treats a start time without a trailing `Z` as UTC (kept as-is in TS).
 
-### `fetch_raw` / `proxy_session` / `fetch_page_text` — fixed in TS, still present in Python (production: Collection)
+### `fetch_raw` / `proxy_session` / `fetch_page_text` — fixed in TS, still present in Python (rollback path: Collection)
 
 - **Mojibake in every Meetup source (confirmed live 2026-10-09):** Meetup serves its iCal feeds as `text/calendar` with no charset, and `requests` decodes any charset-less `text/*` body as ISO-8859-1. Every non-ASCII character in a Meetup title or description reaches `data/<week>/meetup-*.json` garbled (e.g. ☕ as `â\x98\x95`; 35 such sequences in `data/2026-10-05`), and from there Selection's input. `lib/http.ts` decodes with the declared charset, else UTF-8. On the same day's live pages, the TS fetch gave the same parsed events as the Python for every other source.
 - **Proxied relay (latent; matters only behind an egress proxy):** a redirect was followed by Chromium directly, bypassing the proxy, and cookies were never sent back on relayed requests, so a challenge relying on a clearance cookie could loop. The TS follows redirects in the relay and forwards cookies.
 
-### `collect_source` — fixed in TS, still present in Python (production: Collection)
+### `collect_source` — fixed in TS, still present in Python (rollback path: Collection)
 
 - **A total failure could be written as an empty "ok" source.** The "every request failed" guard counts fetched items, and two collectors add items that aren't data. gcal adds a `_gcal_meta` marker entry, and PFS adds a per-(venue, day) entry whose page is `null`. So a venue calendar whose API call failed, or a PFS run where all six renders failed, wrote zero events as success. The yield check's floors were the only backstop. The TS throws "every request failed" for both.
 - An inverted week window (`--week-end` before `--week-start`) made no requests and wrote an empty "ok" file, and an impossible date crashed with a traceback. The TS CLI rejects both with exit 2.
 - **One malformed response crashed the whole source:** a do215 page that isn't a JSON object, or a WXPN `X-WP-TotalPages` header that isn't a number. The TS records the do215 page as a failed request, and treats the WXPN header as "no further pages".
 - Live check (2026-10-09, week of 2026-10-12): every collector's output file was byte-identical to the Python's apart from `collected_at`, for do215 (660 events), Lightbox, PFS, Iffy Books and Wooden Shoe. WXPN failed the same way in both (see below).
 
-### `collect_week` — fixed in TS, still present in Python (production: Collection)
+### `collect_week` — fixed in TS, still present in Python (rollback path: Collection)
 
 - **Fixed in Python too (2026-12-25).** `collect_week.py` capped every fetch at 200,000 characters (`_MAX_FETCH_CHARS`), which cut cinéSPEAK's page before its first event (the 2026-10-12 "markup may have changed" failure) and hid r5's and phillygoth's later listings. It is now the same 5 MB runaway guard as `collectWeek`.
 - `--week-start` must be a Monday; the Python accepted any date.
@@ -112,10 +180,10 @@ affect the published report today. Each fix is listed in the TS parser's
 
 ### `spotify_playlist` — ported (Tier C)
 
-- **Wrong description on cross-month weeks (production, live today).** `playlist_description` formats only Monday's month, so a week spanning two months reads "September 28-4, 2026" (the playlists for 2026-08-31 and 2026-09-28 say this now), and over New Year one year covers both ends. The TS writes "September 28-October 4, 2026". Re-running a cross-month week rewrites its playlist description. **Python fix:** compare the months/years of Monday and Sunday.
+- **Wrong description on cross-month weeks (Python only; returns on a Presentation rollback).** `playlist_description` formats only Monday's month, so a week spanning two months reads "September 28-4, 2026" (the playlists for 2026-08-31 and 2026-09-28 say this now), and over New Year one year covers both ends. The TS writes "September 28-October 4, 2026". Re-running a cross-month week rewrites its playlist description. **Python fix:** compare the months/years of Monday and Sunday.
 - **A rate-limit ban hangs the Python,** as with `spotify_lookup` (spotipy sleeps through any `Retry-After`): here it would sit inside the `try` that is meant to make failures non-fatal, so the report would never render. The TS stops at once, says so, and exits 0 without a playlist link.
 - Calls go through `lib/spotifyHttp.ts` (shared with `spotifyLookup`): retries, a 10s timeout, a 401 refreshes the user token once. A POST (create, append) is never retried after a timeout or 5xx, since the server may have acted and a retry would duplicate it (spotipy retries 5xx on POST); only a 429 is. The token refresh in `common.getSpotifyUserClient` now has a 10s timeout, so a hung accounts.spotify.com can't hang the non-fatal step.
-- **Unverified live (by design, Tier C = dry-run only):** every write path (`POST /me/playlists`, `PUT /playlists/{id}`, `PUT`/`POST /playlists/{id}/items`) is checked only against a recording fake. Overflow adds send the documented `{"uris": [...]}` body where spotipy sent a bare array, and `GET /albums/{id}/tracks` has no trailing slash (spotipy's has one). The >100-track overflow path has also never run in production (the week of 2026-10-05 has 16 tracks). First live write: the Tier D cutover.
+- **Tier C checked every write path only against a recording fake** (`POST /me/playlists`, `PUT /playlists/{id}`, `PUT`/`POST /playlists/{id}/items`). Overflow adds send the documented `{"uris": [...]}` body where spotipy sent a bare array, and `GET /albums/{id}/tracks` has no trailing slash (spotipy's has one). The >100-track overflow path has also never run in production (the week of 2026-10-05 has 16 tracks). **Live since 2026-10-25:** create/replace has run every week on `ts` (e.g. 2026-12-20: "Playlist synced. 40 tracks from 16 artists"); the overflow path still has not.
 - Verified 2026-10-10: artist order, Top-3 flags, caps and playlist names are identical to the Python on all 11 committed weeks (`matchedArtists`/`capArtists`/`playlistName`); descriptions differ only on the two cross-month weeks.
 - Verified live 2026-10-14 (week of 2026-10-12, after the ban lifted): the Python's `collect_track_uris` and the TS's `collectTrackUris` returned the same 138 URIs, in the same order, for the same 50 capped artists. This also confirms that the two small request differences from spotipy (`country=US` on artist albums, no trailing slash on `albums/{id}/tracks`) change nothing in the results. Read-only: one run of each, about 150 requests apiece, no rate limit, no writes.
 
@@ -128,7 +196,7 @@ affect the published report today. Each fix is listed in the TS parser's
 - **The past-week guard is unchanged and ordered the same:** after the selections load, before events are built, before `--dry-run`, before any auth. All four incident-replay tests run with the service booby-trapped. `weekHasAlreadyBegun` is `monday < today` on Eastern dates (`todayEastern` in `lib/calendar.ts`); the "N day(s) ago" count is UTC-midnight date arithmetic.
 - End times are a wall-clock add, as Python's aware-datetime add is; the offset is that of the resulting wall time (an event at 11:30 PM on 10-31 ends at `2026-11-01T02:30:00-05:00`); a wall time in the spring-forward gap takes the offset from before the change, as Python's zoneinfo does (checked against it). A time must be `H:MM AM/PM` (Python's strptime also took a one-digit minute).
 - `lib/calendar.ts` now holds what `attendanceCheck` and `calendarCreate` share: the Eastern week window, `easternIso`, `todayEastern`, the paged `listWeekEvents` and the service types.
-- Verified 2026-10-10: `buildEvent` output (231 events) and skip warnings are identical to the Python's `build_event` on all 11 committed weeks, and the CLI's stdout and exit code are byte-identical to the Python's for all 11 weeks under `--dry-run --force-calendar`, `--dry-run` (the past-week refusal) and no flags. **Unverified live (by design):** the clear and insert calls are checked only against a recording fake. First live write: the Tier D cutover.
+- Verified 2026-10-10: `buildEvent` output (231 events) and skip warnings are identical to the Python's `build_event` on all 11 committed weeks, and the CLI's stdout and exit code are byte-identical to the Python's for all 11 weeks under `--dry-run --force-calendar`, `--dry-run` (the past-week refusal) and no flags. **Live since 2026-10-25:** clear and insert have run every week on `ts` (e.g. 2026-12-20: "Cleared 0 stale events, created 15 events").
 
 ### `oauth_bootstrap` and `spotify_oauth_bootstrap` — ported (Tier C)
 
@@ -141,7 +209,7 @@ One-time local consent tools, not pipeline stages. Both receive the browser redi
 
 ### Open gaps (not port bugs)
 
-- **cinéSPEAK also rate-limits (HTTP 429 on the 2026-09-21 and 2026-10-05 runs).** Independent of the cap above; a retry with backoff would cover it.
+- **cinéSPEAK also rate-limits (HTTP 429 on the 2026-09-21 and 2026-10-05 runs).** Independent of the cap above. #137 added retries with backoff in both stacks, honouring `Retry-After` up to 30 s.
 
 - **WXPN moved (fixed 2026-10-18):** `backend.xpn.org` stopped serving after the 2026-09-28 run (its TLS cert no longer covers the host and the origin answers "Unknown site"), so both stacks failed the same way. Both now read the Tribe Events API at `xpn.org/wp-json/tribe/events/v1/events`, which filters by date server-side (`per_page` caps at 50). The parser's input shape changed with it, so the old `wp/v2/event` fixture and its `acf.*` field handling are gone.
 
