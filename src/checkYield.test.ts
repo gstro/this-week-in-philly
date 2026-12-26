@@ -10,13 +10,15 @@
  * functions don't need disk I/O to exercise their logic.
  */
 
-import { readFileSync, readdirSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import {
   type Manifest,
   type SourceFile,
   NON_SOURCE_FILES,
+  checkHistoryDrop,
   checkManifestFileAgreement,
   checkNonDestructive,
   checkProvenance,
@@ -24,6 +26,8 @@ import {
   checkYieldFloor,
   collectIssues,
   formatReport,
+  loadHistory,
+  main,
 } from "./checkYield.js";
 
 const FIXTURES = join(import.meta.dirname, "..", "tests", "fixtures", "check_yield");
@@ -353,5 +357,114 @@ describe("real expected_yield.json sanity", () => {
     for (const quietSource of ["meetup-owasp", "meetup-ai-philly", "philly-shows", "r5-productions"]) {
       expect(expected.sources[quietSource]!.min_expected).toBe(0);
     }
+  });
+});
+
+describe("history-relative drop warning (warn-only)", () => {
+  /** One manifest per week, oldest first; "x" marks a failed week. */
+  function weeks(series: Record<string, (number | "x")[]>): Manifest[] {
+    const length = Object.values(series)[0]!.length;
+    return Array.from({ length }, (_, i) => ({
+      sources: Object.fromEntries(
+        Object.entries(series).map(([name, counts]) => [
+          name,
+          counts[i] === "x" ? { status: "failed" } : { status: "ok", events: counts[i] as number },
+        ]),
+      ),
+    }));
+  }
+  function dropWarnings(series: Record<string, (number | "x")[]>): Record<string, string> {
+    const all = weeks(series);
+    const manifest = all.pop()!;
+    return Object.fromEntries(checkHistoryDrop(manifest, all).map((i) => [i.source ?? "", i.message]));
+  }
+
+  it("warns on a small source low four weeks running", () => {
+    // philly-ask-a-punk from 2026-11-23: ~6 a week, then 1, 1, 2, 1.
+    expect(dropWarnings({ punk: [5, 8, 6, 10, 7, 2, 6, 5, 1, 1, 2, 1] })).toEqual({
+      punk: "wrote 1, 1, 2, 1 events in its last 4 ok weeks; its usual was 6 a week (from 8 earlier weeks)",
+    });
+  });
+
+  it("ignores one holiday week for a small source", () => {
+    // the-rotunda's Christmas week: 0 after a steady 6-7.
+    expect(dropWarnings({ rotunda: [6, 7, 6, 11, 6, 8, 6, 7, 8, 6, 3, 0] })).toEqual({});
+  });
+
+  it("warns on a big source at a third of usual in one week, not on Christmas week", () => {
+    const usual = [550, 660, 664, 683, 516, 583, 637, 443];
+    expect(Object.keys(dropWarnings({ do215: [...usual, 608, 590, 569, 150] }))).toEqual(["do215"]);
+    expect(dropWarnings({ do215: [...usual, 608, 590, 569, 267] })).toEqual({});
+  });
+
+  it("matches Python's median (mean of the middle two) in the message", () => {
+    expect(dropWarnings({ src: [5, 6, 5, 6, 5, 6, 5, 6, 0, 0, 0, 0] }).src).toContain("its usual was 5.5 a week");
+  });
+
+  it("skips a source whose usual is zero (philly-shows, a known limitation)", () => {
+    expect(dropWarnings({ shows: [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0] })).toEqual({});
+  });
+
+  it("needs enough ok history and leaves out failed weeks", () => {
+    expect(dropWarnings({ src: ["x", "x", "x", "x", "x", 6, 6, 6, 0, 0, 0, 0] })).toEqual({});
+    expect(Object.keys(dropWarnings({ src: ["x", "x", "x", "x", 6, 6, 6, 6, 0, 0, 0, 0] }))).toEqual(["src"]);
+  });
+
+  it("isn't hidden by a failed week in the run", () => {
+    const usual = Array<number>(8).fill(6);
+    expect(Object.keys(dropWarnings({ src: [...usual, 0, 0, "x", 0, 0] }))).toEqual(["src"]);
+    // A failed week isn't a zero: only two low ok weeks so far.
+    expect(dropWarnings({ src: [...usual, 0, "x", 0] })).toEqual({});
+  });
+
+  it("keeps warning while the source stays dead", () => {
+    // 20 weeks on, the zeros outnumber the good weeks but still aren't its usual.
+    const warnings = dropWarnings({ src: [...Array<number>(8).fill(6), ...Array<number>(20).fill(0)] });
+    expect(warnings.src).toMatch(/its usual was 6 a week \(from 23 earlier weeks\)$/);
+  });
+
+  it("ignores a failed current week", () => {
+    expect(dropWarnings({ src: [6, 6, 6, 6, 6, 6, 6, 6, 0, 0, 0, "x"] })).toEqual({});
+  });
+
+  it("loadHistory reads only earlier date-named weeks with a manifest", () => {
+    const data = mkdtempSync(join(tmpdir(), "check-yield-"));
+    for (const week of ["2026-01-05", "2026-01-12", "2026-01-19", "2026-01-26"]) {
+      mkdirSync(join(data, week));
+      writeFileSync(join(data, week, "_manifest.json"), JSON.stringify({ week }));
+    }
+    mkdirSync(join(data, "2026-01-01"));
+    writeFileSync(join(data, "expected_yield.json"), "{}");
+    expect(loadHistory(join(data, "2026-01-19")).map((m) => m.week)).toEqual(["2026-01-05", "2026-01-12"]);
+  });
+
+  describe("main", () => {
+    afterEach(() => {
+      vi.restoreAllMocks();
+      vi.unstubAllEnvs();
+    });
+
+    it.each([false, true])("never changes the exit code and writes the run summary (with an issue: %s)", (withIssue) => {
+      const tmp = mkdtempSync(join(tmpdir(), "check-yield-"));
+      const data = join(tmp, "data");
+      weeks({ src: [...Array<number>(8).fill(6), 0, 0, 0] }).forEach((manifest, i) => {
+        const dir = join(data, `2026-01-${String(i + 1).padStart(2, "0")}`);
+        mkdirSync(dir, { recursive: true });
+        writeFileSync(join(dir, "_manifest.json"), JSON.stringify(manifest));
+      });
+      const week = join(data, "2026-01-20");
+      mkdirSync(week);
+      writeFileSync(join(week, "_manifest.json"), JSON.stringify({ week: "2026-01-20", sources: { src: { status: "ok", events: 0 } } }));
+      writeFileSync(join(week, "src.json"), JSON.stringify({ events: withIssue ? [{}] : [] }));
+      writeFileSync(join(tmp, "expected.json"), "{}");
+      const summary = join(tmp, "summary.md");
+      vi.stubEnv("GITHUB_STEP_SUMMARY", summary);
+      const out: string[] = [];
+      vi.spyOn(console, "log").mockImplementation((line: string) => out.push(line));
+
+      expect(main([week, "--expected", join(tmp, "expected.json")])).toBe(withIssue ? 1 : 0);
+      expect(out).toContainEqual(expect.stringMatching(/^::warning::check_yield: 2026-01-20 \[src\] wrote 0, 0, 0, 0 events/));
+      expect(readFileSync(summary, "utf8")).toContain("- **src** wrote 0, 0, 0, 0 events");
+    });
   });
 });

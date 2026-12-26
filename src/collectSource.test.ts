@@ -27,7 +27,7 @@ import {
 import { ParseError } from "./eventParsers/index.js";
 import { fetchPageText } from "./fetchPageText.js";
 import { dayPagePayload } from "./lib/devalueTestUtil.js";
-import { HttpError, get } from "./lib/http.js";
+import { HttpError, RateLimitedError, get } from "./lib/http.js";
 
 vi.mock("./lib/http.js", async (importActual) => ({ ...(await importActual<object>()), get: vi.fn() }));
 vi.mock("./fetchPageText.js", () => ({ fetchPageText: vi.fn() }));
@@ -108,6 +108,15 @@ describe("do215", () => {
     expect(failed).toEqual([]);
   });
 
+  it("zero-pads a single-digit month (Do215 redirects 2027/1/1) but not the day", async () => {
+    const jan1 = "https://do215.com/events/2027/01/1/__data.json";
+    const requested = serve({ [jan1]: dayPagePayload([do215Event(1, "2027-01-01")], 1, "2027-01-01") });
+    const { events, failed } = await collectDo215("2027-01-01", "2027-01-01");
+    expect(requested).toEqual([jan1]);
+    expect(events).toHaveLength(1);
+    expect(failed).toEqual([]);
+  });
+
   it(`stops at ${String(MAX_PAGES_PER_DAY)} pages a day and records the truncation`, async () => {
     const routes: Record<string, Canned> = {};
     for (let page = 1; page <= MAX_PAGES_PER_DAY + 2; page++) {
@@ -143,6 +152,17 @@ describe("do215", () => {
       `${base}?page=2 (HTTP 503 Service Unavailable for ${base}?page=2)`,
       expect.stringContaining(`${base}?page=3 (response isn't a SvelteKit data payload`) as unknown as string,
     ]);
+  });
+
+  it("stops asking do215 after a Retry-After over the cap, keeping what it has", async () => {
+    const requested = serve({
+      [base]: dayPagePayload([do215Event(1, "2026-10-12")], 1),
+      [dayUrl(13)]: new RateLimitedError("wait 120"),
+    });
+    const { events, failed } = await collectDo215("2026-10-12", "2026-10-15");
+    expect(requested).toEqual([base, dayUrl(13)]);
+    expect(events.map((event) => event.title)).toEqual(["Event 1"]);
+    expect(failed).toEqual([`${dayUrl(13)} (wait 120)`]);
   });
 
   it("throws when every request failed instead of returning nothing", async () => {
@@ -190,6 +210,13 @@ describe("wxpn", () => {
     expect(requested).toEqual([page(1)]);
   });
 
+  it("stops paging after a Retry-After over the cap", async () => {
+    const requested = serve({ [page(1)]: body(3), [page(2)]: new RateLimitedError("wait 120") });
+    // Page 1 had no events, so nothing was collected: the source fails as a whole.
+    await expect(collectWxpn("2026-10-19", "2026-10-25")).rejects.toThrow(/every request failed \(1 attempted\).*page=2.*wait 120/);
+    expect(requested).toEqual([page(1), page(2)]);
+  });
+
   it("a page without an events array counts as a failed request", async () => {
     serve({ [page(1)]: { code: "rest_no_route" } });
     await expect(collectWxpn("2026-10-19", "2026-10-25")).rejects.toThrow(/every request failed .*expected a JSON object with an 'events' array/);
@@ -209,6 +236,14 @@ describe("lightbox", () => {
     const { failed } = await collectLightbox("2026-10-12", "2026-10-18");
     expect(requested).toEqual([home, a, b]);
     expect(failed).toEqual([`${a} (timeout)`]);
+  });
+
+  it("stops fetching detail pages after a Retry-After over the cap, keeping every film", async () => {
+    const [a, b, c] = ["a", "b", "c"].map((slug) => `https://www.lightboxfilmcenter.org/event-details/${slug}`) as [string, string, string];
+    const requested = serve({ [home]: index([a, b, c]), [a]: new RateLimitedError("wait 120") });
+    const { failed } = await collectLightbox("2026-10-12", "2026-10-18");
+    expect(requested).toEqual([home, a]);
+    expect(failed).toEqual([`${a} (wait 120)`]);
   });
 
   it("a failed index fetch is a ParseError", async () => {

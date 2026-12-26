@@ -17,6 +17,7 @@
  */
 
 import { type Event, type EventParser, ParseError, collectRecords, formatTime, inWeek, isoDate, makeEvent } from "./base.js";
+import { RateLimitedError } from "../lib/http.js";
 import { parseVEvents, unescapeText } from "./ical.js";
 
 export const NO_VENUE = "(venue not listed)";
@@ -95,6 +96,7 @@ export async function enrichVenues(events: Event[], fetchPage: (url: string) => 
       found = venueFromEventPage(await fetchPage(event.url), event.url);
     } catch (err) {
       failed.push(`${event.url} (${err instanceof Error ? err.name : "Error"})`);
+      if (err instanceof RateLimitedError) break; // stop asking Meetup; the rest stay NO_VENUE
       continue;
     }
     if (found) {

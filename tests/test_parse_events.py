@@ -19,6 +19,7 @@ incident this guards against.
 """
 
 import datetime
+import gzip
 import json
 import sys
 from pathlib import Path
@@ -42,6 +43,7 @@ from event_parsers import r5_productions as r5_productions_parser
 from event_parsers import the_rotunda as the_rotunda_parser
 from event_parsers import wxpn as wxpn_parser
 from event_parsers.base import resolve_year
+from proxy_session import RateLimitedError
 
 FIXTURES_DIR = Path(__file__).resolve().parent / "fixtures" / "parse_events"
 WEEK_START = datetime.date(2026, 7, 20)
@@ -237,6 +239,42 @@ def test_philly_shows_returns_empty_on_the_sites_own_confirmed_empty_marker() ->
     assert events == []
 
 
+def test_philly_shows_reads_the_hero_slider() -> None:
+    """Regression: the page published 2026-09-07 (still live, byte-identical,
+    on 2026-12-25) featured its October 10 show only in the hero slider, so
+    the 2026-10-05 week collected 0 from it."""
+    html = gzip.decompress((FIXTURES_DIR / "real" / "philly-shows.html.gz").read_bytes()).decode()
+    events = philly_shows_parser.parse(html, datetime.date(2026, 10, 5), datetime.date(2026, 10, 11))
+    assert [(e["date"], e["time"], e["title"]) for e in events] == [
+        ("2026-10-10", "1:00 PM", "Missing Link, King Nine, Criminal Instinct, Morning Again and more!")
+    ]
+    assert events[0]["venue"].startswith("Warehouse on Watts - The Loft")
+    assert events[0]["url"].startswith("https://www.tixr.com/")
+    # The site lists nothing for New Year's week.
+    assert philly_shows_parser.parse(html, datetime.date(2026, 12, 28), datetime.date(2027, 1, 3)) == []
+
+
+def test_philly_shows_reads_the_hero_when_the_main_list_is_empty() -> None:
+    events = philly_shows_parser.parse(
+        _read("philly-shows-empty-collection.html"), datetime.date(2026, 10, 12), datetime.date(2026, 10, 18)
+    )
+    assert [(e["date"], e["title"]) for e in events] == [("2026-10-15", "Bayway at Upper Darby American Legion Post 214")]
+
+
+def test_philly_shows_drops_a_hero_that_repeats_a_showblock() -> None:
+    hero = '<div class="herotext"><div class="datevenue"><div>July 21, 2026 7:00 PM</div><div>|</div><div>Bonks Bar</div></div><h1>Liberty &amp; Justice, XL Bully, The Uprise</h1></div>'
+    events = philly_shows_parser.parse(hero + _read("philly-shows.html"), WEEK_START, WEEK_END)
+    assert len(events) == 1
+    assert events[0]["cost"] == "$20"
+
+
+def test_philly_shows_keeps_an_early_and_a_late_show() -> None:
+    show = '<div class="showblock"><h3>Same Band</h3><p class="showdatevenue">July 21, 2026 {}</p><p class="showdatevenue">Bonks Bar</p></div>'
+    hero = '<div class="herotext"><div class="datevenue"><div>July 21, 2026 6:00 PM</div><div>|</div><div>Bonks Bar</div></div><h1>Same Band</h1></div>'
+    events = philly_shows_parser.parse(show.format("6:00 PM") + show.format("9:30 PM") + hero, WEEK_START, WEEK_END)
+    assert [e["time"] for e in events] == ["6:00 PM", "9:30 PM"]
+
+
 # ---------------------------------------------------------------------------
 # the-rotunda
 # ---------------------------------------------------------------------------
@@ -306,6 +344,20 @@ def test_philly_ask_a_punk_uses_correct_offset_across_the_edt_est_transition() -
     assert len(est_events) == 1
     assert est_events[0]["date"] == "2026-11-15"
     assert est_events[0]["time"] == "3:00 PM"  # 20:00 UTC - 5h (EST) -- was 4:00 PM under the old hardcoded offset
+
+
+def test_philly_ask_a_punk_live_capture_2026_12_25() -> None:
+    """The whole live /api/events response on 2026-12-25: every upcoming event
+    the instance had. Three fall in New Year's week, including a multidate
+    fest; none in the week of 2026-12-21."""
+    raw = _read("philly-ask-a-punk-2026-12-25.json")
+    events = philly_ask_a_punk_parser.parse(raw, datetime.date(2026, 12, 28), datetime.date(2027, 1, 3))
+    assert [(e["date"], e["time"]) for e in events] == [
+        ("2026-12-31", "6:00 PM"), ("2026-12-31", "7:00 PM"), ("2027-01-02", "6:30 PM")
+    ]
+    assert events[0]["title"] == "MUTATED MESS - 3 Days of Punk, Peace & Parties"
+    assert philly_ask_a_punk_parser.parse(raw, datetime.date(2026, 12, 21), datetime.date(2026, 12, 27)) == []
+    assert len(philly_ask_a_punk_parser.parse(raw, datetime.date(2026, 12, 21), datetime.date(2027, 12, 31))) == 6
 
 
 # ---------------------------------------------------------------------------
@@ -436,6 +488,19 @@ def test_meetup_enrich_venues_fills_unknowns_and_reports_failures() -> None:
     assert events[1]["venue"] == "(venue not listed)"
     assert events[2]["venue"] == "PhilaMOCA"
     assert failed == [f"{bad} (OSError)"]
+
+
+def test_meetup_enrich_venues_stops_after_a_retry_after_over_the_cap() -> None:
+    urls = [f"https://www.meetup.com/g/events/{n}/" for n in (1, 2, 3)]
+    events = [{"venue": "(venue not listed)", "url": url} for url in urls]
+    asked: list[str] = []
+
+    def fetch(url: str) -> str:
+        asked.append(url)
+        raise RateLimitedError("wait 120")
+
+    assert meetup_parser.enrich_venues(events, fetch) == [f"{urls[0]} (RateLimitedError)"]
+    assert asked == [urls[0]]
 
 
 def test_meetup_unescapes_ical_commas_in_location() -> None:
@@ -692,6 +757,18 @@ def test_wxpn_empty_list_is_not_an_error() -> None:
 
 CINESPEAK_WEEK_START = datetime.date(2026, 8, 3)
 CINESPEAK_WEEK_END = datetime.date(2026, 8, 9)
+
+
+def test_cinespeak_live_capture_2026_12_25() -> None:
+    """The live event list on 2026-12-25 (trimmed): seven screenings, the first
+    on 2027-01-12, so New Year's week is genuinely empty, not a parse miss."""
+    html = _read("cinespeak-2026-12-25.html")
+    assert cinespeak_parser.parse(html, datetime.date(2026, 12, 28), datetime.date(2027, 1, 3)) == []
+    events = cinespeak_parser.parse(html, datetime.date(2026, 12, 21), datetime.date(2027, 12, 31))
+    assert len(events) == 7
+    assert (events[0]["date"], events[0]["time"]) == ("2027-01-12", "7:00 PM")
+    assert events[0]["title"] == "A City in the Forest *Philadelphia Premiere*"
+    assert events[0]["venue"]
 
 
 def test_cinespeak_filters_to_target_week() -> None:

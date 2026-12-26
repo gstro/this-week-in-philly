@@ -45,7 +45,7 @@ import { parseArgs } from "node:util";
 
 import { type Event, PARSERS, ParseError, decodeDo215DayPage, parseLightboxIndex } from "./eventParsers/index.js";
 import { fetchPageText } from "./fetchPageText.js";
-import { errorMessage, get, readText } from "./lib/http.js";
+import { RateLimitedError, errorMessage, get, readText } from "./lib/http.js";
 import { writeJsonAsciiEscaped } from "./lib/json.js";
 
 export interface Collected {
@@ -105,9 +105,11 @@ export function addDays(date: string, days: number): string {
 export async function collectDo215(weekStart: string, weekEnd: string): Promise<Collected> {
   const events: unknown[] = [];
   const failed: string[] = [];
-  for (const day of datesBetween(weekStart, weekEnd)) {
+  days: for (const day of datesBetween(weekStart, weekEnd)) {
     const [year, month, dayOfMonth] = day.split("-").map(Number) as [number, number, number];
-    const base = `https://do215.com/events/${String(year)}/${String(month)}/${String(dayOfMonth)}/__data.json`;
+    // Month is zero-padded: an unpadded one (2027/1/1) answers 200 with a SvelteKit
+    // {"type":"redirect"} payload instead of data (seen 2026-12-25). The day stays unpadded.
+    const base = `https://do215.com/events/${String(year)}/${String(month).padStart(2, "0")}/${String(dayOfMonth)}/__data.json`;
     let totalPages = 1;
     for (let page = 1; page <= Math.min(totalPages, MAX_PAGES_PER_DAY); page++) {
       const url = page === 1 ? base : `${base}?page=${String(page)}`;
@@ -121,6 +123,8 @@ export async function collectDo215(weekStart: string, weekEnd: string): Promise<
         }
       } catch (err) {
         failed.push(failure(url, err));
+        // The host asked for a longer wait than a run spends: stop asking, keep what we have.
+        if (err instanceof RateLimitedError) break days;
       }
     }
   }
@@ -147,6 +151,7 @@ export async function collectWxpn(weekStart: string, weekEnd: string): Promise<C
       totalPages = Number.isInteger(count) && count > 0 ? count : page;
     } catch (err) {
       failed.push(failure(url, err));
+      if (err instanceof RateLimitedError) break;
     }
   }
   if (records.length === 0 && failed.length > 0) throw allFailed(failed);
@@ -170,14 +175,19 @@ export async function collectLightbox(weekStart: string, weekEnd: string): Promi
   }
   const failed: string[] = [];
   const entries = [];
+  let rateLimited = false;
   for (const { title, href } of candidates) {
     let detailHtml: string | null = null;
-    try {
-      detailHtml = await readText(await get(href));
-    } catch (err) {
-      // One detail page failing mustn't lose the others; the parser keeps
-      // the index's title for it.
-      failed.push(failure(href, err));
+    // Once rate-limited, the remaining pages aren't asked for; their events keep the index's title.
+    if (!rateLimited) {
+      try {
+        detailHtml = await readText(await get(href));
+      } catch (err) {
+        // One detail page failing mustn't lose the others; the parser keeps
+        // the index's title for it.
+        failed.push(failure(href, err));
+        rateLimited = err instanceof RateLimitedError;
+      }
     }
     entries.push({ title, href, detail_html: detailHtml });
   }

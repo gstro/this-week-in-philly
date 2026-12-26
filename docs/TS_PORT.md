@@ -64,7 +64,6 @@ The planned exit criterion ("two clean weeks of both") was first met by the week
 3. **`_playlist.json` orphan.** `NON_SOURCE_FILES` in `scripts/check_yield.py` lacks `_playlist.json` (added to `src/checkYield.ts` in e846cbd). Python `check_yield` therefore reports an orphan file on every published week. A new week has no playlist yet, so this only bites when a published week's manifest is re-checked, for example when `collection-check.yml` runs after a re-collect.
 4. **`collectWeek --merge`** (06ef763), which re-collects named sources into an existing week, has no Python equivalent. It is a local CLI flag; `collection.yml` has no input for it.
 5. **Calendar clear deletes while paging** (`clear_target_week` in `scripts/calendar_create.py`, see `calendar_create` below). #138 fixed it in both stacks; the late-event deletion below is still open.
-6. **200,000-character fetch cap** (`scripts/collect_week.py`, see `collect_week` below). Open PR #135.
 
 The older "still present in Python" bugs in the sections below also return on a rollback. The ones most likely to show:
 - the dead Ask A Punk links and Meetup mojibake (Collection);
@@ -101,7 +100,7 @@ Each stage switches on its own and needs no PR (`docs/DEV_ENVIRONMENT.md`, "Pipe
 
 What a rollback leaves behind:
 - **Presentation → `python`: should work, with the known bugs.** This rests on the commit audit above (every post-cutover Presentation change landed in both stacks), plus one offline check: on 2026-12-25 the Python `merge_selections.py` wrote a `_selections.json` for the week of 2026-12-21 identical to the committed TS one, and `check_selection.py` passed it. Nothing has re-run the whole Python Presentation since 2026-10-18. It reads the same `data/<week>/` files the TS wrote, and `_playlist.json` is reused by id. Expect item 5, the Python-only bugs listed above (the coming week's playlist description will be wrong), and a byte-level diff in `docs/weeks/<week>.html` that still parses to the same page (`node dist/compareHtml.js`).
-- **Collection → `python`: not usable today.** Do215 fails and the run stays green (items 1 and 2). `collection-check.yml` switches to the Python `check_yield` along with it (item 3), and the 200k cap (item 6) cuts cinéSPEAK's page before its first event, as on 2026-10-12. Until items 1–3 are fixed in Python, fix a broken TS Collection forward (a PR, then re-dispatch on `ts`; one failed source can be re-collected into the week locally with `node dist/collectWeek.js --week-start <monday> --only <source> --merge`) rather than rolling back.
+- **Collection → `python`: not usable today.** Do215 fails and the run stays green (items 1 and 2). `collection-check.yml` switches to the Python `check_yield` along with it (item 3). Until items 1–3 are fixed in Python, fix a broken TS Collection forward (a PR, then re-dispatch on `ts`; one failed source can be re-collected into the week locally with `node dist/collectWeek.js --week-start <monday> --only <source> --merge`) rather than rolling back.
 
 ## Known bugs reproduced by the port
 
@@ -168,7 +167,7 @@ Python bugs would reach the published report on a Collection rollback. Each fix 
 
 ### `collect_week` — fixed in TS, still present in Python (rollback path: Collection)
 
-- **cinéSPEAK will now fail every week it isn't rate-limited** (until #135 lifts the cap; drop this entry when it merges). `collect_week.py` caps every fetch at 200,000 characters (`_MAX_FETCH_CHARS`, a leftover from printing feeds for a model). The page grew past that between the 2026-10-07 capture (~200,000 characters, every event inside the cap) and 2026-10-09 (~368,000, first event block ~270,000 in). Under the cap the parser sees no events and reports "markup may have changed". No committed run has hit this yet: earlier runs were either ok or 429s. The cap also hides r5's and phillygoth's later listings (r5: 17 of 45 events through December survive; phillygoth: 40 of 89), though both list soonest-first, so their target week is intact today. `collectWeek` parses whole pages. **Python fix:** pass no cap, or a far larger one, in `collect_simple`/`collect_rotunda`.
+- **Fixed in Python too (2026-12-25).** `collect_week.py` capped every fetch at 200,000 characters (`_MAX_FETCH_CHARS`), which cut cinéSPEAK's page before its first event (the 2026-10-12 "markup may have changed" failure) and hid r5's and phillygoth's later listings. It is now the same 5 MB runaway guard as `collectWeek`.
 - `--week-start` must be a Monday; the Python accepted any date.
 - Live check (2026-10-09, week of 2026-10-12): both full runs gave the same manifest, 20/22 ok (cinéSPEAK and WXPN failed; they differed only in WXPN's error text). 14 source files were byte-identical apart from `collected_at`. The other 7 that succeeded differed only by documented parser fixes (the Ask A Punk `/event/` links, Meetup mojibake, whitespace normalisation). With the cap removed, cinéSPEAK returned 2 events for the week.
 
@@ -190,7 +189,7 @@ Python bugs would reach the published report on a Collection rollback. Each fix 
 
 ### `calendar_create` — ported (Tier C)
 
-- **Clearing could skip events (production).** `clear_target_week` deletes each page's events while still following `nextPageToken`; deleting shifts what the next page returns, so a week with more than one page of events can leave some behind. A normal week is 21 events (one page), so it hasn't bitten. The TS lists every id across all pages first, then deletes. **Python fix:** the same.
+- **Clearing could skip events — fixed in Python 2026-12-25.** `clear_target_week` deleted each page's events while still following `nextPageToken`; deleting shifts what the next page returns, so a week with more than one page of events could leave some behind. A normal week is 21 events (one page), so it never bit. The TS never reproduced this: it lists every id across all pages first, then deletes, and the Python now does the same (test: a fake whose pages shift on delete).
 - **Clearing deleted last week's late events (production, inherited).** `events.list` returns every event overlapping the window, so a Sunday-night event running past midnight into Monday is deleted by the on-schedule run, taking its attendance signal with it. The TS skips events that started before the week. **Python fix:** the same.
 - A delete answered 404/410 (already gone, or a retried delete whose first attempt landed) counts as deleted; the Python crashed mid-clear.
 - **Retries:** googleapis retries list and delete on 5xx/429 (gaxios defaults, verified in `retry.js`) and never retries `events.insert` (POST), so a timeout can't create a duplicate entry. googleapiclient retried nothing.
@@ -210,7 +209,7 @@ One-time local consent tools, not pipeline stages. Both receive the browser redi
 
 ### Open gaps (not port bugs)
 
-- **cinéSPEAK also rate-limits (HTTP 429 on the 2026-09-21 and 2026-10-05 runs).** Independent of the cap above; a retry with backoff would cover it (open PR #137, both stacks).
+- **cinéSPEAK also rate-limits (HTTP 429 on the 2026-09-21 and 2026-10-05 runs).** Independent of the cap above. #137 added retries with backoff in both stacks, honouring `Retry-After` up to 30 s.
 
 - **WXPN moved (fixed 2026-10-18):** `backend.xpn.org` stopped serving after the 2026-09-28 run (its TLS cert no longer covers the host and the origin answers "Unknown site"), so both stacks failed the same way. Both now read the Tribe Events API at `xpn.org/wp-json/tribe/events/v1/events`, which filters by date server-side (`per_page` caps at 50). The parser's input shape changed with it, so the old `wp/v2/event` fixture and its `acf.*` field handling are gone.
 

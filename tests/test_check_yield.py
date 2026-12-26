@@ -10,19 +10,24 @@ disk I/O to exercise their logic.
 """
 
 import json
+import subprocess
 import sys
 from pathlib import Path
+
+import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 from check_yield import (
     NON_SOURCE_FILES,
+    check_history_drop,
     check_manifest_file_agreement,
     check_non_destructive,
     check_provenance,
     check_yield_floor,
     collect_issues,
     format_report,
+    load_history,
 )
 
 FIXTURES = Path(__file__).parent / "fixtures" / "check_yield"
@@ -242,3 +247,104 @@ def test_real_expected_yield_file_is_well_formed_and_exempts_known_quiet_sources
 
     for quiet_source in ["meetup-owasp", "meetup-ai-philly", "philly-shows", "r5-productions"]:
         assert expected["sources"][quiet_source]["min_expected"] == 0
+
+
+# --- History-relative drop warning (warn-only) ---
+
+
+def _weeks(**series: list[int | str]) -> list[dict]:
+    """One manifest per week, oldest first; "x" marks a failed week."""
+    length = len(next(iter(series.values())))
+    return [
+        {
+            "sources": {
+                name: {"status": "failed"} if counts[i] == "x" else {"status": "ok", "events": counts[i]}
+                for name, counts in series.items()
+            }
+        }
+        for i in range(length)
+    ]
+
+
+def _drop_warnings(**series: list[int | str]) -> dict[str, str]:
+    *history, manifest = _weeks(**series)
+    return {i.source or "": i.message for i in check_history_drop(manifest, history)}
+
+
+def test_history_drop_warns_on_small_source_low_four_weeks_running() -> None:
+    # philly-ask-a-punk from 2026-11-23: ~6 a week, then 1, 1, 2, 1.
+    warnings = _drop_warnings(punk=[5, 8, 6, 10, 7, 2, 6, 5, 1, 1, 2, 1])
+    assert warnings == {"punk": "wrote 1, 1, 2, 1 events in its last 4 ok weeks; its usual was 6 a week (from 8 earlier weeks)"}
+
+
+def test_history_drop_ignores_one_holiday_week_for_small_source() -> None:
+    # the-rotunda's Christmas week: 0 after a steady 6-7.
+    assert _drop_warnings(rotunda=[6, 7, 6, 11, 6, 8, 6, 7, 8, 6, 3, 0]) == {}
+
+
+def test_history_drop_big_source_warns_on_one_week_at_a_third() -> None:
+    usual = [550, 660, 664, 683, 516, 583, 637, 443]
+    assert _drop_warnings(do215=[*usual, 608, 590, 569, 150]).keys() == {"do215"}
+    # Christmas week 2026-12-21 (267, 0.44 of usual) stays quiet.
+    assert _drop_warnings(do215=[*usual, 608, 590, 569, 267]) == {}
+
+
+def test_history_drop_skips_source_whose_usual_is_zero() -> None:
+    # philly-shows: 0 since 2026-08-31, so a 0 is its usual (known limitation).
+    assert _drop_warnings(shows=[0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]) == {}
+
+
+def test_history_drop_needs_enough_ok_history_and_leaves_out_failed_weeks() -> None:
+    assert _drop_warnings(src=["x", "x", "x", "x", "x", 6, 6, 6, 0, 0, 0, 0]) == {}
+    assert _drop_warnings(src=["x", "x", "x", "x", 6, 6, 6, 6, 0, 0, 0, 0]).keys() == {"src"}
+
+
+def test_history_drop_is_not_hidden_by_a_failed_week_in_the_run() -> None:
+    usual = [6] * 8
+    assert _drop_warnings(src=[*usual, 0, 0, "x", 0, 0]).keys() == {"src"}
+    # A failed week isn't a zero: only two low ok weeks so far.
+    assert _drop_warnings(src=[*usual, 0, "x", 0]) == {}
+
+
+def test_history_drop_keeps_warning_while_the_source_stays_dead() -> None:
+    # 20 weeks on, the zeros outnumber the good weeks but still aren't its usual.
+    assert _drop_warnings(src=[6] * 8 + [0] * 20)["src"].endswith("its usual was 6 a week (from 23 earlier weeks)")
+
+
+def test_history_drop_ignores_failed_current_week() -> None:
+    assert _drop_warnings(src=[6, 6, 6, 6, 6, 6, 6, 6, 0, 0, 0, "x"]) == {}
+
+
+def test_load_history_reads_only_earlier_date_named_weeks(tmp_path: Path) -> None:
+    for week in ["2026-01-05", "2026-01-12", "2026-01-19", "2026-01-26"]:
+        (tmp_path / week).mkdir()
+        (tmp_path / week / "_manifest.json").write_text(json.dumps({"week": week}))
+    (tmp_path / "2026-01-01").mkdir()  # no manifest
+    (tmp_path / "expected_yield.json").write_text("{}")
+    assert [m["week"] for m in load_history(tmp_path / "2026-01-19")] == ["2026-01-05", "2026-01-12"]
+
+
+@pytest.mark.parametrize("with_issue", [False, True])
+def test_history_warning_never_changes_exit_code_and_goes_to_run_summary(tmp_path: Path, with_issue: bool) -> None:
+    data = tmp_path / "data"
+    history = _weeks(src=[6] * 8 + [0, 0, 0])
+    for i, manifest in enumerate(history):
+        (data / f"2026-01-{i + 1:02d}").mkdir(parents=True)
+        (data / f"2026-01-{i + 1:02d}" / "_manifest.json").write_text(json.dumps(manifest))
+    week = data / "2026-01-20"
+    week.mkdir()
+    (week / "_manifest.json").write_text(json.dumps({"week": "2026-01-20", "sources": {"src": {"status": "ok", "events": 0}}}))
+    (week / "src.json").write_text(json.dumps({"events": [{}] if with_issue else []}))
+    expected = tmp_path / "expected.json"
+    expected.write_text("{}")
+    summary = tmp_path / "summary.md"
+
+    script = Path(__file__).resolve().parent.parent / "scripts" / "check_yield.py"
+    result = subprocess.run(
+        [sys.executable, str(script), str(week), "--expected", str(expected)],
+        capture_output=True, text=True, check=False, env={"GITHUB_STEP_SUMMARY": str(summary), "PATH": ""},
+    )
+
+    assert result.returncode == (1 if with_issue else 0)
+    assert "::warning::check_yield: 2026-01-20 [src] wrote 0, 0, 0, 0 events" in result.stdout
+    assert "- **src** wrote 0, 0, 0, 0 events" in summary.read_text()

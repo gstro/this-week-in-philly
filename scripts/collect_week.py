@@ -54,6 +54,7 @@ import common
 from event_parsers import PARSERS, ParseError
 from event_parsers import meetup as meetup_parser
 from fetch_raw import fetch_raw
+from proxy_session import time_budget
 
 # (output filename stem, source name, URL, parser key)
 # URLs and per-source reasoning live in philadelphia-sources/SKILL.md.
@@ -96,9 +97,14 @@ COLLECTOR_SOURCES: list[tuple[str, str, str]] = [
     # _GCAL_CALENDARS comment and philadelphia-sources/SKILL.md.
 ]
 
-_MAX_FETCH_CHARS = 200_000
+# A runaway guard only, as in collectWeek.ts (5 MB). It was 200,000, which
+# cut cinéSPEAK's page (~330,000 chars, first event ~268,000 in) before any
+# event, so the parser saw none (the 2026-10-12 ParseError).
+_MAX_FETCH_CHARS = 5_000_000
 # A Meetup event page is ~110 KB; truncating it would cut off __NEXT_DATA__.
 _MAX_PAGE_CHARS = 1_000_000
+# Same reason and value as collectWeek.ts's SOURCE_BUDGET_MS.
+_SOURCE_BUDGET_S = 10 * 60
 
 
 def _write_source(out_dir: Path, stem: str, source_name: str, events: list[dict]) -> None:
@@ -243,14 +249,18 @@ def main() -> None:
         if only and stem not in only:
             continue
         try:
-            record_ok(stem, collect_simple(out_dir, stem, source_name, url, parser_key, week_start, week_end))
+            with time_budget(_SOURCE_BUDGET_S):
+                count = collect_simple(out_dir, stem, source_name, url, parser_key, week_start, week_end)
+            record_ok(stem, count)
         except Exception as exc:  # noqa: BLE001 -- per-source isolation is the whole point
             record_failed(stem, source_name, exc)
 
     # --- the-rotunda (needs context_date, may span two months) ---------------
     if not only or "the-rotunda" in only:
         try:
-            record_ok("the-rotunda", collect_rotunda(out_dir, week_start, week_end))
+            with time_budget(_SOURCE_BUDGET_S):
+                count = collect_rotunda(out_dir, week_start, week_end)
+            record_ok("the-rotunda", count)
         except Exception as exc:  # noqa: BLE001
             record_failed("the-rotunda", "The Rotunda", exc)
 
@@ -259,7 +269,8 @@ def main() -> None:
         if only and stem not in only:
             continue
         try:
-            count, failed_requests = collect_meetup(out_dir, stem, source_name, slug, week_start, week_end)
+            with time_budget(_SOURCE_BUDGET_S):
+                count, failed_requests = collect_meetup(out_dir, stem, source_name, slug, week_start, week_end)
             record_ok(stem, count, partial_failure_note(failed_requests))
         except Exception as exc:  # noqa: BLE001
             record_failed(stem, source_name, exc)
@@ -269,9 +280,10 @@ def main() -> None:
         if only and stem not in only:
             continue
         try:
-            count, failed_requests = collect_via_collector(
-                out_dir, stem, source_name, key, week_start, week_end
-            )
+            with time_budget(_SOURCE_BUDGET_S):
+                count, failed_requests = collect_via_collector(
+                    out_dir, stem, source_name, key, week_start, week_end
+                )
             record_ok(stem, count, partial_failure_note(failed_requests))
         except Exception as exc:  # noqa: BLE001
             record_failed(stem, source_name, exc)

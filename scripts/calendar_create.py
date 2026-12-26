@@ -133,7 +133,8 @@ def week_has_already_begun(monday: date, today: date | None = None) -> bool:
 def clear_target_week(service: "CalendarResource", calendar_id: str, monday: date) -> int:
     start = datetime.combine(monday, datetime.min.time(), tzinfo=EASTERN)
     end = start + timedelta(days=7)
-    deleted = 0
+    # Every id first: deleting while following the page token shifts the pages and can skip events.
+    ids: list[str] = []
     page_token = None
     while True:
         result = (
@@ -147,13 +148,13 @@ def clear_target_week(service: "CalendarResource", calendar_id: str, monday: dat
             )
             .execute()
         )
-        for event in result.get("items", []):
-            service.events().delete(calendarId=calendar_id, eventId=event["id"]).execute()
-            deleted += 1
+        ids.extend(event["id"] for event in result.get("items", []))
         page_token = result.get("nextPageToken")
         if not page_token:
             break
-    return deleted
+    for event_id in ids:
+        service.events().delete(calendarId=calendar_id, eventId=event_id).execute()
+    return len(ids)
 
 
 def main() -> None:

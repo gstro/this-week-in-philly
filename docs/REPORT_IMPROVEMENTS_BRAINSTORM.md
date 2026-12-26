@@ -21,11 +21,13 @@
 >   to `.claude/skills/philadelphia-sources/SKILL.md`, which §1's constraint #2 and
 >   several `[spec change]` tags below still cite as live.
 >
-> The largest still-open item is the rest of **#29**: the light theme does not clear
-> WCAG AA. That is deliberately its own slice — `--gold` is knowingly at 1.96:1 on the
-> light paper (which is *why* the Week in Numbers per-row count labels are mandatory),
-> and `--stat-bar` was re-stepped to hold ≥15 ΔE from it, so neither token moves without
-> re-doing those measurements.
+> The rest of **#29** (the light theme's WCAG AA contrast) has also shipped. The muted
+> greys were stepped down to clear 4.5:1 on the paper, and the focus ring got its own
+> `--focus-ring` token. `--gold` and `--stat-bar` did **not** move. `--gold` is still
+> knowingly at 1.96:1 on the light paper (which is *why* the Week in Numbers per-row
+> count labels are mandatory), and `--stat-bar` was re-stepped to hold ≥15 ΔE from it,
+> so neither token moves without re-doing those measurements. Correction to #29 below:
+> `.pick-why` (`#999` on `#1c1c1c`) measures 5.98:1, not ~3.5:1, so it always passed.
 >
 > This doc otherwise still reflects real, load-bearing analysis (the density/cap
 > reasoning, the colour-contrast measurements) — not rewritten, just flagged so it
