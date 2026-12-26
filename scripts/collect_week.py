@@ -96,7 +96,10 @@ COLLECTOR_SOURCES: list[tuple[str, str, str]] = [
     # _GCAL_CALENDARS comment and philadelphia-sources/SKILL.md.
 ]
 
-_MAX_FETCH_CHARS = 200_000
+# A runaway guard only, as in collectWeek.ts (5 MB). It was 200,000, which
+# cut cinéSPEAK's page (~330,000 chars, first event ~268,000 in) before any
+# event, so the parser saw none (the 2026-10-12 ParseError).
+_MAX_FETCH_CHARS = 5_000_000
 # A Meetup event page is ~110 KB; truncating it would cut off __NEXT_DATA__.
 _MAX_PAGE_CHARS = 1_000_000
 
