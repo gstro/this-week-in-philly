@@ -1,0 +1,78 @@
+{
+  "source": "Philadelphia Film Society",
+  "collected_at": "2026-12-27T14:43:57.053982+00:00",
+  "events": [
+    {
+      "title": "The Lord Of The Rings: The Return of the King - The Extended Edition (2003)",
+      "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+      "date": "2026-12-30",
+      "time": "6:30 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+      "description": "Rated PG-13. Runtime: 4 hr 14 min."
+    },
+    {
+      "title": "Scrooged",
+      "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+      "date": "2026-12-30",
+      "time": "4:00 PM, 7:00 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+      "description": "Rated PG-13. Runtime: 1 hr 41 min."
+    },
+    {
+      "title": "Nirvanna the Band the Show the Movie (2025)",
+      "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+      "date": "2027-01-02",
+      "time": "8:30 PM, 6:30 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+      "description": "Rated R. Runtime: 1 hr 39 min."
+    },
+    {
+      "title": "The Look of Silence",
+      "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+      "date": "2027-01-02",
+      "time": "4:00 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+      "description": "Rated R. Runtime: 1 hr 43 min."
+    },
+    {
+      "title": "The Act of Killing",
+      "venue": "PFS Film Society Center, 1412 Chestnut Street, Philadelphia, PA 19102",
+      "date": "2027-01-02",
+      "time": "12:30 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-film-society-center-aaxow/theater-page",
+      "description": "Rated NR. Runtime: 2 hr 2 min."
+    },
+    {
+      "title": "Dune: Part Three (2026)",
+      "venue": "PFS Bourse Theater, 400 Ranstead St, Philadelphia, PA 19106",
+      "date": "2026-12-30",
+      "time": "4:00 PM, 7:15 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-bourse-theater-aadjc/theater-page",
+      "description": "Rated PG-13. Runtime: 2 hr 30 min."
+    },
+    {
+      "title": "The Debut (2026)",
+      "venue": "PFS Bourse Theater, 400 Ranstead St, Philadelphia, PA 19106",
+      "date": "2026-12-30",
+      "time": "3:45 PM, 6:20 PM, 8:50 PM, 3:00 PM, 6:00 PM, 8:45 PM, 3:30 PM, 7:30 PM, 3:15 PM, 8:40 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-bourse-theater-aadjc/theater-page",
+      "description": "Rated R. Runtime: 1 hr 45 min."
+    },
+    {
+      "title": "Werwulf (2026)",
+      "venue": "PFS East Theater, 125 S. 2nd Street, Philadelphia, PA 19106",
+      "date": "2026-12-30",
+      "time": "4:30 PM, 7:30 PM",
+      "cost": "",
+      "url": "https://www.fandango.com/pfs-east-theater-aandq/theater-page",
+      "description": "Rated R. Runtime: 2 hr."
+    }
+  ]
+}

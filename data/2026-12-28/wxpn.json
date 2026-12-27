@@ -1,0 +1,366 @@
+{
+  "source": "WXPN",
+  "collected_at": "2026-12-27T14:43:38.402801+00:00",
+  "events": [
+    {
+      "title": "Adam Ezra Group / Jeff Kazee",
+      "venue": "City Winery",
+      "date": "2026-12-28",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/adam-ezra-group-jeff-kazee/",
+      "description": ""
+    },
+    {
+      "title": "The Cusp / Sweetbriar / Prussian Kings",
+      "venue": "Ortlieb\u2019s",
+      "date": "2026-12-28",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-cusp-sweetbriar-prussian-kings/",
+      "description": ""
+    },
+    {
+      "title": "Stephen Kellogg",
+      "venue": "New Hope Winery",
+      "date": "2026-12-29",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/stephen-kellogg/",
+      "description": ""
+    },
+    {
+      "title": "Bobby Amaru / Veda",
+      "venue": "City Winery",
+      "date": "2026-12-29",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/bobby-amaru-veda/",
+      "description": ""
+    },
+    {
+      "title": "T.3",
+      "venue": "City Winery",
+      "date": "2026-12-29",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/t-3/",
+      "description": ""
+    },
+    {
+      "title": "NAH",
+      "venue": "Ortlieb\u2019s",
+      "date": "2026-12-29",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/nah/",
+      "description": ""
+    },
+    {
+      "title": "Dar Williams",
+      "venue": "New Hope Winery",
+      "date": "2026-12-30",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/dar-williams-2/",
+      "description": ""
+    },
+    {
+      "title": "Ari Hoenig & The Jazzheads",
+      "venue": "Chris\u2019 Jazz Cafe",
+      "date": "2026-12-30",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/ari-hoenig-the-jazzheads/",
+      "description": ""
+    },
+    {
+      "title": "The Slambovian Circus of Dreams",
+      "venue": "City Winery",
+      "date": "2026-12-30",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-slambovian-circus-of-dreams/",
+      "description": ""
+    },
+    {
+      "title": "Nero Catalano",
+      "venue": "Time",
+      "date": "2026-12-30",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/nero-catalano/",
+      "description": ""
+    },
+    {
+      "title": "Joe Kenney Band",
+      "venue": "Time",
+      "date": "2026-12-30",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/joe-kenney-band-2/",
+      "description": ""
+    },
+    {
+      "title": "Airball / Deerking / Cut//Slack",
+      "venue": "Ortlieb\u2019s",
+      "date": "2026-12-30",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/airball-deerking-cut-slack/",
+      "description": ""
+    },
+    {
+      "title": "Melvin Seals and JGB",
+      "venue": "Ardmore Music Hall",
+      "date": "2026-12-30",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/melvin-seals-and-jgb/",
+      "description": ""
+    },
+    {
+      "title": "Low Cut Connie\u2019s New Years Eve Rock N Roll Shindig!",
+      "venue": "",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/low-cut-connies-new-years-eve-rock-n-roll-shindig/",
+      "description": "Central PA, WXPN Welcomes"
+    },
+    {
+      "title": "Chelsea Reed and the Fair Weather Nine",
+      "venue": "Chris\u2019 Jazz Cafe",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/chelsea-reed-and-the-fair-weather-nine/",
+      "description": ""
+    },
+    {
+      "title": "Kindred The Family Soul / Aquildawud",
+      "venue": "City Winery",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/kindred-the-family-soul-aquildawud/",
+      "description": ""
+    },
+    {
+      "title": "Ben Arnold / DelcoBilly",
+      "venue": "The Kelly Center",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/ben-arnold-delcobilly/",
+      "description": ""
+    },
+    {
+      "title": "Como Brothers",
+      "venue": "Lititz Shirt Factory",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/como-brothers/",
+      "description": "Central PA"
+    },
+    {
+      "title": "Schmoop",
+      "venue": "Union Transfer",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/schmoop/",
+      "description": ""
+    },
+    {
+      "title": "The Sloppy Boys",
+      "venue": "MilkBoy",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-sloppy-boys/",
+      "description": ""
+    },
+    {
+      "title": "Basic Cable",
+      "venue": "118 North",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/basic-cable/",
+      "description": ""
+    },
+    {
+      "title": "Friends of Jerry",
+      "venue": "Johnny Brenda\u2019s",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/friends-of-jerry/",
+      "description": ""
+    },
+    {
+      "title": "Tigers Jaw",
+      "venue": "Cherry Street Pier",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/tigers-jaw/",
+      "description": ""
+    },
+    {
+      "title": "Hellogoodbye",
+      "venue": "Nikki Lopez",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/hellogoodbye/",
+      "description": ""
+    },
+    {
+      "title": "Damage Dunn",
+      "venue": "Midtown Social",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/damage-dunn/",
+      "description": ""
+    },
+    {
+      "title": "The Love Language Band",
+      "venue": "Cellar Dog",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-love-language-band/",
+      "description": ""
+    },
+    {
+      "title": "Arpeggio Jazz Ensemble / Sherry Butler / Warren Cooper",
+      "venue": "SOUTH Jazz Club",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/arpeggio-jazz-ensemble-sherry-butler-warren-cooper/",
+      "description": ""
+    },
+    {
+      "title": "Melvin Seals and JGB",
+      "venue": "Ardmore Music Hall",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/melvin-seals-and-jgb-2/",
+      "description": ""
+    },
+    {
+      "title": "Alex & The Kaleidoscope",
+      "venue": "Ardmore Music Hall",
+      "date": "2026-12-31",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/alex-the-kaleidoscope/",
+      "description": ""
+    },
+    {
+      "title": "Stone Zero",
+      "venue": "360",
+      "date": "2027-01-01",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/stone-zero/",
+      "description": ""
+    },
+    {
+      "title": "Julia Miralles / Owen Schwinn",
+      "venue": "118 North",
+      "date": "2027-01-02",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/julia-miralles-owen-schwinn/",
+      "description": ""
+    },
+    {
+      "title": "Gail Ann Dorsey",
+      "venue": "City Winery",
+      "date": "2027-01-02",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/gail-ann-dorsey/",
+      "description": ""
+    },
+    {
+      "title": "Reverend Chris and Les Gar\u00e7ons Crasseux",
+      "venue": "Dawson Street Pub",
+      "date": "2027-01-02",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/reverend-chris-and-les-garcons-crasseux/",
+      "description": ""
+    },
+    {
+      "title": "Steal Your Peach",
+      "venue": "118 North",
+      "date": "2027-01-02",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/steal-your-peach/",
+      "description": ""
+    },
+    {
+      "title": "Fat Mezz",
+      "venue": "360",
+      "date": "2027-01-02",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/fat-mezz/",
+      "description": ""
+    },
+    {
+      "title": "TimaLikesMusic",
+      "venue": "Johnny Brenda\u2019s",
+      "date": "2027-01-02",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/timalikesmusic/",
+      "description": ""
+    },
+    {
+      "title": "Johan Tavarez / Cattail Bloom / Waiting For Mail",
+      "venue": "Ortlieb\u2019s",
+      "date": "2027-01-02",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/johan-tavarez-cattail-bloom-waiting-for-mail/",
+      "description": ""
+    },
+    {
+      "title": "The Arpeggio Jazz Ensemble / Sherry Butler / Roy Richardson",
+      "venue": "SOUTH Jazz Club",
+      "date": "2027-01-02",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-arpeggio-jazz-ensemble-sherry-butler-roy-richardson/",
+      "description": ""
+    },
+    {
+      "title": "A Band Called Honalee \u2014 A Folk Trio Celebrating Peter, Paul & Mary",
+      "venue": "Sellersville Theater",
+      "date": "2027-01-03",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/a-band-called-honalee-a-folk-trio-celebrating-peter-paul-mary/",
+      "description": ""
+    },
+    {
+      "title": "The Arpeggio Jazz Ensemble / Sherry Butler / Roy Richardson",
+      "venue": "SOUTH Jazz Club",
+      "date": "2027-01-03",
+      "time": "",
+      "cost": "",
+      "url": "https://xpn.org/event/the-arpeggio-jazz-ensemble-sherry-butler-roy-richardson-2/",
+      "description": ""
+    }
+  ]
+}
