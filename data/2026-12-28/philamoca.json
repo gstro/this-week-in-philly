@@ -1,0 +1,33 @@
+{
+  "source": "PhilaMOCA",
+  "collected_at": "2026-12-27T14:43:28.575467+00:00",
+  "events": [
+    {
+      "title": "NEW YEAR\u2019S EVIL (1980)",
+      "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+      "date": "2026-12-28",
+      "time": "7:00, 7:30",
+      "cost": "$10",
+      "url": "https://www.etix.com/ticket/p/58702090",
+      "description": ""
+    },
+    {
+      "title": "Judah Friedlander",
+      "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+      "date": "2026-12-29",
+      "time": "6:30, 7:00",
+      "cost": "$20",
+      "url": "https://www.etix.com/ticket/p/55218125/",
+      "description": ""
+    },
+    {
+      "title": "The Late(ish) Poetry Show",
+      "venue": "PhilaMOCA, 531 N 12th St, Philadelphia, PA 19123",
+      "date": "2027-01-01",
+      "time": "8:00, 8:30",
+      "cost": "$15\u2013$25",
+      "url": "https://www.thephillypigeon.org/",
+      "description": ""
+    }
+  ]
+}
