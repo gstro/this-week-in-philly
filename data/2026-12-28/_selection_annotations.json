@@ -1,0 +1,704 @@
+{
+  "week": "2026-12-28",
+  "collection_failures": [],
+  "days": [
+    {
+      "date": "2026-12-28",
+      "day_name": "Monday",
+      "top3": [
+        {
+          "id": "c0008",
+          "rank": 1,
+          "category": "🎬 Film & Cinema",
+          "is_music": false,
+          "sold_out": false,
+          "time": "7:00 PM",
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "why": "A gloriously schlocky 1980 slasher about a killer stalking New Year's Eve partygoers, screened at PhilaMOCA days before the real holiday — exactly the gleeful bad-movie counter-programming the venue is known for. Doors at 7:00, show at 7:30; $10 at a theater built for people who love genuinely weird cinema."
+        },
+        {
+          "id": "c0305",
+          "rank": 2,
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "address": "404 S. 20th St., Philadelphia, PA 19146",
+          "why": "Hand-build little clay sculptures with NFC chips embedded inside, then program them to trigger shortcuts on your phone when tapped — a genuinely odd hardware-meets-craft project that doesn't turn up anywhere else in the city. Iffy Books keeps delivering on the DIY-electronics niche it's carved out; no prior experience needed."
+        },
+        {
+          "id": "c0027",
+          "rank": 3,
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "address": "701 Arch St, Philadelphia, PA 19106",
+          "why": "The African American Museum's Kwanzaa series marks Ujima — the third principle, collective work and responsibility — with a hands-on cooking-and-skills program built around that specific theme, not a generic holiday event. It's the first of several day-specific Kwanzaa programs the museum is running this week."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0007"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0008",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0305",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Make clay sculptures with embedded NFC tags that trigger phone shortcuts when tapped."
+        },
+        {
+          "id": "c0027",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0007",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0019",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0020",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0023",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0025",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0018",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0009",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0011",
+          "category": "🌿 Markets & Outdoors",
+          "sold_out": false
+        },
+        {
+          "id": "c0004",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "day_name": "Tuesday",
+      "top3": [
+        {
+          "id": "c0059",
+          "rank": 1,
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "address": "701 Arch St, Philadelphia, PA 19106",
+          "why": "Day four of the museum's Kwanzaa programming centers Ujamaa, cooperative economics, with a marketplace built around that specific principle rather than a generic holiday bazaar — a museum-run event, not a vendor promotion. It continues a day-by-day thread worth following through the week."
+        },
+        {
+          "id": "c0061",
+          "rank": 2,
+          "category": "👻 Horror & Occult",
+          "is_music": false,
+          "sold_out": false,
+          "why": "A watch party for Dragula — the Boulet Brothers' horror-drag competition show — at a Gayborhood bar, pairing queer nightlife with the gothic sensibility the show trades in. A communal way into a genuinely subversive piece of television rather than a generic bar screening."
+        },
+        {
+          "id": "c0047",
+          "rank": 3,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "address": "1421 Sansom St, Philadelphia, PA 19102",
+          "why": "A quintet-led, post-holiday blowout at one of the city's few dedicated jazz rooms — the kind of working-musician jazz night that rarely gets attention outside the scene itself."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0317"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0059",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0061",
+          "category": "👻 Horror & Occult",
+          "sold_out": false
+        },
+        {
+          "id": "c0047",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0317",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Horror-rock cult musical, 1974; 1hr 32m."
+        },
+        {
+          "id": "c0053",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0050",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "day_name": "Wednesday",
+      "top3": [
+        {
+          "id": "c0330",
+          "rank": 1,
+          "category": "🎬 Film & Cinema",
+          "is_music": false,
+          "sold_out": false,
+          "time": "7:30 PM",
+          "address": "125 S. 2nd Street, Philadelphia, PA 19106",
+          "why": "A new werewolf horror film playing in one of the Film Society's smaller houses — the kind of genre title that vanishes from Philly screens within a week or two if you don't catch it now. Two showtimes, 4:30 and 7:30; this entry is for the later one."
+        },
+        {
+          "id": "c0313",
+          "rank": 2,
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "address": "215 S Broad St, Philadelphia, PA 19107",
+          "why": "A monthly meetup for AI builders and developers at Blockspace's Center City coworking space — informal demos and conversation rather than a vendor pitch event. A good entry point into the agentic/AI-dev scene without a conference-size crowd."
+        },
+        {
+          "id": "c0093",
+          "rank": 3,
+          "category": "🤝 Community & Politics",
+          "is_music": false,
+          "sold_out": false,
+          "address": "701 Arch St, Philadelphia, PA 19106",
+          "why": "Day five of the museum's Kwanzaa series turns Nia — purpose — into direct action: a food drive supporting Philabundance, Philadelphia's largest hunger-relief organization. A rare case where the cultural program and the mutual-aid effort are the same event."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0084"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0330",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0313",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0093",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0084",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0306",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Experiment with VHS tapes and audio cassettes, with equipment on hand for analog-to-digital conversion."
+        },
+        {
+          "id": "c0314",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Weekly meetup for Philly's Community of Developers & Engineers (C.O.D.E.)."
+        },
+        {
+          "id": "c0323",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Extended edition; 4hr 14min runtime."
+        },
+        {
+          "id": "c0324",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated PG-13, 1hr 41min; two showtimes at 4:00 and 7:00 PM."
+        },
+        {
+          "id": "c0328",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated PG-13, 2hr 30min; two showtimes at 4:00 and 7:15 PM."
+        },
+        {
+          "id": "c0318",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Korean action-comedy, 1hr 51min; Philadelphia Area Horror Meetup Group's online watch-along."
+        },
+        {
+          "id": "c0096",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0094",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0100",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0081",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "day_name": "Thursday",
+      "top3": [
+        {
+          "id": "c0217",
+          "rank": 1,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "address": "121 N Christopher Columbus Blvd, Philadelphia, PA 19106",
+          "why": "Tigers Jaw — the Scranton emo/indie-rock band that became a genuine touchstone of the 2010s emo revival — plays a 21+ NYE show on the Delaware waterfront at Cherry Street Pier, with fireworks over the river timed to midnight. A real alternative to the bar-crawl version of New Year's Eve."
+        },
+        {
+          "id": "c0332",
+          "rank": 2,
+          "category": "🎪 Festivals & Major Events",
+          "is_music": false,
+          "sold_out": false,
+          "address": "5001 Market St, Philadelphia, PA 19139",
+          "why": "A three-day DIY punk festival kicks off on New Year's Eve at Cousin Danny's, a West Philly house-show-adjacent space — the kind of community-run, multi-band marathon that never makes it onto a mainstream NYE list. West Philly (Cedar Park); nearest is the Market-Frankford Line's 46th Street stop, or the 21/31 bus."
+        },
+        {
+          "id": "c0142",
+          "rank": 3,
+          "category": "🎵 Music & Concerts",
+          "is_music": false,
+          "sold_out": false,
+          "address": "1248 Frankford Ave, Philadelphia, PA 19125",
+          "why": "A New Year's Eve edition of a Kung Fu Necktie emo DJ night — a real alternative to a bar countdown if 2000s emo and pop-punk is your register. Fishtown; nearest is the Market-Frankford Line's Girard Avenue stop, or the 25 bus."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0338"
+        },
+        {
+          "id": "c0333"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0217",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0332",
+          "category": "🎪 Festivals & Major Events",
+          "sold_out": false
+        },
+        {
+          "id": "c0142",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0338",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "DJs Cryptic Dollface & George Purkins; $25+, 21+, 9pm–2am."
+        },
+        {
+          "id": "c0333",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0173",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0180",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0177",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0335",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "DJ EBGIII spinning darkwave, goth rock, 80s electro and industrial; 8pm–2am, no cover."
+        },
+        {
+          "id": "c0337",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "DJs Baby Berlin, Ivy Oh, Plaguelustre, and Korine; 9pm–2am, $20 adv / $25 DOS."
+        },
+        {
+          "id": "c0112",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0125",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0145",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0111",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0140",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0135",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0194",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0190",
+          "category": "🤝 Community & Politics",
+          "sold_out": false
+        },
+        {
+          "id": "c0307",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Build a 3.5mm audio aux cable with a volume knob and a low-pass-capacitor port."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "day_name": "Friday",
+      "top3": [
+        {
+          "id": "c0331",
+          "rank": 1,
+          "category": "📚 Literary",
+          "is_music": false,
+          "sold_out": false,
+          "time": "8:00 PM",
+          "address": "531 N 12th St, Philadelphia, PA 19123",
+          "why": "A late-night poetry reading inside Philadelphia's scrappiest repertory cinema — a format PhilaMOCA runs occasionally between its usual film programming, easy to miss if you only think of the venue as a movie house. Doors around 8:00, show at 8:30."
+        },
+        {
+          "id": "c0308",
+          "rank": 2,
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "address": "404 S. 20th St., Philadelphia, PA 19146",
+          "why": "Philly's chapter of 2600 — the decades-old hacker/phreak meetup network — gathers monthly at Iffy Books, mixing old-school hacker culture with the bookstore's DIY-electronics-and-politics bent. Open to anyone curious, not just working security people."
+        },
+        {
+          "id": "c0316",
+          "rank": 3,
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "why": "An open house at Ex Machina Parlor and Reclaimers Hall, the maker-space complex that also hosts Iffy Books-style soldering workshops — a rare chance to see the hacker/maker space itself rather than just one scheduled class inside it."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0320"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0331",
+          "category": "📚 Literary",
+          "sold_out": false
+        },
+        {
+          "id": "c0308",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0316",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0320",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "2019 horror film reimagining the campy 1968 Banana Splits characters as killer animatronics; 1hr 29m."
+        },
+        {
+          "id": "c0234",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0227",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0225",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "day_name": "Saturday",
+      "top3": [
+        {
+          "id": "c0340",
+          "rank": 1,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "address": "4014 Walnut St, Philadelphia, PA 19104",
+          "why": "R5 Productions brings a four-band hardcore bill to the Rotunda, headlined by R.A.M.B.O. and including The HIRS Collective, the Philly-born queer/trans hardcore band whose catalogue doubles as a benefit for trans survivors of violence. All-ages and community-run, at one of the city's most reliable rooms for exactly this kind of show. Doors at 6:30, music at 7:00."
+        },
+        {
+          "id": "c0327",
+          "rank": 2,
+          "category": "🎬 Film & Cinema",
+          "is_music": false,
+          "sold_out": false,
+          "address": "1412 Chestnut Street, Philadelphia, PA 19102",
+          "why": "Joshua Oppenheimer's landmark documentary, in which Indonesian death-squad leaders reenact their own 1965 killings on camera, screens in its own right rather than as a revival-house footnote. One of the most politically unflinching films ever made, available for a casual Saturday matinee."
+        },
+        {
+          "id": "c0270",
+          "rank": 3,
+          "category": "🎵 Music & Concerts",
+          "is_music": false,
+          "sold_out": false,
+          "address": "736 S Broad St, Philadelphia, PA 19146",
+          "why": "A night of jazz at the Clef Club, the historic South Broad Street institution built specifically to preserve and present Philadelphia's deep jazz lineage — a dedicated listening room with that mission built into the building, not a bar gig. A rarer way to hear Philly jazz than the usual Rittenhouse club circuit."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0326"
+        },
+        {
+          "id": "c0315"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0340",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0327",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false
+        },
+        {
+          "id": "c0270",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0326",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Companion documentary to The Act of Killing, by the same filmmaker; 1hr 43m."
+        },
+        {
+          "id": "c0315",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Weekly hands-on meetup for people building with Claude Code."
+        },
+        {
+          "id": "c0235",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0260",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0269",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0309",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Make USB 2.0 extension cables; beginner-friendly."
+        },
+        {
+          "id": "c0325",
+          "category": "🎬 Film & Cinema",
+          "sold_out": false,
+          "note": "Rated R, 1hr 39min; two showtimes, 6:30 and 8:30 PM."
+        },
+        {
+          "id": "c0321",
+          "category": "👻 Horror & Occult",
+          "sold_out": false,
+          "note": "2019 horror-comedy, 1hr 34min; Philadelphia Area Horror Meetup Group's online watch-along."
+        },
+        {
+          "id": "c0254",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0258",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0261",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0286",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "day_name": "Sunday",
+      "top3": [
+        {
+          "id": "c0297",
+          "rank": 1,
+          "category": "🎵 Music & Concerts",
+          "is_music": true,
+          "sold_out": false,
+          "why": "A four-band hardcore/punk bill at Nikki Lopez, a South Street DIY-friendly room — the unglamorous, easy-to-miss kind of local show that's the backbone of the scene rather than a touring headliner."
+        },
+        {
+          "id": "c0310",
+          "rank": 2,
+          "category": "💻 Tech & Maker",
+          "is_music": false,
+          "sold_out": false,
+          "address": "404 S. 20th St., Philadelphia, PA 19146",
+          "why": "Build and program your own RP2040-based hardware for live video art — a genuinely hands-on electronics project with the kit included, capping off Iffy Books' run of DIY-electronics programming this week."
+        },
+        {
+          "id": "c0341",
+          "rank": 3,
+          "category": "🎨 Arts & Workshops",
+          "is_music": false,
+          "sold_out": false,
+          "address": "4014 Walnut St, Philadelphia, PA 19104",
+          "why": "A community stage play at the Rotunda, the free/PWYW West Philly arts space that otherwise runs film and experimental music — a rare theater booking in a room better known for its standing weekly jams."
+        }
+      ],
+      "honorable_mentions": [
+        {
+          "id": "c0311"
+        },
+        {
+          "id": "c0290"
+        }
+      ],
+      "annotations": [
+        {
+          "id": "c0297",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        },
+        {
+          "id": "c0310",
+          "category": "💻 Tech & Maker",
+          "sold_out": false
+        },
+        {
+          "id": "c0341",
+          "category": "🎨 Arts & Workshops",
+          "sold_out": false
+        },
+        {
+          "id": "c0311",
+          "category": "💻 Tech & Maker",
+          "sold_out": false,
+          "note": "Global network of meetups for people who want to build and control their own website/web presence."
+        },
+        {
+          "id": "c0290",
+          "category": "🎵 Music & Concerts",
+          "sold_out": false
+        }
+      ]
+    }
+  ]
+}
