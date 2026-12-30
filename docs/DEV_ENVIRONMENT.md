@@ -3,8 +3,8 @@
 How to work on this repo, whether you are a person at a terminal or Claude Code (local, cloud, or the
 Selection Routine). The repo has two stacks:
 
-- **Python 3.12** (`scripts/`, `tests/`). This is what production runs today.
-- **TypeScript on Node 24** (`src/`). This is the in-progress port that will replace the Python tier by tier.
+- **TypeScript on Node 24** (`src/`). Production runs this for both stages (see "Pipeline engine" below).
+- **Python 3.12** (`scripts/`, `tests/`). The original pipeline, kept as the rollback path until `docs/TS_PORT.md`'s "Tier D status" items are done.
 
 Everything below is committed to the repo unless a section says it's manual.
 
@@ -97,7 +97,7 @@ Tier D of `docs/TS_PORT.md`: each production workflow can run the Python in `scr
 | `COLLECTION_ENGINE` | `collection.yml`, `collection-check.yml` |
 | `PRESENTATION_ENGINE` | `presentation.yml` |
 
-Unset means `python`, so nothing changes until a variable is set. **Cut a stage over** by setting its variable to `ts`; **roll it back** by setting it to `python` (a settings change, not a PR, since `main` only takes PRs) and re-dispatching the workflow for the affected week if it already ran. Re-running `presentation.yml` for a week that has **not begun** is safe: `calendar_create` clears and rewrites the target week, and the playlist is reused by id. Once the week has begun, `calendar_create`'s past-week guard skips the calendar write on purpose (it protects the attendance signal), so a rollback re-run then only re-renders the report and playlist and leaves the calendar as it is.
+Unset means `python`. **Both are set to `ts` today** (`COLLECTION_ENGINE` since 2026-10-18, `PRESENTATION_ENGINE` since 2026-10-24), so deleting one silently moves that stage back to Python. A Collection rollback is not safe today: the Python Do215 collector is broken and nothing fails the run for it. See `docs/TS_PORT.md`, "Tier D status", for what a rollback brings back. **Cut a stage over** by setting its variable to `ts`; **roll it back** by setting it to `python` (a settings change, not a PR, since `main` only takes PRs) and re-dispatching the workflow for the affected week if it already ran. Re-running `presentation.yml` for a week that has **not begun** is safe: `calendar_create` clears and rewrites the target week, and the playlist is reused by id. Once the week has begun, `calendar_create`'s past-week guard skips the calendar write on purpose (it protects the attendance signal), so a rollback re-run then only re-renders the report and playlist and leaves the calendar as it is.
 
 **Rehearse without touching `main`.** Both workflows take `engine` (`python`/`ts`, blank = the variable) and `dry_run` on `workflow_dispatch`. `dry_run` runs every step but commits nothing, opens no PR, fires no Selection, and passes `--dry-run` to the Spotify playlist and Calendar writes; the week's files come back as a build artifact to diff against `main`. The two engines serialize the report differently (`&#34;` vs `&quot;`, a final newline) but parse to the same page, so compare reports with `node dist/compareHtml.js a.html b.html`, not `diff`. A dispatch runs the workflow file from the ref you name, so a branch can be rehearsed before it merges:
 
